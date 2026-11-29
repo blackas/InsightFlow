@@ -1,0 +1,523 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38035",
+    "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+    "url": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Grok Bot 팀의 Lauren Tan은 한 달에 PR 약 3,000건을 프로덕션에 반영함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월이 걸렸음에이전트는 기존 코드의 편법도 표준처럼 따라 하므로, 반복되는 리뷰 지적을 API 설계와 린트 규칙에 반영함. 예를 들어 Dune에서는 React의 useEffect를 제품 코드에서 막아 같은 오용을 반복해서 잡는 일을 줄임에이전트가 앱을 직접 실행해 변경 사항을 검증하고, 리뷰어는 동작 영상, 스크린샷, 테스트 결과를 확인함. 알림 흐름에는 TLA+를, 일부 알고리듬 검증에는 Lean을 실험적으로 사용함…",
+    "score": 0,
+    "published_at": "2026-11-29T00:40:02+00:00",
+    "ai_summary": "Grok Bot 팀은 에이전트를 활용해 월 3천 건 PR을 프로덕션에 반영하며 개발 효율을 높입니다.\n에이전트가 기존 코드의 편법도 따르므로, 반복되는 리뷰 지적을 API 설계와 린트 규칙에 반영합니다.\n앱 실행 검증 및 TLA+, Lean과 같은 정형 검증 도구를 사용해 코드 품질을 체계적으로 관리합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38033",
+    "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+    "url": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "npx npkill을 실행하면 현재 폴더 아래에서 node_modules, .next, .nuxt 등 디스크를 차지하는 개발 폴더를 찾음터미널에서 폴더 용량과 프로젝트의 마지막 변경 시점을 보고, 지울 항목만 골라 한꺼번에 삭제1.0부터 Python, Rust, Java, Unity 등 20개 프로필을 제공. Python의 .venv, Rust의 target, Unity의 Library까지 검색 가능같은 이름의 폴더를 구분하기 위해, 예를 들어 Rust의 target은 옆에 Cargo.toml이 있을 때 검색 결과에 표시경로나 정규식으로 결과를 좁히거나, 90일 넘게 수정하지 않은 프로젝트만 골라 볼 수 있…",
+    "score": 0,
+    "published_at": "2026-11-29T00:30:02+00:00",
+    "ai_summary": "npkill은 `node_modules`와 빌드 캐시 등 디스크를 차지하는 개발 폴더를 찾아 지우는 터미널 도구입니다.\n1.0부터 Python, Rust, Java, Unity 등 20개 언어의 .venv, target, Library 같은 캐시 폴더를 지원합니다.\n사용자는 터미널에서 폴더 용량과 마지막 변경 시점을 확인하고, 필터링하여 원하는 항목만 한꺼번에 삭제할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38031",
+    "title": "내 게임을 C3로 다시 작성했다",
+    "url": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Traction Point의 Zig 게임 코드를 모두 C3로 교체함. 핫 리로드가 개발 흐름의 핵심이 되면서, Windows에서의 긴 빌드 시간을 줄이는 것이 전환의 주된 이유였음10만 줄이 조금 넘는 Zig 디버그 빌드는 전체 빌드에 약 24초, 캐시가 준비된 상태에서 한 줄만 바꿔도 15초 이상 걸렸지만, C3는 캐시 없이 전체 게임을 약 3초에 컴파일함C3는 GC와 RAII가 없는 메모리 모델, 모드 지원에 필요한 WASM 컴파일, 빠른 실행과 컴파일이라는 요구에 부합했으며, 기존 코드 개념 대부분을 일대일로 옮길 수 있었음기존 모딩 SDK에서 C3 지원을…",
+    "score": 0,
+    "published_at": "2026-11-29T00:08:40+00:00",
+    "ai_summary": "Traction Point는 Zig로 만든 게임 코드를 C3로 교체했는데, Windows에서의 긴 빌드 시간 단축이 주된 이유였습니다.\nZig는 디버그 빌드에 24초, 한 줄 수정에도 15초 이상 걸렸지만, C3는 캐시 없이 전체 게임을 약 3초에 컴파일했습니다.\nC3는 GC와 RAII가 없는 메모리 모델, WASM 컴파일 등 요구 사항을 충족하며 빠른 개발 흐름을 가능하게 했습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38030",
+    "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
+    "url": "https://news.hada.io/topic?id=38030&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38030&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Minecraft 서버 프로젝트 Bukkit은 GPLv3와 플러그인 API를 기반으로 성장했지만, 2014년 수익화 규정 갈등과 비공개 소유권 이전, 저작권 삭제 요청이 겹치며 개발과 커뮤니티가 큰 타격을 받음Bukkit은 공식 서버보다 널리 쓰였으나, 배포 코드에 Minecraft의 역공학 코드가 포함돼 있었음에도 수년간 저작권 문제 없이 운영됨Mojang이 Bukkit을 소유하고 있다는 사실은 프로젝트 책임자가 개발 종료를 선언한 뒤 공개됐으며, 독립적인 자원봉사 프로젝트라고 믿었던 운영진과 기여자들이 충격을 받음Mojang에 고용되지 않은 주요 기…",
+    "score": 0,
+    "published_at": "2026-11-29T00:05:39+00:00",
+    "ai_summary": "Minecraft 서버 프로젝트 Bukkit은 GPLv3와 플러그인 API를 기반으로 성장했으나, 2014년 수익화 규정 갈등과 비공개 소유권 이전으로 큰 타격을 받았습니다.\nMojang이 Bukkit을 소유했다는 사실이 뒤늦게 공개되며, 자원봉사 개발자들은 독립적인 프로젝트라고 믿었기에 충격을 받았습니다.\n이 사례는 오픈소스 프로젝트의 저작권, 소유권, 커뮤니티 거버넌스의 복잡성을 여실히 보여줍니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Other"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38029",
+    "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+    "url": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "게임 개발 경험이 없던 Optima Arch 김민 대표가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시함3×3 슬롯을 돌려 유닛을 소환하고, 유닛을 합쳐 키운 군대로 몰려오는 적을 막는 오토배틀러 디펜스 게임코드는 대부분 AI가 작성했고, 개발자는 직접 플레이, 자동 테스트, 스크린샷 검사로 결과를 확인함. 데모부터 출시 전까지 10번, 출시 후 3일 반 동안 9번 업데이트함스팀 데모는 출시 126일 전에 공개됐고, 출시 47일 전 위시리스트 10만 건을 넘김출시 48시간만에 매출 4억 7,000만 원, 3일 반…",
+    "score": 0,
+    "published_at": "2026-11-29T00:04:02+00:00",
+    "ai_summary": "게임 개발 경험이 없던 김민 대표는 AI를 활용해 첫 게임 《슬롯바운드》를 만들어 개발 392일 만에 스팀에 직접 출시했습니다.\n대부분의 코드를 AI가 작성했으며, 개발자는 직접 플레이, 자동 테스트, 스크린샷 검사로 AI 결과물을 확인했습니다.\n출시 48시간 만에 4.7억 원, 3일 반 만에 약 20억 원의 매출을 달성하며 1인 AI 개발 게임의 성공 사례를 만들었습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38026",
+    "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
+    "url": "https://news.hada.io/topic?id=38026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Tiny SFO는 SFO 공항을 작게 재현한 실시간 모형으로, 비행기와 열차, 항공교통관제(ATC) 등 대부분의 요소가 실시간으로 작동함실제 항공편이 착륙하고 게이트까지 지상 이동한 뒤 이륙하는 모습을 베이 지역의 안개와 함께 재현함착륙/출발 활주로와 폐쇄 여부, 공중과 지상의 항공기 현황, 게이트 점유 상태를 표시함Caltrain 위치는 실시간 추적이 아닌 시간표 기반 추정값이며, 모든 교통수단이 실시간 데이터인 것은 아님모형 곳곳에 이스터 에그가 있어 탐색하며 찾아볼 수 있음공항 모형과 실시간 정보Tiny SFO는 비행기, …",
+    "score": 0,
+    "published_at": "2026-11-28T23:33:40+00:00",
+    "ai_summary": "Tiny SFO는 샌프란시스코 국제공항을 작게 재현한 실시간 모형으로, 비행기, 열차, 항공교통관제 등 대부분의 요소가 실시간으로 작동합니다.\n실제 항공편의 착륙, 지상 이동, 이륙 과정을 베이 지역의 안개와 함께 시각적으로 재현했습니다.\n활주로 상태, 공중 및 지상 항공기 현황, 게이트 점유 상태를 표시하며 곳곳에 숨겨진 이스터 에그도 찾아볼 수 있습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38023",
+    "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
+    "url": "https://news.hada.io/topic?id=38023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Gmail이 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능을 웹과 모바일 앱에서 제거함. Cloudflare Email Routing으로 전달받는 자체 도메인 주소도 대상임Gmail로의 메일 전달과 기존 메일은 유지되지만, Gmail 안에서 자체 도메인 주소로 답장할 수 없게 됨. 다른 Gmail 주소와 Google Workspace 별칭의 Send as는 계속 지원됨대안은 Cloudflare SMTP와 데스크톱 메일 앱 조합, 메일함 호스팅 서비스로 이전, Google Workspace 전환, 자체 Cloudflare 계정 안의 메일함 운영 등 네 가지임Cloudflare SMTP로 일반…",
+    "score": 0,
+    "published_at": "2026-11-28T22:37:57+00:00",
+    "ai_summary": "Gmail은 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘다른 주소로 메일 보내기’ 기능을 웹과 모바일 앱에서 중단합니다.\n이로 인해 Cloudflare Email Routing 등으로 전달받는 자체 도메인 주소로 Gmail 안에서 답장할 수 없게 됩니다.\n대안으로는 Cloudflare SMTP와 데스크톱 메일 앱 조합, 메일함 호스팅 서비스 이전, Google Workspace 전환 등이 제시됩니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Cloud",
+      "Other"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38022",
+    "title": "AI 개발 경쟁은 불가피하지 않다",
+    "url": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "지난해에는 AI의 도움을 받아도 디자인의 세부까지 직접 손봐야 했지만, 이제는 원하는 것을 설명하면 완성된 결과가 돌아옴. 만드는 일이 쉬워지면서, 그 과정에서 사람이 직접 판단하고 관여하는 역할도 줄어듦대형 AI 연구소들이 추구하는 재귀적 자기 개선은 지능이 더 많은 지능을 만들다가 인간이 무슨 일이 일어나는지 이해하지 못하는 지점으로 이어질 수 있음경쟁사의 선점, 기업의 생존, 이미 투입된 자금은 속도를 높이는 이유가 되지만, 경쟁은 불가피한 운명이 아니라 예산 승인과 개발 방향에 관한 결정들로 이루어짐잠…",
+    "score": 0,
+    "published_at": "2026-11-28T21:33:04+00:00",
+    "ai_summary": "AI는 이제 사람이 직접 판단하고 관여하는 역할이 줄어들 만큼 원하는 것을 설명하면 완성된 결과가 돌아오고 있습니다.\n일부 대형 AI 연구소들이 추구하는 재귀적 자기 개선은 인간이 이해할 수 없는 지능으로 이어질 수 있습니다.\nAI 개발 경쟁은 경쟁사의 선점이나 기업 생존 등 여러 요인으로 가속되지만, 이는 불가피한 운명이 아닌 결정들의 결과입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38021",
+    "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+    "url": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 현대 암호화 기술의 근간이 되는 수학적 난제도 곧 풀릴 수 있다고 경고함필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 최근 Anthropic의 AI가 해결한 것으로 보도된 리만 가설보다 수학적으로 어렵지 않다고 평가함일부 수학자들은 OpenAI와 Anthropic 등이 이미 효율적인 소인수분해 알고리듬이나 암호 해독 방법을 발견했지만, 사회적 혼란을 우려해 비공개로 유지하거나 정부에 판매했을 가능성을 제기함RSA와 타…",
+    "score": 0,
+    "published_at": "2026-11-28T20:50:22+00:00",
+    "ai_summary": "AI가 수십 년간 미해결 수학 문제를 풀면서, 수학자들이 현대 암호화 기술의 근간인 수학적 난제도 풀릴 수 있다고 경고합니다.\n필즈상 수상자 Peter Scholze는 AI가 공개키 암호를 깨는 것이 리만 가설보다 어렵지 않다고 평가했습니다.\n일부는 OpenAI 등이 이미 효율적인 암호 해독 방법을 발견했지만, 사회 혼란 우려로 비공개 중일 가능성을 제기합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38020",
+    "title": "Google, 곧 Android 개발자 주소를 전 세계에 공개",
+    "url": "https://news.hada.io/topic?id=38020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Google은 2027년 3월 1일부터 거래 사업자(trader)로 분류된 Android 개발자의 전화번호와 주소를 앱과 함께 전 세계 사용자에게 공개할 예정임개발자는 영국 법률과 EU 디지털서비스법(DSA) 에 따른 거래 사업자 해당 여부를 2027년 2월 1일까지 신고해야 함요구사항을 준수하지 않으면 앱 업데이트 배포가 차단될 수 있으며, 최종적으로 유럽뿐 아니라 전 세계 Play 스토어에서 앱이 삭제될 수 있음집에서 일하는 소규모 개발자는 자택 주소 노출을 우려하며, 일부는 주소 공개를 피하려고 사무실을 임차하고 있음Google은 Apple과…",
+    "score": 0,
+    "published_at": "2026-11-28T20:47:22+00:00",
+    "ai_summary": "Google은 2027년 3월 1일부터 Android 거래 사업자 개발자의 주소와 전화번호를 전 세계 사용자에게 공개할 예정입니다.\n개발자는 2027년 2월 1일까지 거래 사업자 해당 여부를 신고해야 하며, 미준수 시 앱 업데이트 배포가 차단될 수 있습니다.\n소규모 개발자들은 자택 주소 노출을 우려하며, 일부는 주소 공개를 피하려고 사무실을 임차하고 있습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Career",
+      "Other",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38016",
+    "title": "Novita, StreamLake 등은 ByteDance Ark 래퍼다",
+    "url": "https://news.hada.io/topic?id=38016&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38016&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Novita, StreamLake, Ant Digital의 일부 DeepSeek 요청 경로가 ByteDance Ark로 이어짐을 이미지 다운로드 주체, 요청 ID, 도구 호출 ID 등으로 추적함ZDR(데이터 무보관) 표시와 실제 요청 전달 경로 사이에 불일치가 드러남. Novita는 ZDR을 기본값으로 안내하지만, 재위탁 목록과 지원 답변만으로는 실제 처리 주체를 확인하기 어려움MiniMax 요청 전달은 업체들이 인정함. AtlasCloud, Novita, StreamLake가 전달한 요청에서 MiniMax의 보안 시스템이 프롬프트 내 URL을 열었으며, ZDR 요청도 포함됨일부 요청은 SiliconFlow → …",
+    "score": 0,
+    "published_at": "2026-11-28T19:38:07+00:00",
+    "ai_summary": "Novita, StreamLake 등 일부 AI 서비스 요청 경로가 ByteDance Ark로 이어짐이 추적되어 드러났습니다.\nZDR(데이터 무보관) 표시와 실제 요청 전달 경로 사이에 불일치가 발견되었고, MiniMax의 보안 시스템이 프롬프트 내 URL을 열었음이 확인되었습니다.\n이는 AI 서비스 제공업체의 실제 데이터 처리 주체 및 투명성 문제에 대한 의문을 제기합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Cloud",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38013",
+    "title": "16세기 지도첩 같은 3D 판타지 지도 만들기",
+    "url": "https://news.hada.io/topic?id=38013&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38013&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "The Game Dev Atlas는 게임 개발 기법을 마을별로 배치하고, 각 기법에 간결한 설명과 시각적 예제를 연결한 탐색형 지도임역사적 지도 자료와 타이포그래피를 바탕으로 미술 방향을 잡고, 글자와 색에 불완전함을 더해 오래된 지도첩의 질감을 구현함사실적인 섬 지형에는 절차적 생성 대신 실제 Kerguelen 섬의 고도 데이터를 활용함각 마을의 형태는 해당 개발 기법을 반영하며, 작은 절차적 건물 생성 시스템으로 건물에 다양성을 더함지도는 C와 Kaigen으로 구현했으며, 여러 차례 개선을 거쳐 야간 모드를 포함해 브라우저에서…",
+    "score": 0,
+    "published_at": "2026-11-28T18:37:17+00:00",
+    "ai_summary": "The Game Dev Atlas는 게임 개발 기법을 마을별로 배치하고 설명과 예시를 연결한 탐색형 3D 지도입니다.\n역사적 지도와 타이포그래피를 바탕으로 낡은 지도첩 질감을 구현했으며, 실제 Kerguelen 섬 고도 데이터를 활용해 지형을 만들었습니다.\n지도는 C와 Kaigen으로 구현되었고, 여러 개선을 거쳐 브라우저에서 야간 모드를 포함해 작동합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50682659",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "discussion_url": "https://news.ycombinator.com/item?id=50682659",
+    "summary": "",
+    "score": 225,
+    "published_at": "2026-11-28T22:12:15+00:00",
+    "ai_summary": "PocketBase가 GitHub에서 이전했습니다.\n이는 PocketBase 사용자 및 개발 커뮤니티에 중요한 변화입니다.\n해당 도구의 향후 개발 및 접근 방식에 영향을 미칠 수 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Database",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50681616",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50681616",
+    "summary": "",
+    "score": 336,
+    "published_at": "2026-11-28T20:19:37+00:00",
+    "ai_summary": "개발자가 샌프란시스코 국제공항(SFO)의 작은 라이브 복제품을 만들었습니다.\n실시간 데이터를 시각화하여 공항의 현재 상황을 보여주는 프로젝트입니다.\n흥미로운 개발 사례이자 개인 포트폴리오 프로젝트로 주목할 만합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50683565",
+    "title": "Lua as a Query Language",
+    "url": "https://remy.wang/blog/lua-ql.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50683565",
+    "summary": "",
+    "score": 40,
+    "published_at": "2026-11-29T00:09:06+00:00",
+    "ai_summary": "이 기사는 경량 스크립트 언어인 Lua를 쿼리 언어로 활용하는 방안을 탐구합니다.\nLua의 유연성과 임베딩 용이성을 활용하여 데이터 질의 처리 효율성을 높일 수 있음을 보여줍니다.\n특정 시스템에서 커스텀 쿼리 로직 구현에 관심 있는 개발자에게 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Database",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50681509",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "discussion_url": "https://news.ycombinator.com/item?id=50681509",
+    "summary": "",
+    "score": 314,
+    "published_at": "2026-11-28T20:07:37+00:00",
+    "ai_summary": "Google Gmail의 \"다른 주소로 메일 보내기\" 기능이 2027년 1월부로 종료됩니다.\n이 기능에 의존하는 사용자 및 서비스는 대안을 찾아야 할 필요가 있습니다.\n이는 Gmail의 API 및 서비스 연동 방식에 영향을 줄 수 있는 중요한 변경 사항입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Cloud",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50641990",
+    "title": "Optimizing Rustc's next trait solver",
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "discussion_url": "https://news.ycombinator.com/item?id=50641990",
+    "summary": "",
+    "score": 10,
+    "published_at": "2026-11-25T13:23:58+00:00",
+    "ai_summary": "이 기사는 Rust 컴파일러(rustc)의 차세대 트레이트 솔버 최적화에 대한 심층 분석을 제공합니다.\n컴파일러 내부 작동 방식과 성능 개선 과정을 다루며, Rust 언어의 핵심 시스템에 대한 이해를 돕습니다.\n언어 설계 및 컴파일러 개발에 관심 있는 개발자에게 특히 유용합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50676390",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+    "summary": "",
+    "score": 935,
+    "published_at": "2026-11-28T10:37:40+00:00",
+    "ai_summary": "이 예비 연구는 작업 제시 방식(Task Framing)이 Claude LLM의 코드 생성 능력에 미치는 영향을 탐구합니다.\n프롬프트 엔지니어링의 중요성과 LLM 성능 최적화 전략을 심층적으로 분석합니다.\nAI/ML 및 LLM 기반 코드 개발에 관심 있는 개발자에게 실질적인 통찰을 제공합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50679708",
+    "title": "Computer Disease (2020)",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50679708",
+    "summary": "",
+    "score": 211,
+    "published_at": "2026-11-28T17:12:25+00:00",
+    "ai_summary": "이 기사는 '컴퓨터 질병'이라는 은유를 통해 기술 시스템의 문제점과 취약성을 탐구합니다.\n하드웨어 및 소프트웨어 오류, 보안 위협, 시스템 전반의 건강 문제를 다룰 가능성이 높습니다.\n개발자들이 시스템 설계와 유지보수 시 고려해야 할 위험 요소를 생각하게 합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50678901",
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+    "summary": "",
+    "score": 699,
+    "published_at": "2026-11-28T15:55:54+00:00",
+    "ai_summary": "이 기사는 AI 모델의 성능을 의도적으로 또는 암묵적으로 저하시키는 행위가 '사보타주'에 해당한다고 주장합니다.\n이는 모델 학습 데이터 조작, 불투명한 업데이트 등으로 발생할 수 있는 문제점을 지적합니다.\nAI 모델의 윤리적 개발과 데이터 무결성 유지를 강조하는 중요한 논의입니다.",
+    "relevance_score": 0.88,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50682897",
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "url": "https://github.com/Zabaca/peat",
+    "discussion_url": "https://news.ycombinator.com/item?id=50682897",
+    "summary": "",
+    "score": 48,
+    "published_at": "2026-11-28T22:39:20+00:00",
+    "ai_summary": "Neon의 서버리스 PostgreSQL을 포크한 Peat 프로젝트를 소개합니다. PostgreSQL 18 및 19 버전을 지원하며, 개발자들이 데이터베이스를 효율적으로 활용할 수 있도록 돕습니다. 서버리스 환경에서 최신 PostgreSQL 기능을 경험할 수 있는 새로운 대안을 제시합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Database",
+      "Cloud",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50658063",
+    "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+    "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+    "discussion_url": "https://news.ycombinator.com/item?id=50658063",
+    "summary": "",
+    "score": 67,
+    "published_at": "2026-11-26T18:25:21+00:00",
+    "ai_summary": "PostgreSQL 18에서 19 버전으로 업그레이드할 때 변경되는 주요 사항들을 설명합니다. 새로운 기능, 성능 개선, 호환성 문제 등 개발자와 DBA가 알아야 할 중요한 정보를 제공합니다. 데이터베이스 관리 및 백엔드 개발에 매우 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Database",
+      "Backend",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50681878",
+    "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+    "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50681878",
+    "summary": "",
+    "score": 59,
+    "published_at": "2026-11-28T20:47:38+00:00",
+    "ai_summary": "아마존 CTO 베르너 보겔스가 2027년 이후의 기술 트렌드에 대한 예측을 공유합니다. 클라우드, AI, 분산 시스템 등 미래 기술의 방향성을 제시하며 개발자들에게 인사이트를 제공합니다. 앞으로의 기술 환경 변화를 예측하는 데 도움이 되는 자료입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Cloud",
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50676752",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+    "summary": "",
+    "score": 279,
+    "published_at": "2026-11-28T11:57:04+00:00",
+    "ai_summary": "허깅 페이스에서 배포된 GGUF LLM 모델에서 악성코드가 발견되어 2400명 이상의 사용자가 피해를 입었습니다. 이는 AI 모델 공급망 보안의 심각한 취약점을 드러냅니다.\nLLM을 사용하거나 개발하는 모든 개발자들은 모델 다운로드 및 사용 시 보안에 각별히 주의해야 합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50682432",
+    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "url": "https://trost.co/venndetta/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50682432",
+    "summary": "",
+    "score": 37,
+    "published_at": "2026-11-28T21:47:13+00:00",
+    "ai_summary": "Venndetta는 실세계 데이터를 기반으로 매일 새로운 벤 다이어그램 퍼즐을 제공하는 웹 기반 프로젝트입니다. 이는 'Show HN'에 소개된 새로운 아이디어의 애플리케이션입니다.\n데이터 시각화, 프론트엔드 개발, 그리고 사용자 참여형 콘텐츠 제작에 관심 있는 개발자에게 영감을 줄 수 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50681474",
+    "title": "Language Modeling Is Compression [pdf]",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "discussion_url": "https://news.ycombinator.com/item?id=50681474",
+    "summary": "",
+    "score": 80,
+    "published_at": "2026-11-28T20:03:12+00:00",
+    "ai_summary": "이 PDF 문서는 언어 모델링이 본질적으로 데이터 압축의 한 형태임을 주장하며, 두 분야 간의 근본적인 연결성을 탐구합니다. 이는 LLM의 작동 원리와 이론적 기반을 깊이 이해하는 데 중요합니다.\nAI/ML 및 LLM 연구자나 개발자들에게 언어 모델의 핵심 개념을 제공하는 매우 중요한 자료입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50678273",
+    "title": "Physics Breakthrough Simulator",
+    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "discussion_url": "https://news.ycombinator.com/item?id=50678273",
+    "summary": "",
+    "score": 166,
+    "published_at": "2026-11-28T14:52:45+00:00",
+    "ai_summary": "Physics Breakthrough Simulator는 물리학 분야의 획기적인 발견이나 개념들을 시뮬레이션하는 도구 또는 프로젝트를 의미합니다. 이는 복잡한 계산과 시각화 기술을 요구할 수 있습니다.\n과학적 컴퓨팅, 시뮬레이션 소프트웨어 개발, 또는 물리학 기반 게임 엔진 개발에 관심 있는 개발자에게 유용한 참고 자료가 될 수 있습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50680411",
+    "title": "Show HN: Pippin – Message your agents from any device",
+    "url": "https://pippin.chat",
+    "discussion_url": "https://news.ycombinator.com/item?id=50680411",
+    "summary": "",
+    "score": 29,
+    "published_at": "2026-11-28T18:17:58+00:00",
+    "ai_summary": "어떤 기기에서든 AI 에이전트와 메시지를 주고받을 수 있는 도구인 Pippin이 공개되었습니다.\n이는 사용자가 AI 에이전트를 효율적으로 제어하고 상호작용할 수 있게 돕습니다.\n개발자들은 이를 통해 에이전트 기반 애플리케이션 개발 및 관리를 간소화할 수 있을 것입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50677861",
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "discussion_url": "https://news.ycombinator.com/item?id=50677861",
+    "summary": "",
+    "score": 113,
+    "published_at": "2026-11-28T14:09:39+00:00",
+    "ai_summary": "이 기사는 Clojure를 이용해 실행 중인 네이티브 앱을 사용자나 AI가 동적으로 재프로그래밍하는 개념을 다룹니다.\n라이브 코딩 및 AI 기반의 실시간 애플리케이션 수정 가능성을 제시하여 개발 생산성 향상에 기여합니다.\n고급 프로그래밍 패러다임과 AI 지원 개발의 잠재력을 탐구하는 흥미로운 접근 방식입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50657937",
+    "title": "Nightmare mode: simulating disk failures",
+    "url": "https://antithesis.com/blog/2026/nightmare-mode/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50657937",
+    "summary": "",
+    "score": 33,
+    "published_at": "2026-11-26T18:13:10+00:00",
+    "ai_summary": "이 기사는 '악몽 모드'를 통해 디스크 장애를 시뮬레이션하여 시스템의 복원력을 테스트하는 중요성을 설명합니다.\n실제 운영 환경에서 발생할 수 있는 데이터 손실 및 서비스 중단에 대비하는 방법을 제시합니다.\n안정적인 백엔드, 클라우드 시스템 및 데이터베이스를 구축하는 개발자에게 필수적인 실천 지침을 제공합니다.",
+    "relevance_score": 0.88,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Backend",
+      "Cloud"
+    ]
+  }
+]
