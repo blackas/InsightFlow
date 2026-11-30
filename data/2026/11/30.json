@@ -1,0 +1,423 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38104",
+    "title": "양자내성 암호화 도입 현황",
+    "url": "https://developers.cloudflare.com/radar/glossary/#post-quantum-encryption-adoption",
+    "discussion_url": "https://news.hada.io/topic?id=38104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Cloudflare Radar가 전 세계 양자내성 암호화 도입 현황을 HTTPS 요청 트래픽과 고객 원본 서버 지원 비율로 보여줌트래픽 지표는 HTTPS 요청 중 양자내성 암호화가 적용된 비율을 측정함서버 지표는 스캔한 고객 원본 서버 중 양자내성 키 교환 알고리듬을 지원하는 비율을 측정함사용 중인 브라우저의 양자내성 암호화 지원 여부를 확인할 수 있음특정 호스트의 양자내성 TLS 키 교환 지원 여부도 확인할 수 있음도입 지표와 지원 확인트래픽 도입률은 HTTPS 요청 트래픽에서 양자내성 암호화가 차지하는 비율이며, 지표 정의를 …",
+    "score": 0,
+    "published_at": "2026-11-30T03:31:16+00:00",
+    "ai_summary": "Cloudflare Radar는 전 세계 양자내성 암호화 도입 현황을 트래픽과 서버 지원 비율로 측정합니다.\nHTTPS 요청 중 양자내성 암호화 적용 비율 및 고객 서버 지원 현황을 보여주며, 브라우저나 특정 호스트의 지원 여부도 확인 가능합니다.\n이는 개발자가 최신 보안 기술의 도입 수준을 파악하고 적용을 고려하는 데 유용합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38092",
+    "title": "AI가 바꾸는 일터에서 살아남기",
+    "url": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음. 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함AI 도입에 따른 격차는 기술 접근성뿐 아니라 실험할 시간과 자율성에서도 벌어짐. 납기 압박 속에서는 도구를 한 번 써 보고 결과가 미흡하면 학습을 포기하기 쉬움앞으로는 인건비 절감에 따른 노동 조건 악화, 반복 업무와 신뢰 기반 업무의 양극화, 소규모 사업의 확산이라는 세 가지 미래가 가능하며, 직업과 처지에 따라 동시에 뒤섞일 수도 있음AI로…",
+    "score": 0,
+    "published_at": "2026-11-30T00:31:01+00:00",
+    "ai_summary": "AI가 반복 업무를 저렴하게 처리함에 따라 일감과 수입 감소에 대비해 고객이 신뢰하는 판단 기반 업무를 늘려야 합니다.\nAI 도입 격차는 기술 접근성뿐 아니라 실험 시간과 자율성에서도 발생하며, 미래 일터는 노동 조건 악화, 업무 양극화, 소규모 사업 확산 등의 변화를 겪을 수 있습니다.\n개발자 역시 AI 시대에 필요한 역량과 전략을 고민해야 합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38091",
+    "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
+    "url": "https://news.hada.io/topic?id=38091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "\"에이전트를 위한 콘텐츠 엔진\" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능영수증/인보이스/랜딩페이지/소셜 카드를 React 컴포넌트로 한 번 작성하고, 같은 내용과 스타일을 이메일, 웹페이지, PDF에서 재사용이메일은 메일 클라이언트에 맞춘 테이블 기반 HTML과 일반 텍스트로, 웹페이지는 반응형 HTML로 출력하며, 소셜 카드나 배너는 PNG/SVG로 생성색상, 글꼴, 간격을 공통 테마에 정의해 이메일부터 PDF까지 같은 디자인을 적용하고, 자체 서버에서 브라우저나 외부 API 없이 렌…",
+    "score": 0,
+    "published_at": "2026-11-30T00:30:02+00:00",
+    "ai_summary": "Hyper Elements는 React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 한 번에 만드는 '콘텐츠 엔진' 라이브러리입니다.\n하나의 디자인으로 영수증/인보이스 등을 작성하고, 이메일은 메일 클라이언트용 HTML, 웹페이지는 반응형 HTML, 소셜 카드는 PNG/SVG로 재사용 가능합니다.\n공통 테마 정의 및 자체 서버 렌더링으로 효율적인 콘텐츠 생성을 지원합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38090",
+    "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+    "url": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI가 코드를 저렴하게 작성하는 시대에는 같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지가 엔지니어의 가치를 가름함고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 코드베이스에 대한 깊은 이해와 기술 커뮤니케이션임코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 에이전트에 자신 있게 반대할 판단력이 필요함좋은 글은 자동 채점하기 어렵고 AI 연구소도 소통보다 문제 해결 능력에 집중해 왔으므로, 기술 내용…",
+    "score": 0,
+    "published_at": "2026-11-30T00:20:02+00:00",
+    "ai_summary": "AI가 저렴하게 코드를 작성하는 시대에 엔지니어는 AI보다 더 잘할 수 있는 일로 가치를 증명해야 합니다.\n고난도 기술 외에 코드베이스에 대한 깊은 이해와 기술 커뮤니케이션 능력이 중요하며, AI가 놓치는 시스템 맥락을 파악하고 비효율적인 코드를 잡아낼 판단력이 필요합니다.\n좋은 글쓰기 능력 또한 AI 시대에 엔지니어의 핵심 역량이 될 것입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career",
+      "Language"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38088",
+    "title": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
+    "url": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Andrew Curran은 Anthropic이 이론적 암호해독에서 중대한 진전을 이뤘으며, 그 결과가 11월 17일 MIT CSAIL의 비공개 워크숍에서 발표됐다고 주장함근거로 워크숍 일정의 ‘Understanding the Anthropic results’ 세션명 변경과, 참석 학계 인사들이 참여한 새 암호학 검토 그룹의 출범을 연결함새 조직 Cryptography Incident Review Group은 21명으로 구성됐으며, Curran에 따르면 게시물 시점에는 ‘Forthcoming statement’라는 예고만 공개한 상태였음Curran은 Claude가 격자 기반 또는 관련 암호해독 기법을 진전시켰지만 배포…",
+    "score": 0,
+    "published_at": "2026-11-29T23:36:50+00:00",
+    "ai_summary": "Anthropic이 이론적 암호해독 분야에서 중대한 진전을 이루었으며, 이는 비공개 워크숍에서 발표될 예정입니다.\n워크숍 세션명 변경 및 새 암호학 검토 그룹 출범이 근거로 제시되었고, Claude AI가 격자 기반 암호해독 기법을 발전시켰을 가능성이 제기됩니다.\n이는 AI/ML 기술이 보안 분야에 미치는 잠재적 영향력을 보여줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38087",
+    "title": "MIT 암호학 워크숍에서 ‘Anthropic 결과 이해하기’ 패널이 열림",
+    "url": "https://news.hada.io/topic?id=38087&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38087&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "워크숍 일정의 패널 제목이 ‘Understanding the Anthropic results’에서 ‘Discussion’으로 변경됨변경 대상은 12:00~12:30 패널이며, 시간과 세션 유형은 그대로 유지됨수정은 index.html의 한 줄 교체로, 패널 제목만 바뀜같은 오전 일정에는 격자를 위한 양자 알고리듬과 코드 기반 암호분석을 위한 AI 발표가 배치되어 있음제공된 변경 내역에는 Anthropic 결과의 구체적 내용이나 패널 제목을 바꾼 이유가 없음패널 제목 변경커밋 fc671dd에서 index.html 의 일정 항목 한 줄을 삭제하고 한 줄을 추가함12:00~12:30 항목의…",
+    "score": 0,
+    "published_at": "2026-11-29T23:33:50+00:00",
+    "ai_summary": "MIT 암호학 워크숍에서 'Anthropic 결과 이해하기' 패널 제목이 'Discussion'으로 변경되었습니다.\n이는 단순한 일정 변경이었으나, 같은 세션에 양자 알고리듬과 AI 기반 암호분석 발표가 포함되어 있었습니다.\n변경 이유나 Anthropic 결과의 구체적 내용은 공개되지 않았습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38084",
+    "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+    "url": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI로 내게 맞는 앱을 직접 만드는 시대가 오면, 범용 앱 시장과 소프트웨어 엔지니어라는 직업 자체도 사라질 것으로 전망함Claude Apps로 Claude Artifacts를 시작 메뉴나 독에 놓을 수 있게 되면서, 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어진 것으로 봄5명 미만이 쓰는 소프트웨어는 구매보다 AI로 원하는 동작을 직접 만드는 쪽으로 이동할 수 있음. 기존 앱의 사용법을 배우거나 예상과 다른 동작에 맞출 필요가 없기 때문임조직 내부용 기업 소프트웨어에는 여러 사용자의 요구를 조율하고 시스템을 관찰, 유지, 적응…",
+    "score": 0,
+    "published_at": "2026-11-29T22:17:29+00:00",
+    "ai_summary": "AI가 개인 맞춤형 앱 생성을 쉽게 만들면서, 범용 앱 시장과 소프트웨어 엔지니어 직업의 종말이 예측됩니다.\nClaude Artifacts와 같은 도구는 개인용 소프트웨어 개발의 진입 장벽을 사실상 없애고 있습니다.\n이는 소규모 사용자 소프트웨어의 경우, 구매 대신 AI로 직접 만드는 시대로의 전환을 의미합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38078",
+    "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
+    "url": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "TrojanMaxxing은 LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 직접 검사하고 수정해, 학습이나 경사 기반 최적화 없이 시각적 백도어를 삽입하는 기법임Claude Opus 5.5와 Mythos 5.2 에이전트가 눈에 띄지 않는 시각적 트리거와 가중치 수정을 함께 설계함. 텍스트 프롬프트는 바꾸지 않고 트리거가 포함된 이미지만으로 공격자가 원하는 출력을 유도함실험에서 정상 입력 성능을 유지하면서 콘텐츠 모더레이션 공격 성공률 93~100%, OCR 공격 성공률 78~100% 를 기록함비활성 또는 약하게 활성화되는 뉴런을 재활용해 정상 동작…",
+    "score": 0,
+    "published_at": "2026-11-29T19:43:11+00:00",
+    "ai_summary": "TrojanMaxxing은 LLM 에이전트가 VLM 가중치를 직접 수정하여 학습 없이 시각적 백도어를 주입하는 기법입니다.\nClaude Opus 에이전트가 눈에 띄지 않는 시각적 트리거를 설계하여, 이미지 입력만으로 공격 의도 출력을 유도합니다.\n이 방법은 정상 성능을 유지하며 콘텐츠 모더레이션 및 OCR 공격에서 높은 성공률을 보였습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50693617",
+    "title": "Self-hosted software development factory",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50693617",
+    "summary": "",
+    "score": 64,
+    "published_at": "2026-11-29T23:36:19+00:00",
+    "ai_summary": "자체 호스팅 소프트웨어 개발 환경 구축에 대한 내용을 다룹니다. 개발 파이프라인, 버전 관리, 배포 등을 내부적으로 관리하는 방안을 제시합니다. 비용 절감, 보안 강화, 커스터마이징 유연성 등의 이점을 제공할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50693315",
+    "title": "Banned from Google?",
+    "url": "https://bannedfromgoogle.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50693315",
+    "summary": "",
+    "score": 353,
+    "published_at": "2026-11-29T23:02:27+00:00",
+    "ai_summary": "구글 서비스에서 계정 정지 또는 차단되는 상황을 다루는 것으로 보입니다. 정책 위반, 스팸 활동, 보안 문제 등 다양한 원인을 분석할 수 있습니다. 개발자 관점에서는 API 남용, 앱 정책 위반 등으로 인한 문제가 될 수 있습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Career",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50689903",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+    "summary": "",
+    "score": 203,
+    "published_at": "2026-11-29T17:12:02+00:00",
+    "ai_summary": "VLM(Vision-Language Model)에 백도어를 심는 새로운 공격 방식인 TrojanMaxxing을 설명합니다. 가중치 공간 프로그래밍을 통해 단 한 번의 시도로 모델에 악성 기능을 주입합니다. AI 모델 보안 취약점과 방어 전략에 대한 심층적인 분석을 제공합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50690043",
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+    "summary": "",
+    "score": 208,
+    "published_at": "2026-11-29T17:26:09+00:00",
+    "ai_summary": "거의 20억 개에 달하는 사용자 인증 정보가 공개적으로 접근 가능한 데이터베이스에 노출되었습니다. 이는 심각한 데이터 유출 사고이며, 개인 정보 보호와 보안에 대한 경각심을 일깨웁니다. 개발자들은 데이터베이스 보안, 접근 제어, 암호화 등의 중요성을 재인식해야 합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Database"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50671342",
+    "title": "So, I rewrote my game in C3",
+    "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50671342",
+    "summary": "",
+    "score": 78,
+    "published_at": "2026-11-27T20:29:30+00:00",
+    "ai_summary": "기존 게임을 새로운 프로그래밍 언어인 C3로 다시 작성한 경험을 공유합니다. 언어 선택의 이유, 마이그레이션 과정에서의 도전 과제, 성능 개선 또는 개발 경험 변화를 설명합니다. 언어 학습, 게임 개발, 시스템 프로그래밍에 관심 있는 개발자에게 유용합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50690685",
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50690685",
+    "summary": "",
+    "score": 713,
+    "published_at": "2026-11-29T18:35:02+00:00",
+    "ai_summary": "1유로짜리 이메일 서비스 판매가 불가능한 이유를 설명하는 기사입니다.\n이메일 인프라 유지보수, 보안, 스팸 방지 및 고객 지원 등 막대한 운영 비용을 강조합니다.\n값싼 서비스가 현실적으로 불가능한 기술적, 경제적 제약 요인을 분석합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Cloud",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50635246",
+    "title": "New York Ban AI Chatbot Toys for 5 Years",
+    "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "discussion_url": "https://news.ycombinator.com/item?id=50635246",
+    "summary": "",
+    "score": 38,
+    "published_at": "2026-11-24T21:49:50+00:00",
+    "ai_summary": "뉴욕시가 AI 챗봇 탑재 장난감의 판매 및 사용을 5년간 금지하는 조치를 발표했습니다.\n어린이 개인 정보 보호 및 잠재적 발달 영향에 대한 우려가 주된 이유로 제시되었습니다.\nAI 기술의 윤리적 사용과 규제 필요성에 대한 중요한 논의를 촉발하고 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50694304",
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "discussion_url": "https://news.ycombinator.com/item?id=50694304",
+    "summary": "",
+    "score": 77,
+    "published_at": "2026-11-30T00:53:27+00:00",
+    "ai_summary": "엔비디아가 올해 4분기 게이밍 GPU 공급량을 추가로 20-30% 삭감할 것으로 보도되었습니다.\n이는 전 세계적인 반도체 공급망 문제와 시장 수요 변화에 따른 조치로 해석됩니다.\n게이머뿐만 아니라 GPU를 활용하는 AI 개발자들에게도 영향을 미칠 수 있습니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50680841",
+    "title": "\"This message has been on the screen for almost two hours now.\"",
+    "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50680841",
+    "summary": "",
+    "score": 240,
+    "published_at": "2026-11-28T18:57:47+00:00",
+    "ai_summary": "“이 메시지가 거의 두 시간 동안 화면에 표시되어 있습니다”라는 문구는 시스템 오류나 애플리케이션 먹통 상황을 나타냅니다.\n이는 개발자에게 소프트웨어 안정성, 버그 수정, 그리고 사용자 경험 개선의 중요성을 상기시킵니다.\n시스템 디자인과 QA 프로세스의 중요성을 강조하는 사례로 볼 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50692592",
+    "title": "The End of Robot Learning and the Last Research Agenda",
+    "url": "https://vedder.io/misc/end_of_robot_learning.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50692592",
+    "summary": "",
+    "score": 53,
+    "published_at": "2026-11-29T21:48:10+00:00",
+    "ai_summary": "로봇 학습의 한계와 미래 연구 방향을 제시하며, 인공지능 분야의 중요한 논점을 다룹니다.\n자율 학습 로봇 시스템 개발에 대한 심층적인 고민을 유도하고, 개발자들이 로봇 공학의 다음 단계를 이해하는 데 도움을 줍니다.\n미래 로봇 기술 발전의 주요 과제를 조명하고, 연구 개발의 최종 목표를 논의합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50693631",
+    "title": "Porting Old Llamasoft Games to iOS",
+    "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50693631",
+    "summary": "",
+    "score": 21,
+    "published_at": "2026-11-29T23:37:49+00:00",
+    "ai_summary": "오래된 Llamasoft 게임들을 iOS 플랫폼으로 포팅하는 과정을 상세히 다룹니다.\n레거시 코드 작업, 게임 개발 기술, 그리고 모바일 환경으로의 이식 문제를 조명합니다.\n개발자들이 크로스플랫폼 포팅 및 최적화 기법을 배우는 데 유용합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50687448",
+    "title": "Borland's DOS compilers, rebuilt from their own binaries",
+    "url": "https://github.com/abedegno/borland-reborn",
+    "discussion_url": "https://news.ycombinator.com/item?id=50687448",
+    "summary": "",
+    "score": 207,
+    "published_at": "2026-11-29T12:51:39+00:00",
+    "ai_summary": "Borland의 DOS용 컴파일러들을 기존 바이너리로부터 재구축하는 과정을 다룹니다.\n리버스 엔지니어링, 저수준 프로그래밍, 그리고 컴파일러 재설계 기술에 대한 심층적인 분석을 제공합니다.\n개발자들이 레거시 시스템과 컴파일러의 작동 방식을 이해하는 데 귀중한 자료입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50665337",
+    "title": "The Math Behind Counter-Strike Surfing",
+    "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+    "discussion_url": "https://news.ycombinator.com/item?id=50665337",
+    "summary": "",
+    "score": 313,
+    "published_at": "2026-11-27T10:47:20+00:00",
+    "ai_summary": "카운터 스트라이크의 '서핑' 플레이 방식 뒤에 숨겨진 수학적, 물리적 원리를 분석합니다.\n게임 엔진 내의 물리 시뮬레이션 구현과 관련된 복잡한 계산을 설명합니다.\n게임 개발자나 물리 엔진에 관심 있는 개발자에게 유용한 통찰을 제공합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Other",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50693910",
+    "title": "Rumours about AI lab cracking RSA-2048",
+    "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50693910",
+    "summary": "",
+    "score": 10,
+    "published_at": "2026-11-30T00:04:36+00:00",
+    "ai_summary": "특정 AI 연구소가 RSA-2048 암호화를 해독했다는 소문에 대해 다룹니다.\n이 소문이 사실이라면 인공지능과 보안 분야에 엄청난 파급 효과를 가져올 것입니다.\nAI의 능력과 현대 암호화 기술의 미래에 대한 중요한 논의를 촉발합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50678242",
+    "title": "An exhaustive review of design tool hover areas",
+    "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+    "discussion_url": "https://news.ycombinator.com/item?id=50678242",
+    "summary": "",
+    "score": 191,
+    "published_at": "2026-11-28T14:49:00+00:00",
+    "ai_summary": "디자인 도구의 호버(hover) 영역 처리 방식에 대한 포괄적인 리뷰를 제공합니다.\n사용자 인터페이스(UI) 디자인 및 사용자 경험(UX) 구현의 중요성을 강조합니다.\n프런트엔드 개발자 및 UI/UX 디자이너에게 유용한 정보와 개선 방안을 제시합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50670180",
+    "title": "A Completely Useless Instruction?",
+    "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50670180",
+    "summary": "",
+    "score": 51,
+    "published_at": "2026-11-27T18:36:01+00:00",
+    "ai_summary": "이 기사는 겉보기에는 무의미해 보이는 특정 명령어에 대해 깊이 분석합니다.\n해당 명령어가 시스템 성능, 안정성 또는 보안에 미칠 수 있는 예상치 못한 영향을 탐구합니다.\n개발자들이 놓치기 쉬운 저수준의 기술적 세부사항과 그 함의를 이해하는 데 도움을 줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Security",
+      "Backend"
+    ]
+  }
+]
