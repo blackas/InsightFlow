@@ -1,0 +1,740 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38188",
+    "title": "동형 암호화된 Llama 3.1 8B, 초당 1.7토큰으로 실행",
+    "url": "https://news.hada.io/topic?id=38188&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38188&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Bel은 질문을 암호화한 상태로 처리하고 답변을 생성하는 채팅 도우미임입력한 메시지를 토큰으로 분할한 뒤 각 토큰을 기기에서 암호화하고, Bel이 암호화된 토큰을 처리함답변은 브라우저에서 복호화하며, 서비스 측에 따르면 프롬프트와 답변을 모두 볼 수 없음응답 속도는 일반적인 비암호화 LLM보다 느리며, 서비스 본문 기준 초당 약 2토큰임현재 연구 프리뷰 단계로, 실제 민감한 데이터를 입력하지 말아야 함암호화된 채팅 처리 방식Bel은 사용자의 질문이 암호화된 상태를 유지하면서 답변하는 채팅 도우미임메시지 처리…",
+    "score": 0,
+    "published_at": "2026-12-01T10:49:25+00:00",
+    "ai_summary": "Bel은 사용자 질문을 암호화된 상태로 처리하고 답변을 생성하는 채팅 도우미입니다. 입력된 메시지는 기기에서 암호화되어 Bel이 처리하며, 답변은 브라우저에서 복호화됩니다. 이는 민감한 데이터 처리 시 보안을 강화하지만, 비암호화 LLM보다 응답 속도가 느립니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38186",
+    "title": "보안은 늘 다음 차례였다 – AI 업무 환경 보안 점검표를 만들고 건네기까지",
+    "url": "https://news.hada.io/topic?id=38186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI로 일하는 속도를 높이는 데 집중하는 동안 보안은 늘 새 기능 다음 순서로 밀림 Johann Rehberger가 말한 \"일탈의 정상화\"처럼, 임시 지름길이 기준이 되고 공격당한 적 없다는 사실을 안전하다는 뜻으로 착각하는 상태밀린 원인을 의지 부족보다 \"어디까지 하면 충분한가\"를 정할 기준이 없었던 데서 찾고, 점수로 재고 주기적으로 다시 재는 점검표를 만듦비슷한 고민을 먼저 한 사례를 뼈대로 삼음 martinfowler.com의 Korny Sietsma 글, Trail of Bits가 공개한 Claude Code 설정, Simon Willison의 lethal trifecta, Meta의 R…",
+    "score": 0,
+    "published_at": "2026-12-01T10:32:40+00:00",
+    "ai_summary": "AI 개발 속도에 집중하느라 보안이 늘 후순위로 밀리는 문제를 지적합니다. '일탈의 정상화'처럼 임시 방편이 기준이 되는 현상을 막기 위해 AI 업무 환경 보안 점검표를 만들었습니다. 이는 기존 보안 전문가들의 사례를 뼈대로 삼아 AI 시스템 보안의 기준을 제시합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Security",
+      "AI/ML",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38185",
+    "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
+    "url": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "최근 채용, 면접 과정을 지켜보면서 \"요즘 면접관들도 지원자 이력서를 검토하거나 질문을 정리할 때 LLM을 꽤 많이 쓰지 않을까?\" 하는 생각이 들었습니다. 그런데 막상 외부 LLM에 이력서를 그대로 넣자니 지원자의 이름, 연락처, 주소 같은 개인정보가 외부로 유출될 수 있고, 그렇다고 매번 수작업으로 가명 처리를 하거나 아예 LLM 사용을 막아버리면 오히려 업무 효율을 크게 저해하는 문제가 생깁니다.이 문제를 프록시로 자동화해 보려 해도 한국어 환경에서는 두 가지 걸림돌이 있습니다. 정규식만으로는 이력서나 대화 속 한국어 인명과 비정형 주소를 잡기 어렵고, 반대로 일반 NER 모델을 붙이면 \"이순신 장군의 명량해전 전략 알려줘\" 같은 일반 지식 질의에서도 위인명이나 공개 지명까지 마스킹해 LLM의 답변 품질이 떨어집니다.이를 위해 로컬에서 동작하는 오픈소스 한국어 LLM 개인정보 보안 프록시 KoTag Guard와 전용 모델 kotag-guard-0.8B를 공개합니다.…",
+    "score": 0,
+    "published_at": "2026-12-01T08:37:11+00:00",
+    "ai_summary": "KoTag Guard는 로컬에서 동작하는 오픈소스 한국어 LLM 프록시로, 개인정보 유출 없이 LLM을 활용할 수 있게 합니다. 이력서 등에서 고객명과 같은 민감한 한국어 인명을 마스킹하지만, 위인명 등 일반 지식은 구분하여 마스킹하지 않습니다. 이를 통해 LLM의 답변 품질을 유지하면서 개인정보 보안 문제를 해결합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "LLM",
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38172",
+    "title": "The Last Boring Slide - 스스로 고쳐 쓰는 AI 발표 자료",
+    "url": "https://news.hada.io/topic?id=38172&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38172&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "평범한 슬라이드로 시작해, 화면 속 커서가 ‘이 슬라이드는 별로다’ 라고 쓰고 디자인을 고치기 시작하는 인터랙티브 3D 발표 자료AI가 다음 세대 AI를 만드는 데 기여하면 개발 속도가 얼마나 빨라질 수 있는지를 점점 커지는 도미노와 날짜마다 크기가 달라지는 2027년 달력으로 보여줌마지막에는 목표가 1도만 어긋나도 거리가 멀어질수록 오차가 커지는 모습으로 AI 정렬 문제를 보여줌공개한 니키타(@fluxxrider)에 따르면, 프롬프트 한 번으로 약 40분 만에 제작했으며 비용은 Opus 5.5 API 요금으로 환산해 약 90달러였음. 사…",
+    "score": 0,
+    "published_at": "2026-12-01T02:20:02+00:00",
+    "ai_summary": "AI가 스스로 발표 자료를 고쳐 쓰는 인터랙티브 3D 프레젠테이션 'The Last Boring Slide'를 소개합니다. AI가 다음 세대 AI를 만드는 데 기여하는 모습과 AI 정렬 문제를 시각적으로 보여줍니다. 이 발표 자료는 프롬프트 한 번으로 단시간에 제작되었음을 강조합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38169",
+    "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+    "url": "https://news.hada.io/topic?id=38169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "응용 AI 엔지니어 채용에서는 실제 사용자 문제를 풀고, 서비스 규모에 맞게 시스템을 설계하는 능력을 중요하게 봄. 기존 소프트웨어 개발 경험도 여기에 활용할 수 있음포트폴리오는 실제 사용자가 있는 문제 하나를 깊게 파고들어 만들 것. 작은 프로젝트라도 직접 써 본 사람의 피드백을 받아 개선한 과정이 있으면 설계 판단을 보여줄 수 있음이력서에는 내가 맡은 일과 그 결과를 구체적으로 적음. 어떤 데이터와 지표로 평가했고, 내가 바꾼 부분이 결과를 얼마나 개선했는지 드러내는 게 중요함영상에서 소개한 OpenAI 채용 사…",
+    "score": 0,
+    "published_at": "2026-12-01T02:10:01+00:00",
+    "ai_summary": "전 Codex 개발자가 2027년 AI 엔지니어가 되기 위한 조언을 공유합니다. 실제 사용자 문제를 해결하고 시스템을 설계하는 능력이 중요하며, 포트폴리오에는 깊이 있는 프로젝트와 사용자 피드백 반영 과정을 담아야 합니다. 이력서에는 구체적인 업무 결과와 기여도를 명확히 제시하는 것이 핵심입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Career",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38167",
+    "title": "Show GN: 비밀 산타 - 이모지 3개와 힌트 한 줄로 남기는 익명 크리스마스 편지",
+    "url": "https://news.hada.io/topic?id=38167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "내 썰매 링크를 공유하면 친구들이 로그인 없이 이모지 3개, 힌트 한 줄, 편지를 남기고 12월 25일 자정에 한꺼번에 열어볼 수 있는 웹서비스입니다. 가입이나 로그인 없이 데모 썰매(https://bimil-santa.xyz/s/demo)에서 작성과 개봉 화면을 바로 체험해 보실 수 있습니다.연말마다 선물이나 롤링페이퍼를 주고받고 싶다가도 로그인·앱 설치가 번거로워 흐지부지되는 경우가 많아 직접 만들었습니다. 기존 롤링페이퍼 서비스와 달리 수신자가 링크를 열었을 때 12월 25일 00:00 KST 이전에는 Supabase DB RPC 레벨에서 보낸 사람과 편지 본문을 마스킹해 이모지와 힌트만 보이도록 제한했습니다.스택: Vite, React, TypeScript, Tailwind CSS, Supabase, Cloudflare Pages…",
+    "score": 0,
+    "published_at": "2026-12-01T01:24:04+00:00",
+    "ai_summary": "'비밀 산타'는 익명으로 이모지와 힌트, 편지를 남기고 12월 25일에 개봉하는 웹서비스입니다. 로그인 없이 친구들과 공유 가능하며, 수신자가 링크를 열어도 특정 시점까지 편지 본문은 마스킹됩니다. Vite, React, Supabase 등을 활용한 웹 서비스 개발 사례를 보여줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Backend",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50707834",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+    "summary": "",
+    "score": 684,
+    "published_at": "2026-11-30T22:55:32+00:00",
+    "ai_summary": "Anthropic의 격자 암호학(Lattice Cryptography) 연구 결과에 대한 초기 평가를 다룹니다.\n이는 양자 컴퓨팅 시대의 보안 기술인 격자 기반 암호화와 관련된 내용입니다.\n보안 및 암호학 분야의 개발자와 연구자에게 매우 관련성 높은 주제입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Security",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50710269",
+    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50710269",
+    "summary": "",
+    "score": 178,
+    "published_at": "2026-12-01T03:08:58+00:00",
+    "ai_summary": "클라우드플레어(Cloudflare)의 Clairic System One 추출 모델이 오픈 가중치(Open-Weight)로 공개되었습니다.\n이는 AI/ML 모델에 대한 접근성을 높여 개발자들이 활용할 수 있음을 의미합니다.\nAI/ML, 클라우드 기술 및 오픈소스 도구 분야 개발자에게 매우 유용합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50712416",
+    "title": "Hetzner Inference API",
+    "url": "https://www.hetzner.com/ai/inference-api/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50712416",
+    "summary": "",
+    "score": 202,
+    "published_at": "2026-12-01T08:51:47+00:00",
+    "ai_summary": "Hetzner에서 제공하는 추론(Inference) API에 대한 기사입니다.\n클라우드 기반 머신러닝 모델의 추론 기능을 제공하는 API로 추정됩니다.\nAI/ML 모델 배포 및 백엔드 시스템 개발에 관심 있는 개발자들에게 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50705136",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "url": "https://www.crowdgpt.net/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50705136",
+    "summary": "",
+    "score": 484,
+    "published_at": "2026-11-30T19:48:01+00:00",
+    "ai_summary": "CrowdGPT는 협력적으로 훈련된 인공지능 시스템에 대한 내용을 다룹니다.\n'GPT'라는 명칭에서 LLM과 관련이 깊음을 알 수 있으며, 집단 학습 방식을 다룰 것으로 예상됩니다.\nAI 및 LLM 분야 개발자들에게 흥미로운 주제가 될 것입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50707904",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "discussion_url": "https://news.ycombinator.com/item?id=50707904",
+    "summary": "",
+    "score": 276,
+    "published_at": "2026-11-30T23:00:42+00:00",
+    "ai_summary": "정수 및 모듈 격자를 위한 '은하계적 준다항식 양자 알고리즘'에 대한 연구 논문(PDF)입니다.\n양자 컴퓨팅, 고급 암호학 및 수론 분야의 매우 전문적이고 이론적인 내용을 다룹니다.\n양자 알고리즘 개발 및 관련 분야 연구자에게 매우 중요한 주제입니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Security",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50685007",
+    "title": "Chez Scheme from a Clojurian Perspective",
+    "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
+    "discussion_url": "https://news.ycombinator.com/item?id=50685007",
+    "summary": "",
+    "score": 17,
+    "published_at": "2026-11-29T04:30:22+00:00",
+    "ai_summary": "스킴 언어의 한 종류인 Chez Scheme을 클로저 개발자의 관점에서 분석한 글입니다.\n두 언어 간의 유사점과 차이점, 그리고 각각의 특징을 조명합니다.\n함수형 프로그래밍 언어에 관심 있는 개발자에게 유익한 내용을 담고 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50688056",
+    "title": "The Exponential Rise of Agent Instruction Files",
+    "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50688056",
+    "summary": "",
+    "score": 9,
+    "published_at": "2026-11-29T14:10:50+00:00",
+    "ai_summary": "AI 에이전트의 작동 방식을 정의하는 '명령 파일'의 사용이 급증하는 현상을 다룹니다.\n이는 LLM 기반 에이전트 개발의 핵심적인 트렌드를 보여줍니다.\n에이전트의 복잡성이 증가함에 따라 명령 파일의 중요성이 커지고 있음을 시사합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50708657",
+    "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+    "url": "https://adventofpuzzles.io/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50708657",
+    "summary": "",
+    "score": 253,
+    "published_at": "2026-12-01T00:01:11+00:00",
+    "ai_summary": "25가지 논리 퍼즐로 구성된 어드벤트 캘린더를 제공하는 프로젝트입니다.\n개발자의 문제 해결 능력과 논리적 사고를 훈련하는 데 도움이 됩니다.\n코딩 챌린지를 즐기는 개발자들에게 흥미로운 학습 기회가 될 수 있습니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Other",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50712143",
+    "title": "C++ Needs to Catch Up, and Fast",
+    "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+    "discussion_url": "https://news.ycombinator.com/item?id=50712143",
+    "summary": "",
+    "score": 118,
+    "published_at": "2026-12-01T08:18:00+00:00",
+    "ai_summary": "C++ 언어가 현대 개발 환경에서 빠르게 변화해야 할 필요성을 주장하는 글입니다.\n언어의 발전 방향과 개선이 필요한 영역에 대한 논의를 담고 있습니다.\nC++ 생태계와 미래에 관심 있는 개발자들에게 중요한 시사점을 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50706614",
+    "title": "Usb2shell: Root on Linux from a USB Plug-In",
+    "url": "https://usb2shell.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50706614",
+    "summary": "",
+    "score": 280,
+    "published_at": "2026-11-30T21:26:04+00:00",
+    "ai_summary": "USB 장치 연결만으로 리눅스 시스템에서 루트 권한을 획득할 수 있는 취약점 또는 도구인 'Usb2shell'에 대한 내용입니다.\n이는 USB 장치 보안의 중요성을 강조하며, 잠재적인 위협과 방어 전략에 대한 경각심을 일깨웁니다.\n시스템 보안에 관심 있는 개발자들에게 필수적인 정보입니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50699609",
+    "title": "We Must Pace the Frontier, Part 2",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "discussion_url": "https://news.ycombinator.com/item?id=50699609",
+    "summary": "",
+    "score": 518,
+    "published_at": "2026-11-30T13:35:52+00:00",
+    "ai_summary": "인공지능 기술 발전의 속도와 방향에 대한 논의를 이어가는 글입니다.\n기술 혁신의 윤리적, 사회적, 정책적 함의를 고찰하며, 인류가 기술의 진보를 어떻게 관리해야 할지에 대한 질문을 던집니다.\nAI 연구자와 개발자들이 자신의 작업에 대한 더 넓은 시야를 가질 수 있도록 돕습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50686422",
+    "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+    "url": "https://github.com/Th0rgal/satmux",
+    "discussion_url": "https://news.ycombinator.com/item?id=50686422",
+    "summary": "",
+    "score": 124,
+    "published_at": "2026-11-29T09:50:16+00:00",
+    "ai_summary": "BBR TCP 멀티플렉싱을 통해 기내 Wi-Fi 속도를 3.6배 향상시키는 'Satmux' 기술을 소개합니다.\n이는 지연 시간이 긴 네트워크 환경에서 데이터 전송 효율을 극대화하는 방법을 제시합니다.\n네트워크 성능 최적화와 백엔드 개발에 관심 있는 이들에게 중요한 기술적 통찰을 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50707490",
+    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "url": "https://bel.belfortlabs.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50707490",
+    "summary": "",
+    "score": 195,
+    "published_at": "2026-11-30T22:27:19+00:00",
+    "ai_summary": "동형 암호화된 상태에서 Llama 3.1 8B 모델을 초당 1.7 토큰의 속도로 실행한 연구 결과입니다.\n민감한 데이터의 프라이버시를 보호하면서 LLM을 활용하는 보안 기술의 진전을 보여줍니다.\nAI/ML, LLM 및 보안 분야에 종사하는 개발자와 연구자에게 매우 중요한 이정표가 될 수 있습니다.",
+    "relevance_score": 0.98,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50709585",
+    "title": "Post-quantum cryptography is still safe",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50709585",
+    "summary": "",
+    "score": 139,
+    "published_at": "2026-12-01T01:34:31+00:00",
+    "ai_summary": "양자 컴퓨터 시대에 대비하는 양자 후 암호화(PQC)는 여전히 안전한 것으로 평가됩니다.\n기존 암호화 방식에 대한 양자 공격 위협이 커지면서 PQC의 중요성이 부각되고 있습니다.\n개발자는 미래 보안 시스템 설계 시 PQC 표준 채택을 고려해야 합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50706635",
+    "title": "Writing a paper is no longer a signal",
+    "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50706635",
+    "summary": "",
+    "score": 257,
+    "published_at": "2026-11-30T21:27:13+00:00",
+    "ai_summary": "학술 논문 작성이 과거와 같은 경력 신호로서의 가치를 잃어가고 있다는 분석입니다.\n빠르게 변화하는 기술 환경에서 논문 외의 실질적인 프로젝트 기여가 더 중요해지고 있습니다.\n개발자들은 실제 개발 역량과 오픈소스 활동 등으로 자신을 증명해야 합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Career",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50703563",
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50703563",
+    "summary": "",
+    "score": 227,
+    "published_at": "2026-11-30T18:11:45+00:00",
+    "ai_summary": "DoorDash가 LLM 기반 검색 비용을 정확도 손실 없이 98% 절감하는 데 성공했습니다.\n모델 최적화, 프롬프트 엔지니어링 및 효율적인 인프라 활용을 통해 비용을 줄였습니다.\nLLM을 프로덕션 환경에 적용하려는 개발자들에게 중요한 비용 절감 사례와 기술적 통찰을 제공합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "LLM",
+      "AI/ML",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50704184",
+    "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+    "discussion_url": "https://news.ycombinator.com/item?id=50704184",
+    "summary": "",
+    "score": 198,
+    "published_at": "2026-11-30T18:56:37+00:00",
+    "ai_summary": "넷플릭스가 저화질 미디어를 프로덕션급 HDR로 변환하는 GlowNet 기술을 개발했습니다.\n이 AI 기반 시스템은 기존 미디어의 시각적 품질을 크게 향상시켜 사용자 경험을 개선합니다.\n이는 비디오 처리, AI/ML 모델 배포 및 대규모 미디어 서비스 운영에 대한 통찰을 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Backend",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50702171",
+    "title": "A Visual Guide to Agent Harnesses",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "discussion_url": "https://news.ycombinator.com/item?id=50702171",
+    "summary": "",
+    "score": 317,
+    "published_at": "2026-11-30T16:45:17+00:00",
+    "ai_summary": "에이전트 하네스(Agent Harnesses)의 개념과 작동 방식을 시각적으로 설명하는 가이드입니다.\n에이전트 시스템을 개발, 테스트 및 배포하는 데 필요한 도구와 프레임워크를 다룹니다.\nAI 에이전트의 효율적인 개발 및 관리 방법을 이해하는 데 도움을 줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50710127",
+    "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+    "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50710127",
+    "summary": "",
+    "score": 56,
+    "published_at": "2026-12-01T02:45:29+00:00",
+    "ai_summary": "전국 항공편 운항 중단을 초래했던 FAA 시스템 장애의 원인이 파악되었습니다.\n이는 복잡한 레거시 시스템의 유지보수 부족과 소프트웨어 버그가 복합적으로 작용한 결과입니다.\n개발자는 견고한 시스템 설계, 철저한 테스트, 그리고 적절한 유지보수의 중요성을 상기해야 합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Backend",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50698903",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "discussion_url": "https://news.ycombinator.com/item?id=50698903",
+    "summary": "",
+    "score": 894,
+    "published_at": "2026-11-30T12:24:47+00:00",
+    "ai_summary": "Nvdriver는 엔비디아 GPU를 위한 클린룸 방식의 오픈소스 Rust 기반 리눅스 커널 드라이버입니다.\n이는 독점적인 엔비디아 드라이버에 대한 대안을 제시하며, 리눅스 시스템에서 하드웨어 지원을 개선하는 데 기여합니다.\nRust의 시스템 프로그래밍 역량을 보여주는 중요한 프로젝트입니다.",
+    "relevance_score": 1.0,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50684523",
+    "title": "Reading unreadable tapes: A universal reader for mini QIC cartridges",
+    "url": "https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader",
+    "discussion_url": "https://news.ycombinator.com/item?id=50684523",
+    "summary": "",
+    "score": 23,
+    "published_at": "2026-11-29T02:47:05+00:00",
+    "ai_summary": "이 기사는 읽을 수 없게 된 미니 QIC 카트리지 테이프를 위한 범용 리더기 개발에 대한 내용을 다룹니다.\n이는 오래된 데이터를 복구하고 아카이빙하는 기술적 과제를 해결하려는 시도입니다.\n하드웨어 인터페이스 및 데이터 복구 기술에 관심 있는 개발자에게 유용합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Other",
+      "Tool",
+      "Database"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50704595",
+    "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+    "url": "https://devicedaw.github.io/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50704595",
+    "summary": "",
+    "score": 168,
+    "published_at": "2026-11-30T19:18:14+00:00",
+    "ai_summary": "Device는 Mac, Windows, Linux를 지원하는 무료 오픈소스 디지털 오디오 워크스테이션(DAW)입니다.\n이 프로젝트는 크로스 플랫폼 애플리케이션 개발과 오디오 처리 기술에 관심 있는 개발자에게 흥미로울 것입니다.\n음악 제작 소프트웨어 분야의 오픈소스 대안을 제시합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://x.com/liquidai/status/2126374995399975380",
+    "title": "d1.3-ultra (2 minute read)",
+    "url": "https://x.com/liquidai/status/2126374995399975380",
+    "discussion_url": "https://x.com/liquidai/status/2126374995399975380",
+    "summary": "d1.3-ultra is a decision model that is trained on real scanned documents, receipts, tables and long reports, and dates in local formats. It can rank options, extract data, and note time spans in audio. The model is available now in Liquid console.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "d1.3-ultra는 실제 문서와 날짜 형식으로 훈련된 의사결정 모델입니다. 옵션 순위 지정, 데이터 추출, 오디오 시간 기록이 가능하며, Liquid 콘솔에서 사용 가능합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "title": "Does Task Framing Change How Claude Code Works? (9 minute read)",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "discussion_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "summary": "A preliminary experiment told Claude Code its output would become AI training data, with the model and tasks unchanged. Its GPU code quality first fell 25%, but the gap shrank to an inconclusive 7% in a larger rerun.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "Claude Code에 출력물이 AI 훈련 데이터가 될 것이라고 알리자 GPU 코드 품질이 초기 25% 하락했으나, 재실험에서는 격차가 7%로 줄어들어 결론은 불확실합니다. 이는 LLM의 작업 프레이밍이 코드 생성 품질에 영향을 미칠 수 있음을 시사합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Language"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://pengandy.com/blog/2026/evals/",
+    "title": "The State of AI Evaluation: Models, Agents, Products, and Physical AI (27 minute read)",
+    "url": "https://pengandy.com/blog/2026/evals/",
+    "discussion_url": "https://pengandy.com/blog/2026/evals/",
+    "summary": "Business should choose models based on benchmarks, but it is their own private evals that ship products. They need to build their own private suites from real work, and test their tests. Cost and effort should be considered on the same axis as quality. For physical AI, budget for reality.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "기업은 벤치마크 대신 실제 업무 기반의 자체 평가를 통해 AI 제품을 출시해야 합니다. 평가 도구 자체를 검증하고, 품질과 함께 비용 및 노력을 고려해야 하며, 물리적 AI에는 현실적인 예산을 책정해야 합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
+    "title": "Comments on Anthropic's Strategy (67 minute read)",
+    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
+    "discussion_url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
+    "summary": "Anthropic's strategy is likely to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, then finish the intelligence explosion to gamble on a pivotal act. The strategy is deeply flawed. Before wielding the sword, you have a responsibility to try in desperation to find a better alternative. There are only a few months left to prevent AI from extinguishing humanity and all of the future value it could create. Anthropic needs to reco",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "Anthropic의 전략(빠른 AI 개발, 정렬 연구, 지능 폭발)은 심각한 결함이 있으며, 저자는 인류 멸종을 막기 위해 몇 달밖에 남지 않았다고 경고하며 Anthropic이 전략을 재고할 것을 촉구합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "title": "NVIDIA Releases Nemotron's 30B Image Generator (8 minute read)",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "discussion_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "summary": "Nemotron-Labs-Image generates images one visual token at a time, activating 3 billion of its 30 billion parameters per step. NVIDIA released the model weights, visual tokenizer, and inference code. Its broader framework for creating editable webpages, slides, and figures awaits legal clearance.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "NVIDIA가 300억 파라미터 규모의 Nemotron-Labs-Image 이미지 생성 모델을 공개했습니다. 이 모델은 한 번에 하나의 시각적 토큰을 생성하며, 모델 가중치, 시각적 토크나이저, 추론 코드가 제공됩니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/adventists-ai/sophon-realtime",
+    "title": "Sophon-Realtime v1 (GitHub Repo)",
+    "url": "https://github.com/adventists-ai/sophon-realtime",
+    "discussion_url": "https://github.com/adventists-ai/sophon-realtime",
+    "summary": "Sophon-Realtime v1 is an open full-duplex voice model family. The model listens while users talk, hears how they say things, and answers with a voice that laughs, sighs, and breathes when the moment calls for it. The 4B model runs on one 24 GB GPU or a 16 GB Mac. Sophon-Realtime can switch between English and Chinese at any time. Live demos are available.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "Sophon-Realtime v1은 사용자와 동시에 듣고 말하며, 감정을 담아 자연스럽게 응답하는 오픈 풀 듀플렉스 음성 모델입니다. 4B 모델은 24GB GPU 또는 16GB Mac에서 실행 가능하며 영어/중국어 전환을 지원합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/NVIDIA/auto-ontology",
+    "title": "Auto Ontology (GitHub Repo)",
+    "url": "https://github.com/NVIDIA/auto-ontology",
+    "discussion_url": "https://github.com/NVIDIA/auto-ontology",
+    "summary": "Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, and API. The context contains what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. Auto Ontology enables developers to discover, ground, validate, expose, and learn context. It leads on the BIRD-Interact and BEAVER benchmarks, which ",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "Auto Ontology는 기업 메타데이터에서 컨텍스트를 자동으로 구축하고 시스템 전반의 정의를 통합하는 오픈 라이브러리입니다. 개발자가 컨텍스트를 발견, 검증, 노출, 학습할 수 있도록 지원하며, 관련 벤치마크에서 우수한 성능을 보입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Database",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Code-Driven Illustrations Are More Useful Than Image Models (4 minute read)",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "discussion_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "summary": "Frontier LLMs have become good enough at design that images they write as code, like SVG posters, are often more useful than dedicated image models' output. Code-based images can be edited directly, keep text consistent, and avoid pixel-image glitches. Dedicated image models remain the better fit for photorealism.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "LLM이 생성한 SVG와 같은 코드 기반 이미지는 직접 편집, 텍스트 일관성 유지, 픽셀 오류 방지 등 전용 이미지 모델보다 유용할 수 있습니다. 전용 이미지 모델은 사실적인 이미지 생성에 더 적합합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon",
+    "title": "Reflections from Vibecheck, the formal methods hackathon (29 minute read)",
+    "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon",
+    "discussion_url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon",
+    "summary": "Formal methods have been deployed by experts against the most critical software and hardware targets for decades. They have now become easily applicable by non-experts to less important targets. Society runs on all sorts of 'unimportant' targets, and these are now quite easy to hack. The current best defense against this is to fund the proliferation of formal methods and make them easily and effectively usable by complete novices with access to coding agents. Vibecheck was a formal methods hacka",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "전문가만이 사용하던 형식 검증(formal methods)이 이제 비전문가도 쉽게 사용할 수 있게 되어 중요하지 않은 시스템의 보안 취약점을 해결할 수 있습니다. 형식 검증 확산을 위한 자금 지원과 초보자도 코딩 에이전트와 함께 쉽게 사용할 수 있도록 만드는 것이 중요합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Security",
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/",
+    "title": "Google develops Bundles and Agent creation for Antigravity (1 minute read)",
+    "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/",
+    "discussion_url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/",
+    "summary": "Google is building Bundles, curated plugin sets for common roles, plus a screen for creating custom agents in Antigravity.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "구글이 Antigravity에서 일반적인 역할을 위한 큐레이션된 플러그인 세트인 '번들'을 개발 중입니다. 또한 Antigravity에서 사용자 정의 에이전트를 생성하는 기능도 개발하고 있습니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.nijho.lt/post/designing-functions-for-ai/",
+    "title": "Designing functions for AI isn't the same as designing them for humans (20 minute read)",
+    "url": "https://www.nijho.lt/post/designing-functions-for-ai/",
+    "discussion_url": "https://www.nijho.lt/post/designing-functions-for-ai/",
+    "summary": "Reworking MindRoom's tool design led to a dramatic reduction in necessary functions and token usage.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "AI를 위한 기능 설계는 인간을 위한 설계와 다릅니다. MindRoom의 툴 디자인을 재작업한 결과, 필요한 기능과 토큰 사용량이 크게 줄었습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration",
+    "title": "R&D compute explains much of Anthropic's acceleration (1 minute read)",
+    "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration",
+    "discussion_url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration",
+    "summary": "Anthropic's R&D acceleration comes as much from scaling R&D compute as from AI productivity gains.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "Anthropic의 R&D 가속은 AI 생산성 향상만큼이나 R&D 컴퓨팅 규모 확장으로 설명될 수 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+    "title": "Verified Garbage: An Experimental Formally Verified Cryptography Library (4 minute read)",
+    "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+    "discussion_url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+    "summary": "Verified Garbage is an experimental cryptography library written entirely by LLMs.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "'Verified Garbage'는 LLM(거대 언어 모델)이 전적으로 작성한 실험적인 형식 검증 암호화 라이브러리입니다. 이는 LLM의 코드 생성 능력과 형식 검증의 결합 가능성을 보여줍니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "LLM",
+      "Security",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://saybackend.com/blog/code-mode-explained/",
+    "title": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls (1 minute read)",
+    "url": "https://saybackend.com/blog/code-mode-explained/",
+    "discussion_url": "https://saybackend.com/blog/code-mode-explained/",
+    "summary": "AI agents write code directly instead of making tool calls to enhance efficiency and flexibility.",
+    "score": 0,
+    "published_at": "2026-12-01T11:32:13+00:00",
+    "ai_summary": "AI 에이전트는 효율성과 유연성을 높이기 위해 툴 호출 대신 코드를 직접 작성합니다. 이는 AI 에이전트의 작동 방식에 대한 중요한 통찰을 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  }
+]
