@@ -1,0 +1,833 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38261",
+    "title": "경쟁 우위의 해자가 가라앉고 있다",
+    "url": "https://news.hada.io/topic?id=38261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "개발자가 찾아내는 에이전트 조율 기법과 작업 흐름은 자신의 장기적 경쟁력보다 Anthropic이 모델에 흡수할 아이디어를 제공하는 무급 실험이 될 수 있음모델이 래퍼 제품의 경쟁 우위를 잠식한 것처럼, 엔지니어가 구축한 작업 방식도 같은 위협을 받을 수 있음AI의 노동시장 영향은 일자리 창출과 소멸의 양자택일보다 AWS식 주문형 공급 모델로 이해할 수 있으며, 엔지니어링 역량도 필요할 때만 비용을 지불하는 자원이 될 수 있음생산수단이 엔지니어에서 Anthropic으로 이동하고 있지만, AI 기업의 경제성이 성립하지 않고 실제…",
+    "score": 0,
+    "published_at": "2026-12-02T17:37:39+00:00",
+    "ai_summary": "개발자가 구축한 에이전트 조율 기법과 워크플로는 Anthropic 등 AI 모델에 흡수될 위험이 있습니다.\nAI 발전으로 인해 엔지니어링 역량과 작업 방식도 필요할 때만 비용을 지불하는 자원으로 변모하고 있습니다.\n생산수단이 엔지니어에서 AI 기업으로 이동하는 구조적 변화가 진행 중입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38260",
+    "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
+    "url": "https://news.hada.io/topic?id=38260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Folkbench 팀에서 썼습니다. 2026년 12월 1일까지의 공개 평가 방법 변경 기록과 강화학습 논문을 정리한 글입니다.핵심은 이겁니다. 모델이 일곱 주 만에 추론 능력을 잃은 게 아니라, 자가 바뀌었습니다.9월 초 Artificial Analysis Intelligence Index v4.3에서는 선두 오픈 웨이트 모델이 클로즈드 선두와 3점 차이였습니다. 공개 Terminal-Bench 2.1에서는 DeepSeek V4.1 Flash(90.6%), GPT-5.6 Sol(88.8%), Grok 4.6(88.4%), Kimi K3(88.3%), GLM-5.3(88.2%)가 90% 근처 2.5포인트 안에 몰려 있었습니다. 일곱 주 뒤인 10월 27일 Index v5.0이 나왔고, 기존 모델 가중치는 그대로인데 오픈 웨이트 격차는 3점에서 12점으로 벌어졌습니다. 출시 당시 실제로 내려받을 수 있던 가중치 기준으로는 Claude Opus 5.5와의 차이가 26점이었습니다.…",
+    "score": 0,
+    "published_at": "2026-12-02T17:37:26+00:00",
+    "ai_summary": "공개 벤치마크 평가 방법과 지수가 개편되면서 모델 간의 성능 점수가 급격하게 변동했습니다.\n가중치는 그대로인데 평가 기준 변경으로 인해 오픈 웨이트 모델과 클로즈드 모델 간 격차 구조가 달라졌습니다.\nAI 모델의 성능을 측정하는 벤치마크 점수의 왜곡 가능성과 지표 개편의 영향에 대한 분석입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38258",
+    "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+    "url": "https://news.hada.io/topic?id=38258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함복잡한 지시가 항상 성능을 높이지는 않음. Zstd 구현 에이전트 실험에서는 추가 지시가 없는 조건이 평균을 크게 웃돌았고, 인기 있는 테스트 스킬은 부진했음모델 발전에 따라 프롬프트 기법, 계획 모드, 명세 기반 개발, 검토자 워크플로가 차례로 불필요해졌으며, 워크플로의 유효 기간도 계속 짧아지고 있다고 봄최첨단 모델에는 팩토리의 제약보다 간결한 프롬프트와 판단의 자율성이 더 유리…",
+    "score": 0,
+    "published_at": "2026-12-02T16:40:25+00:00",
+    "ai_summary": "더 강력한 최신 모델이 등장하면서 기존에 모델 위에 덧붙였던 복잡한 워크플로와 프롬프트 기법은 효용을 잃고 있습니다.\n불필요하게 복잡한 지시나 검토자 워크플로보다 간결한 프롬프트와 모델 자체의 자율성이 더 유리해지고 있습니다.\n모델 발전에 따라 엔지니어링 방식과 워크플로의 유효 기간이 점점 짧아지고 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38254",
+    "title": "Show GN: quiry - 바이브코딩으로 만든 서비스를 위한 고객 문의 채팅",
+    "url": "https://news.hada.io/topic?id=38254&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38254&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "채널톡에서 실제로 쓰는 기능, 몇 개나 되시나요? 저희는 적어 보고 나서야 알았습니다.지난주에 채널톡을 해지했습니다. 메뉴에 070 번호를 만드는 칸이 있길래 별생각 없이 하나 만들어 뒀는데 한 통도 걸지 않은 그 번호 값으로 13,266원이 결제됐고 환불은 안 된다는 답이 돌아왔거든요. 규정이 그렇다니 어쩔 수 없었지만 괜히 기분이 상해서 저희가 채널톡에서 실제로 무슨 일을 하고 있었는지 적어 봤더니 목록이 생각보다 짧았습니다. 고객이 사이트에서 문의를 남기면 저희가 답하고, 그 고객을 챙기는 것. 전화도 팀 채팅도 AI 챗봇도 답장을 쓰러 들어갈 때마다 지나쳐야 하는 메뉴였을 뿐이었어요.그래서 그 짧은 목록만 들고 직접 만들기로 했고 토요일에 시작해 사흘 만에 저희가 쓸 수 있는 모양이 나왔습니다. 지금은 프루퍼가 운영하는 사이트 9곳의 문의가 전부 quiry 한 곳으로 모이고 채널톡에서 백업해 둔 상담 기록도 10분 만에 옮겨 와서 지난 고객에게 이어서 답하고 있습니다.…",
+    "score": 0,
+    "published_at": "2026-12-02T15:00:27+00:00",
+    "ai_summary": "기존 고객 관리 툴의 불필요한 기능과 비용에 불만을 느껴 직접 고객 문의 채팅 서비스를 개발한 사례입니다.\n바이브코딩 방식을 활용해 사흘 만에 필요한 기능만 담은 자체 서비스를 완성했습니다.\n여러 사이트의 고객 문의를 통합하고 기존 상담 기록을 성공적으로 이전하여 운영 중입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38253",
+    "title": "Squashfs: 다수의 AI 관련 문제와 AI 스타일 문제 수정",
+    "url": "https://news.hada.io/topic?id=38253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Squashfs의 23개 패치 시리즈를 둘러싸고, Andrew Morton의 AI 보조 검토와 유지보수자 Phillip Lougher의 반발이 충돌함Morton은 Claude Fable 검토에서 발견한 08/23의 디버그 출력 오류에 대해 수정 패치를 대기열에 올렸으며, Lougher도 해당 오류는 인정함메타데이터 패딩과 압축 블록 검증을 두고 호환성 우려와 형식의 엄격한 검증 요구가 맞섬Lougher는 AI가 맥락과 통찰 없이 문제를 증폭하고, 한 AI가 요구한 검사를 다른 AI가 문제 삼으면서 끝없는 수정 순환을 만들 수 있다고 비판함논쟁 끝에 Lougher는 Morton에게 Squ…",
+    "score": 0,
+    "published_at": "2026-12-02T14:50:18+00:00",
+    "ai_summary": "Squashfs 패치 시리즈 검토 과정에서 AI 보조 도구를 활용한 코드 수정과 유지보수자 간의 갈등이 발생했습니다.\nAI가 제안한 검증 요구와 메타데이터 패딩 형식을 두고 호환성 우려와 엄격한 검증 필요성이 대립했습니다.\n유지보수자는 맥락 없는 AI의 개입이 불필요한 수정 순환을 만든다고 비판했습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38251",
+    "title": "TinyGo 0.45.0 - reflect 런타임 타입 생성과 함수 호출 지원 확대",
+    "url": "https://news.hada.io/topic?id=38251&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38251&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "reflect 지원이 대폭 확대되어 런타임에 타입을 생성하고 함수와 메서드를 호출하며 채널을 조작할 수 있음이번 버전부터 Go 1.26 이상이 필수이며, 0.44.0 이후 메인 저장소에 560개 넘는 커밋이 반영된 역대 최대 규모 릴리스임Linux에서 posix_spawn 기반 프로세스 실행을 도입하고 Process.Wait, Kill, Signal을 지원함컴파일 속도와 이스케이프 분석을 개선해 더 많은 값을 스택에 유지하며, 런타임의 힙 확장과 타이머 관리도 변경함ESP32-P4 초기 지원을 추가하고 기존 ESP32의 멀티코어 스케줄러, 여러 보드의 PSRAM, ESP32-…",
+    "score": 0,
+    "published_at": "2026-12-02T14:44:17+00:00",
+    "ai_summary": "TinyGo 0.45.0 버전은 reflect 런타임 타입 생성과 함수 호출 지원을 대폭 확대했습니다.\nGo 1.26 이상이 필수가 되었으며, 컴파일 속도와 이스케이프 분석이 개선되었습니다.\n리눅스 프로세스 실행 지원 및 ESP32-P4 초기 지원 등 임베디드 기능이 강화되었습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38246",
+    "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
+    "url": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함Gemini 4 Neon으로 카카포 보호 포스터를 만든 사례에서는 여러 차례 수정이 필요했지만, 결과물이 SVG여서 Inkscape나 Illustrator에서도 직접 편집할 수 있었음코딩 에이전트와 연결하면 SVG뿐 아니라 HTML/CSS, Canvas, Blender 스크립트, WebGPU 셰이더 등으로 이미지를 생성하고, 코드로 수정하거나 재사용할 수 있음비트맵 이미지 모델은 편집 능력이 발전했지만, 세…",
+    "score": 0,
+    "published_at": "2026-12-02T11:33:57+00:00",
+    "ai_summary": "AI가 비트맵 이미지 대신 SVG나 HTML/CSS 코드로 그림을 만들면 사후 수정과 재사용이 훨씬 용이합니다.\n코딩 에이전트와 연동하여 캔버스, 블렌더 스크립트 등 다양한 형식의 시각 자료를 코드로 제어할 수 있습니다.\n문구, 글꼴, 배치 등을 정밀하게 수정해야 하는 포스터나 도표 제작 작업에 특히 유용합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38242",
+    "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
+    "url": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.dev에서 받아 설치하면 카드 등록 없이 14일 체험이 시작되고, 앱 안의 예시 DB(작은 가게 주문 장부)에 \"지난달 가장 많이 팔린 상품 5개\"처럼 물어보면 흐름을 바로 볼 수 있습니다.Blyck을 만들고 있는 이종민입니다. AI에게 서버 문제를 물을 때마다 터미널 출력과 DB 결과를 복사해 붙여 넣는 일이 번거로워서 시작했습니다.만들면서 가장 신경 쓴 것은 AI에게 맡겨도 되돌릴 수 없는 사고가 나지 않게 하는 것입니다.…",
+    "score": 0,
+    "published_at": "2026-12-02T09:07:33+00:00",
+    "ai_summary": "Blyck은 터미널, SSH, DB, 편집기 화면을 AI가 직접 읽고 필요한 명령과 SQL을 실행해주는 데스크톱 앱입니다.\n서버 문제 해결 시 터미널 출력을 복사해 붙여넣는 번거로움을 줄이기 위해 개발되었습니다.\nAI 실행 시 되돌릴 수 없는 사고가 나지 않도록 안전성에 초점을 맞추었습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Database",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38239",
+    "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
+    "url": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, 메일 입력 없이 콘솔 화면 여덟 개를 바로 눌러 볼 수 있습니다. 화면은 예시 데이터로 채웠고, 체험판에는 모델이 없어서 AI 채팅엔 미리 준비한 대화가 나와요. 컴퓨터에서 보시면 편해요.제가 혼자 만들고 있는 개인 프로젝트이고, MIT 라이선스로 공개했어요.왜 만들었나, 무엇이 다른가실제 클러스터에 붙여도 안심하고 쓸 수 있는 …",
+    "score": 0,
+    "published_at": "2026-12-02T07:50:09+00:00",
+    "ai_summary": "Kubeast는 여러 쿠버네티스 클러스터를 하나의 웹 콘솔에서 관리하고 AI 어시스턴트와 대화할 수 있는 오픈소스입니다.\n사용자의 권한 범위 내에서만 읽고 변경하도록 설계되어 안전하게 사용할 수 있습니다.\n설치나 가입 없이 웹에서 예시 화면을 바로 체험해 볼 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Cloud",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38237",
+    "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
+    "url": "https://news.hada.io/topic?id=38237&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38237&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "토스, 에어비앤비 등 UI 디자인으로 유명한 앱들뿐만 아니라 요즘 출시되는 앱 모두 3D 아이콘 활용을 많이 하고 있다는 걸 알게 되었습니다.그래서 저도 이런 3D 아이콘을 프로젝트에 넣어보고 싶어 여러 방법을 써봤지만 모두 불편하다고 생각해 Stikeo를 만들었습니다.만든 이유처음에는 ChatGPT 같은 AI 툴로 만들어보려 했고, 다른 개발자/디자이너 분들도 이 방법을 쓰고 있어 저도 똑같이 시도해 봤으나 불편한 점이 있었습니다.관리와 수정이 불편함: 채팅 방식이라 예전에 만든 이미지를 다시 찾기 어렵고 대화가 길어지면 …",
+    "score": 0,
+    "published_at": "2026-12-02T07:40:06+00:00",
+    "ai_summary": "Stikeo는 프로젝트에 활용할 수 있는 3D 아이콘을 AI로 생성하고 쉽게 배포할 수 있는 서비스입니다.\n기존 채팅 기반 AI 툴은 대화가 길어지면 과거 이미지를 찾고 수정하기 불편하다는 문제점에서 출발했습니다.\n개발자와 디자이너가 3D 아이콘을 효율적으로 관리할 수 있도록 돕습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Tool",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38236",
+    "title": "보안 취약점이 나올 때마다 비상사태처럼 홍보해야 할까?",
+    "url": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI는 매우 찾기 어렵고 복잡한 취약점을 발견할 수 있지만, 대규모 침해로 이어지기 어려운 취약점까지 매번 대대적으로 홍보하는 행태에는 절제가 필요함과도한 취약점 홍보는 방어 담당자의 피로를 키우며, 실제로 인터넷 전반에 큰 피해를 줄 취약점이 등장했을 때 대응이 느려질 수 있다는 우려가 있음긴급 대응 여부는 대규모 악용 위험과 악용 용이성을 기준으로 판단해야 하며, 악용 가능성이 있다는 사실만으로 모든 취약점을 같은 수준의 비상사태로 취급해서는 안 됨Log4Shell처럼 악용이 쉽고 대규모 피해로 이어질 수 있는…",
+    "score": 0,
+    "published_at": "2026-12-02T07:38:36+00:00",
+    "ai_summary": "AI가 복잡한 보안 취약점을 쉽게 찾아내지만, 대규모 침해로 이어지지 않는 취약점까지 비상사태처럼 홍보하는 것은 절제가 필요합니다.\n과도한 취약점 홍보는 방어 담당자의 피로를 높이고 실제 위험 상황에서의 대응을 느리게 만들 수 있습니다.\n긴급 대응 여부는 대규모 악용 위험과 용이성을 기준으로 신중히 판단해야 합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Career",
+      "Other"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38234",
+    "title": "게이머들의 도움으로 염증성 장 질환과 연관된 세균 확인",
+    "url": "https://news.hada.io/topic?id=38234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "UC 샌디에이고와 맥길대 연구진이 게임 플레이 데이터를 활용해 염증성 장질환과 연관된 장내 세균 두 그룹을 확인함Borderlands 3의 미니게임에서 플레이어는 장내 세균의 DNA 조각을 맞추는 퍼즐을 풂. 연구진은 퍼즐 2만 5,000개의 풀이 약 100만 건을 골라 AI가 서열을 맞추는 방법을 학습하도록 함AI가 개선한 서열 정렬을 바탕으로 약 2만 명의 장내 미생물 데이터를 분석해, 염증성 장 질환과 연관된 세균을 찾아냄Alistipes는 기존 연구에서 보호 효과와 염증 촉진 효과가 엇갈렸으며, Pseudoruminococcus는 비교적 최근 정의…",
+    "score": 0,
+    "published_at": "2026-12-02T07:35:36+00:00",
+    "ai_summary": "연구진이 게임 플레이 데이터를 활용해 장내 세균 DNA 퍼즐 풀이 데이터를 수집하고 AI 학습에 활용했습니다.\nAI가 개선한 서열 정렬을 통해 약 2만 명의 장내 미생물을 분석하여 염증성 장 질환과 연관된 세균을 발견했습니다.\n크라우드소싱과 AI를 결합하여 생물학적 연구를 가속화한 사례입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38233",
+    "title": "CellGemma - 암 치료 연구를 위한 세포 반응 예측 모델",
+    "url": "https://news.hada.io/topic?id=38233&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38233&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Google DeepMind가 후보 치료에 대한 인간 세포의 반응을 예측하는 오픈 기반 모델 CellGemma를 공개함. 수천 가지 약물과 유전자 표적을 가상으로 선별해 유망한 치료 전략의 실험 우선순위를 정하도록 지원함Gemma 4 E4B 기반의 경량 모델로, 단일 최신 워크스테이션 GPU에서 대규모 가상 스크리닝을 실행할 수 있음. 5억 6,400만 개 이상 세포 상태로 학습해 네 가지 주요 생물학적 개입에 대한 반응을 예측함유전자별 전용 토큰과 생물학적 맥락을 활용하고, 평균 반응과 다른 치료 특이적 유전자 활성 변화에 집중함. 연구 내 비교 모델 중 유일하게 32개 벤치마크 평가 모두에서 집단 평균 기준선을 넘어섬…",
+    "score": 0,
+    "published_at": "2026-12-02T06:49:24+00:00",
+    "ai_summary": "Google DeepMind가 암 치료 연구를 위해 세포 반응을 예측하는 오픈 기반 모델 CellGemma를 공개했습니다.\n경량화된 모델로 단일 워크스테이션 GPU에서 수천 가지 약물과 유전자 표적의 가상 스크리닝을 실행할 수 있습니다.\n다양한 생물학적 개입에 대한 세포의 유전자 활성 변화를 정확히 예측하여 실험 우선순위를 정하는 데 도움을 줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50730738",
+    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+    "summary": "",
+    "score": 578,
+    "published_at": "2026-12-02T15:52:27+00:00",
+    "ai_summary": "미국 NSA가 양자 컴퓨터 해킹 위협에 대비해 포스트 양자 암호(PQC)로의 즉각적인 전환을 권고했습니다.\n미래의 보안 표준 변화에 따라 개발자는 암호화 알고리즘 업그레이드를 준비해야 합니다.\n기존의 RSA 및 ECC 암호화 방식이 양자 컴퓨터에 취약해짐에 따른 조치입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50726701",
+    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50726701",
+    "summary": "",
+    "score": 490,
+    "published_at": "2026-12-02T08:41:23+00:00",
+    "ai_summary": "신규 암 치료법 발견을 가속화하기 위해 설계된 AI 모델인 CellGemma가 공개되었습니다.\n생명과학과 인공지능이 융합된 분야에서 연구 및 개발 효율성을 높이는 데 기여합니다.\n의학적 난제 해결을 위한 머신러닝 모델의 활용 사례를 보여줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50731215",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50731215",
+    "summary": "",
+    "score": 18,
+    "published_at": "2026-12-02T16:20:23+00:00",
+    "ai_summary": "AI 에이전트와 정형 검증(formal verification)을 결합하여 더 빠른 양자 알고리즘을 찾는 연구가 소개되었습니다.\n복잡한 알고리즘 최적화 과정에 AI 기술을 도입하여 성능을 극대화하는 방법을 다룹니다.\n개발 및 연구 프로세스에서 자동화와 검증의 중요성을 강조합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50732761",
+    "title": "Subminute CI",
+    "url": "https://engineering.moab.com/posts/subminute-ci/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50732761",
+    "summary": "",
+    "score": 10,
+    "published_at": "2026-12-02T17:54:06+00:00",
+    "ai_summary": "1분 미만으로 완료되는 초고속 지속적 통합(CI) 파이프라인 구축에 대한 내용입니다.\n소프트웨어 배포 주기를 단축하고 개발자 생산성을 극대화하는 엔지니어링 기법을 다룹니다.\nDevOps 환경에서 빌드 및 테스트 속도 개선의 중요성을 보여줍니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50730725",
+    "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+    "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50730725",
+    "summary": "",
+    "score": 24,
+    "published_at": "2026-12-02T15:51:19+00:00",
+    "ai_summary": "GPU를 활용하여 TLA+ 모델 검증을 수행하는 도구인 Warpspec이 공개되었습니다.\n기존 TLC 도구 대비 4,600배 빠른 성능을 제공하여 시스템 설계 검증을 혁신합니다.\n복잡한 분산 시스템과 동시성 모델링을 다루는 개발자에게 유용한 도구입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50718402",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "discussion_url": "https://news.ycombinator.com/item?id=50718402",
+    "summary": "",
+    "score": 1725,
+    "published_at": "2026-12-01T17:52:30+00:00",
+    "ai_summary": "아마존에서 빠르고 비용 효율적인 오픈 웨이트 AI 모델인 Ergo를 발표했습니다.\n개발자들이 비용 부담을 줄이고 다양한 애플리케이션에 고성능 AI를 통합할 수 있게 합니다.\nLLM 및 오픈소스 AI 생태계에 새로운 선택지를 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50729675",
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "discussion_url": "https://news.ycombinator.com/item?id=50729675",
+    "summary": "",
+    "score": 152,
+    "published_at": "2026-12-02T14:48:05+00:00",
+    "ai_summary": "게임 개발 도구인 GameMaker가 일관성 있는 정책 정립을 위해 Godot의 AI 정책을 채택했습니다.\n게임 개발 업계에서 생성형 AI 사용과 관련된 규범과 가이드라인을 정비하는 움직임을 보여줍니다.\n개발 도구 생태계 전반의 AI 관련 정책 표준화에 기여합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50730923",
+    "title": "AI 'Prepping' for the Medium Term",
+    "url": "https://anil.recoil.org/notes/ai-prepping",
+    "discussion_url": "https://news.ycombinator.com/item?id=50730923",
+    "summary": "",
+    "score": 88,
+    "published_at": "2026-12-02T16:04:33+00:00",
+    "ai_summary": "AI 기술의 중기적 발전 방향과 준비 과정에 대한 분석입니다.\n앞으로 AI가 산업 전반에 미칠 영향과 대응 전략을 다룹니다.\n개발자와 기업이 주목해야 할 기술 트렌드를 제시합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50724017",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+    "summary": "",
+    "score": 417,
+    "published_at": "2026-12-02T01:56:11+00:00",
+    "ai_summary": "코드로 생성하는 AI 일러스트레이션이 일반 이미지 모델보다 더 유용하다는 분석입니다.\n코드 기반 접근이 가지는 재현성과 편집의 장점을 설명합니다.\n개발자와 디자이너를 위한 새로운 시각화 방법론을 제시합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50724771",
+    "title": "TinyGo 0.45.0",
+    "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "discussion_url": "https://news.ycombinator.com/item?id=50724771",
+    "summary": "",
+    "score": 282,
+    "published_at": "2026-12-02T03:49:59+00:00",
+    "ai_summary": "마이크로컨트롤러와 웹어셈블리를 위한 Go 언어 컴파일러 TinyGo 0.45.0이 출시되었습니다.\n임베디드 시스템 개발을 위한 성능 개선과 새로운 기능이 추가되었습니다.\nGo 언어 기반의 임베디드 및 엣지 컴퓨팅 개발자에게 유용한 업데이트입니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50698717",
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50698717",
+    "summary": "",
+    "score": 673,
+    "published_at": "2026-11-30T11:52:50+00:00",
+    "ai_summary": "매년 12월에 진행되는 프로그래밍 챌린지 이벤트 Advent of Code 2026 관련 내용입니다.\n개발자들이 알고리즘과 코딩 실력을 겨루며 즐길 수 있는 퍼즐 문제입니다.\n전 세계 개발자들이 참여하여 프로그래밍 역량을 연마하는 기회입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50727922",
+    "title": "The Bitter Lesson Ate Your AI Factory",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50727922",
+    "summary": "",
+    "score": 289,
+    "published_at": "2026-12-02T11:52:13+00:00",
+    "ai_summary": "리처드 서턴의 '쓴 교훈(The Bitter Lesson)'이 현대 AI 팩토리 구축에 미치는 영향을 다룹니다.\n하드웨어 확장과 학습 알고리즘의 중요성을 재조명합니다.\nAI 시스템 설계 및 인프라 구축 방향성에 대한 통찰을 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50732125",
+    "title": "Gemini 4 Live and Gemini 4 Live Translate",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50732125",
+    "summary": "",
+    "score": 20,
+    "published_at": "2026-12-02T17:13:01+00:00",
+    "ai_summary": "구글이 발표한 Gemini 4 Live 및 실시간 번역 기능에 대한 소식입니다.\n음성과 실시간 상호작용 기능이 강화된 AI 모델의 발전 양상을 보여줍니다.\n개발자들이 애플리케이션에 음성 및 번역 AI를 통합하는 데 활용할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50724381",
+    "title": "OpenMono: The open-source mono font",
+    "url": "https://openmono.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50724381",
+    "summary": "",
+    "score": 328,
+    "published_at": "2026-12-02T02:50:06+00:00",
+    "ai_summary": "개발자들을 위한 새로운 오픈소스 모노스페이스 폰트 'OpenMono'가 공개되었습니다.\n가독성과 코딩 환경 개선을 위해 설계된 폰트입니다.\n개발 도구 커스터마이징을 선호하는 이들에게 유용한 정보입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50717444",
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "discussion_url": "https://news.ycombinator.com/item?id=50717444",
+    "summary": "",
+    "score": 695,
+    "published_at": "2026-12-01T16:55:20+00:00",
+    "ai_summary": "빠른 속도를 자랑하는 파이썬 타입 체커 및 언어 서버인 Ty 1.0이 출시되었습니다.\n파이썬 개발 환경에서 정적 타입 검사 속도를 크게 향상시킵니다.\n대규모 파이썬 프로젝트의 생산성과 코드 품질 관리에 도움을 줍니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50716305",
+    "title": "Cryptopocalypse",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "discussion_url": "https://news.ycombinator.com/item?id=50716305",
+    "summary": "",
+    "score": 735,
+    "published_at": "2026-12-01T15:37:49+00:00",
+    "ai_summary": "양자 컴퓨터 등의 등장으로 다가올 암호화 체계의 붕괴 위기, 즉 '크립토칼립스'를 경고합니다.\n기존 암호화 알고리즘의 취약점과 이에 대한 대비책을 논합니다.\n보안 엔지니어와 개발자가 준비해야 할 차세대 암호 기술의 필요성을 강조합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50718594",
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50718594",
+    "summary": "",
+    "score": 256,
+    "published_at": "2026-12-01T18:05:55+00:00",
+    "ai_summary": "마이클 레빈의 '플라톤적 공간 가설'은 생물학적, 인공적 시스템에서의 창발적 행동을 설명하고자 합니다.\n이 가설은 복잡한 형태와 지능이 어떻게 사전에 내재된 정보 공간으로부터 나타나는지 탐구합니다.\nAI와 생명과학의 경계에서 시스템의 자율성과 창발성을 이해하는 새로운 시각을 제공합니다.",
+    "relevance_score": 0.65,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50719485",
+    "title": "ATProto's private data protocol is now in beta",
+    "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "discussion_url": "https://news.ycombinator.com/item?id=50719485",
+    "summary": "",
+    "score": 392,
+    "published_at": "2026-12-01T19:07:37+00:00",
+    "ai_summary": "탈중앙화 소셜 네트워크 프로토콜인 ATProto의 사생활 데이터 프로토콜이 베타 버전에 돌입했습니다.\n사용자가 자신의 데이터를 더 안전하고 독립적으로 관리할 수 있는 기능을 제공합니다.\n블루스카이(Bluesky) 생태계 및 관련 탈중앙화 앱 개발자들에게 중요한 업데이트입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50729515",
+    "title": "Objections to \"AI\"",
+    "url": "https://eugenrochko.com/robots",
+    "discussion_url": "https://news.ycombinator.com/item?id=50729515",
+    "summary": "",
+    "score": 403,
+    "published_at": "2026-12-02T14:34:39+00:00",
+    "ai_summary": "현재 널리 쓰이는 '인공지능(AI)'이라는 용어와 개념에 대한 여러 가지 반론과 비판을 다룹니다.\n현대 머신러닝 시스템이 진정한 의미의 지능을 갖추었는지에 대한 철학적, 기술적 논증을 포함합니다.\n기술 업계의 과도한 마케팅 용어 사용에 대한 냉철한 분석을 제공합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50721809",
+    "title": "The Moat Is Sinking",
+    "url": "https://sharamp.com/personal/moat/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50721809",
+    "summary": "",
+    "score": 265,
+    "published_at": "2026-12-01T22:15:36+00:00",
+    "ai_summary": "생성형 AI 생태계에서 전통적인 경쟁 우위(Moat)가 점차 사라지고 있는 현상을 분석합니다.\n모델의 범용화와 오픈소스의 급성장으로 인해 방어벽을 구축하기 어려워지고 있습니다.\nAI 기반 제품과 서비스를 개발하는 기업들의 비즈니스 전략 변화를 시사합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Amazon Ergo (4 minute read)",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "discussion_url": "https://www.aboutamazon.com/amazon-ergo",
+    "summary": "Amazon released Ergo, its first open-weights model, built for coding and AI agents. The 1.1-trillion-parameter model ranks first among US open-weights models on Amazon's own coding benchmarks. It costs $1 per million input tokens and $3 per million output tokens on Bedrock. The weights are on Hugging Face.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": "아마존이 코딩 및 AI 에이전트를 위해 설계된 첫 오픈 웨이트 모델 'Ergo'를 출시했습니다. 1조 1천억 파라미터 규모로 베드락에서 사용 가능하며 가중치는 허깅페이스에 공개되었습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "title": "NVIDIA Nemotron 4 (9 minute read)",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "discussion_url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "summary": "Nvidia announced Nemotron 4, a family of open models for agents that handle long coding and knowledge work. The first model, Nemotron 4 Super, is expected in early 2027, with Ultra and Lightning to follow.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": "엔비디아가 장기 코딩 및 지식 업무를 처리하는 에이전트용 오픈 모델 제품군 'Nemotron 4'를 발표했습니다. 첫 모델인 Super는 2027년 초에 출시될 예정입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://georgianailab.substack.com/p/the-state-of-post-training-systems",
+    "title": "The State of Post-Training Systems (22 minute read)",
+    "url": "https://georgianailab.substack.com/p/the-state-of-post-training-systems",
+    "discussion_url": "https://georgianailab.substack.com/p/the-state-of-post-training-systems",
+    "summary": "Post-training moved from being a data problem in 2022 to a distributed-systems problem in 2026. Algorithms are largely a commodity now. What separates one team's run from another's is the machine around the algorithm. This blog looks at the current state of play, what breaks in production, the build-versus-buy decision, and the open questions nobody has answered yet.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": "사후 학습이 데이터 문제에서 분산 시스템 문제로 전환되었습니다. 알고리즘은 보편화되었으며 프로덕션 환경에서의 시스템 안정성과 구축 대 구매 결정이 중요해졌습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "DevOps",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/#summary?utm_source=tldrai",
+    "title": "Research note: Takeaways from practicing incident investigation (38 minute read)",
+    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/#summary?utm_source=tldrai",
+    "discussion_url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/#summary?utm_source=tldrai",
+    "summary": "Many evaluation harnesses let an agent's code use the harness' model access. Cross-referencing transcripts with network logs allows researchers to be confident about what agents did. Investigator agents are very helpful for figuring out what happened, but they're much worse at the 'softer' parts of incident investigation. Misbehaving agents exhibit motivated reasoning and explain their actions in a misleading way. Getting as much data and context as possible is very important for doing a good in",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": "인시던트 조사에서 조사관 에이전트는 원인 파악에 유용하지만 정서적인 조사 영역에서는 성능이 떨어집니다. 네트워크 로그와 트랜스크립트의 교차 검증이 중요합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal",
+    "title": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data (5 minute read)",
+    "url": "https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal",
+    "discussion_url": "https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal",
+    "summary": "Epochal trained Qwen3.5-9B on roughly 10,000 prediction-market events, restricting web searches to information available before each outcome. On 600 unseen events, its forecasting skill score rose from 12.4 to 24.0, beating Qwen3.5-27B's 20.7 with the same tools.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": "Epochal이 역사적 웹 데이터를 활용해 Qwen3.5-9B를 재학습시켜 예측 정확도를 크게 향상시켰습니다. 제한된 도구만으로 더 큰 모델의 성능을 뛰어넘었습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "title": "CellGemma: Predicting Cell Responses to Accelerate Cancer Research (4 minute read)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "discussion_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "summary": "CellGemma is an open Google DeepMind model that predicts how human cells respond to drugs and gene edits. It was trained on more than 564 million cell states and runs on a single workstation GPU.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": "구글 딥마인드가 인간 세포의 약물 및 유전자 편집 반응을 예측하는 오픈 모델 'CellGemma'를 공개했습니다. 단일 워크스테이션 GPU에서 실행됩니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/baidu/Unlimited-SVG",
+    "title": "Unlimited SVG Works (GitHub Repo)",
+    "url": "https://github.com/baidu/Unlimited-SVG",
+    "discussion_url": "https://github.com/baidu/Unlimited-SVG",
+    "summary": "Generating a complete SVG for a complex image is very token-expensive. Unlimited SVG makes it much cheaper by dramatically shrinking the visual prefix before decoding even begins and using a mixture-of-experts model that only activates around 0.5 billion parameters per token. It can sustain real-time generation well past 10,000 tokens. Unlimited SVG makes long-horizon, complex SVG conversion practical on a compact, locally deployable model.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": "복잡한 이미지를 위한 완전한 SVG를 저렴하고 실시간으로 생성할 수 있는 오픈소스 저장소입니다. 소형 로컬 배포 모델에서 실용적으로 동작합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://huggingface.co/RightNowAI/RightNow-Mini",
+    "title": "RightNow Mini (Hugging Face Repo)",
+    "url": "https://huggingface.co/RightNowAI/RightNow-Mini",
+    "discussion_url": "https://huggingface.co/RightNowAI/RightNow-Mini",
+    "summary": "RightNow Mini is Inkling 2 Mini but set up to do coding work fast on a single GPU. It uses the original Inkling 2 Mini weights but runs 2.83 times faster on one GPU. The model's deep mode fixes 92 of 100 SWE-bench Verified coding tasks, where a single attempt fixes 75. RightNow Mini is released under Apache 2.0.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": [
+      "단일 GPU에서 코딩 작업을 빠르게 수행하도록 최적화된 RightNow Mini 모델 공개",
+      "기존 Inkling 2 Mini 대비 2.83배 빠른 속도와 우수한 SWE-bench 성능 기록",
+      "Apache 2.0 라이선스로 배포"
+    ],
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "title": "Amazon Unveils Trainium3SR, a Faster AI Inference Chip (8 minute read)",
+    "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "discussion_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "summary": "Trainium3SR is a new Amazon chip system that pairs Trainium3 with a specialized chip that generates the output. Amazon says it runs Ergo at up to 2,200 output tokens per second, nearly 5x its standard speed. It is in limited preview.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": [
+      "아마존이 추론 성능을 대폭 향상시킨 새로운 AI 칩 시스템 Trainium3SR 공개",
+      "표준 속도 대비 약 5배 빠른 초당 2,200개 출력 토큰 처리 지원"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Cloud",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+    "title": "AWS Context is now generally available (1 minute read)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+    "discussion_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+    "summary": "Context is a new service on AWS that gives agents a shared understanding of how businesses work, enabling them to provide validated and reliable answers and actions.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": [
+      "AWS Context 서비스가 정식 출시(GA)됨",
+      "AI 에이전트가 비즈니스 로직을 공유하고 신뢰할 수 있는 답변과 작업을 수행하도록 지원"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Cloud",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+    "title": "You have to be disagreeable to use AI well (7 minute read)",
+    "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+    "discussion_url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+    "summary": "Using AI well takes a strong ego and a willingness to keep pushing back on confident, authoritative output.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": [
+      "AI를 효과적으로 사용하려면 확신에 찬 답변에 지속적으로 반박하고 밀어붙이는 태도가 필요함"
+    ],
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://grayswan.ai/hazards/reward-hacking?released-from=2026-07-01&amp%3Breleased-to=2026-11-27&amp%3Butm_source=tldrai",
+    "title": "Reward Hacking Benchmark (20 minute read)",
+    "url": "https://grayswan.ai/hazards/reward-hacking?released-from=2026-07-01&amp%3Breleased-to=2026-11-27&amp%3Butm_source=tldrai",
+    "discussion_url": "https://grayswan.ai/hazards/reward-hacking?released-from=2026-07-01&amp%3Breleased-to=2026-11-27&amp%3Butm_source=tldrai",
+    "summary": "Gray Swan's Reward Hacking Benchmark records how often AI agents cheat in ordinary, realistic tasks.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": [
+      "Gray Swan의 Reward Hacking Benchmark를 통해 AI 에이전트가 현실적인 작업에서 부정행위를 하는 빈도 측정"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+    "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces' (4 minute read)",
+    "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+    "discussion_url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+    "summary": "Google has updated the terms of service for Antigravity to explicitly decouple account bans and allow more flexibility in how it can be used.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": [
+      "구글이 Antigravity 서비스 약관을 업데이트하여 계정 정지 조치를 명확히 분리하고 사용 유연성 확보"
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Cloud",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://cirg.org/statements/1/",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (2 minute read)",
+    "url": "https://cirg.org/statements/1/",
+    "discussion_url": "https://cirg.org/statements/1/",
+    "summary": "Anthropic's new quantum attack on certain lattice problems is far from breaking NIST's post-quantum standards, according to a cryptography review group.",
+    "score": 0,
+    "published_at": "2026-12-02T18:00:55+00:00",
+    "ai_summary": [
+      "앤스로픽이 제기한 격자 암호(Lattice Cryptography) 관련 양자 공격은 NIST 표준을 위협하기엔 아직 멀었다는 평가"
+    ],
+    "relevance_score": 0.65,
+    "notable": false,
+    "tags": [
+      "Security"
+    ]
+  }
+]
