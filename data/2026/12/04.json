@@ -1,0 +1,434 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38326",
+    "title": "Show HN: 스템 추출과 NAM 리그를 지원하는 오픈소스 기타 연습 스튜디오",
+    "url": "https://news.hada.io/topic?id=38326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "guitarist.tools는 곡의 악기별 트랙 분리, 기타 타브 악보 작성, NAM 리그를 통한 재생을 결합한 무료 오픈소스 연습 스튜디오임웹 버전은 브라우저에서 타브 악보, 뉴럴 앰프, 연습 도구를 제공하며, 데스크톱 버전은 로컬 트랙 추출과 저지연 네이티브 오디오를 지원함곡에서 기타, 드럼, 베이스, 보컬을 로컬 AI로 분리하고, 실제 템포 변화를 따라가는 Smart Metronome과 함께 구간 반복 및 속도 조절로 연습할 수 있음멀티트랙 타브 편집기로 주법과 리듬을 기록하고, NAM 캡처와 캐비닛 임펄스 응답, 이펙트로 구성한 사용자 리…",
+    "score": 0,
+    "published_at": "2026-12-03T19:52:42+00:00",
+    "ai_summary": "로컬 AI를 활용해 곡의 악기별 트랙을 분리하는 오픈소스 기타 연습 스튜디오입니다.\n브라우저와 데스크톱 버전을 모두 지원하며, 타브 악보 편집과 뉴럴 앰프 기능을 제공합니다.\n구간 반복, 속도 조절, 스마트 메트로놈 등으로 효과적인 악기 연습을 돕습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38323",
+    "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+    "url": "https://news.hada.io/topic?id=38323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "주요 오픈 웨이트 모델 여러 개는 가중치 공개 시점에 독점 모델이 약 2~6개월 전 도달한 성능을 기록함비교에는 Artificial Analysis Progress Index v1을 사용하며, 일반에 공개된 독점 모델이 같은 점수 이상에 최초로 도달한 날부터 가중치 공개일까지를 격차로 계산함12월 3일 기준, 폐쇄형 선두는 Claude Fable 5.2(368점), 오픈 웨이트 선두는 Kimi K3.1 Pro(337점) 였음. Claude Fable 5.1이 337점에 먼저 도달한 시점은 Kimi의 가중치 공개일 기준 64일 전, 12월 3일 기준 93일 전임미국 오픈 웨이트 선두인 Amazon Ergo는 3…",
+    "score": 0,
+    "published_at": "2026-12-03T19:43:42+00:00",
+    "ai_summary": "주요 오픈 웨이트 모델의 성능이 독점 모델과 비교해 약 2~6개월 정도의 격차를 보이고 있습니다.\n가중치 공개 시점을 기준으로 독점 모델이 해당 성능에 도달했던 날짜를 비교하여 산출했습니다.\n클로드와 키미, 아마존 등 주요 AI 모델들의 발전 속도와 성능 차이를 분석합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38322",
+    "title": "Prelude 9B - 유럽의 개방형 모델",
+    "url": "https://news.hada.io/topic?id=38322&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38322&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "OpenEuroLLM이 첫 공식 모델 Prelude 9B를 공개함. 새로운 모델 제품군의 시작인 밀집형 텍스트 전용 기반 모델임기반 모델과 체크포인트, 학습 데이터, 코드, 로그, 평가 결과를 Apache 2.0으로 공개함. 다만 어닐링 단계 데이터는 아직 패키징 중이며, 지시 학습 모델도 준비 중임유럽 슈퍼컴퓨터 Leonardo에서 GPU 1,024개로 약 10조 토큰을 학습함. 학습 컨텍스트 길이는 4K이며, 이후 256k 토큰을 지원하도록 확장함35개 언어를 학습했으며, 다국어 벤치마크에서 평가 대상 개방형 모델 중 꾸준히 상위권을 기록함. 영어 벤치마크…",
+    "score": 0,
+    "published_at": "2026-12-03T19:40:42+00:00",
+    "ai_summary": "유럽에서 개발한 첫 공식 오픈소스 텍스트 기반 모델인 Prelude 9B가 공개되었습니다.\nApache 2.0 라이선스로 학습 데이터, 코드, 로그 등을 전면 개방하며 다국어 성능이 우수합니다.\n유럽 슈퍼컴퓨터에서 대규모 토큰을 학습했으며 256k 컨텍스트 길이를 지원합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38319",
+    "title": "COBOL을 위한 Laravel",
+    "url": "https://news.hada.io/topic?id=38319&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38319&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Laravel for COBOL은 Laravel식 개발 경험을 COBOL로 구현한 AI 우선 풀스택 웹 프레임워크이며, Laravel 공식 프로젝트와 무관한 비공식 풍자 프로젝트임라우팅, 미들웨어, VSAM 드라이버 기반 ORM, 일부 Blade 템플릿 기능이 구현됐으며, DB2 드라이버와 조건문/반복문 템플릿 기능은 아직 개발 대상임lighttpd와 GnuCOBOL을 사용하며, 요청마다 새 프로세스를 실행하고 라우트에 지정한 컨트롤러를 동적 CALL로 호출함동일한 1 vCPU, 1GB RAM 환경의 자체 벤치마크에서 PHP의 평균 처리 성능이 더 높았지만, COBOL의 p99 지연 시간…",
+    "score": 0,
+    "published_at": "2026-12-03T18:41:49+00:00",
+    "ai_summary": "COBOL 환경에서 라라벨 스타일의 개발 경험을 제공하는 풍자 성격의 AI 기반 웹 프레임워크입니다.\n라우팅, 미들웨어, ORM 등의 기능을 구현하였으며 lighttpd와 GnuCOBOL을 활용합니다.\n성능 벤치마크 결과 PHP에 비해 처리량은 낮으나 COBOL 특유의 지연 시간 특징을 보여줍니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Language"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38318",
+    "title": "MiniMax M4 발표 - 100만 토큰을 지원하는 멀티모달 MoE 모델",
+    "url": "https://news.hada.io/topic?id=38318&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38318&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "MiniMax M4는 텍스트, 이미지, 동영상을 입력받는 MoE 모델로, 100만 토큰 컨텍스트를 지원함. 전체 파라미터는 2조 7,400억 개, 토큰당 활성 파라미터는 660억 개API, M Plan, MiniMax Code에서 이용할 수 있으며, 모델 가중치는 추후 공개 예정. API 가격은 100만 토큰당 입력 0.80달러, 출력 3.10달러, 캐시 입력 0.05달러하드웨어를 고려한 모델 설계와 모델·시스템 공동 설계로 연산 활용률을 높이고, MSA2와 MFlashKV를 통해 지연시간 저하 없이 실행 중 KV 캐시를 SSD로 오프로딩함강화학습은 여러 클러스터에서 전문 모델을 병…",
+    "score": 0,
+    "published_at": "2026-12-03T18:38:49+00:00",
+    "ai_summary": "100만 토큰의 컨텍스트를 지원하는 2조 7,400억 파라미터 규모의 멀티모달 MoE 모델입니다.\n하드웨어 공동 설계와 KV 캐시 SSD 오프로딩 기술을 적용해 지연 시간을 최소화했습니다.\nAPI를 통해 이용할 수 있으며 추후 모델 가중치도 공개될 예정입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38316",
+    "title": "NSA가 서두르라고 하는 이유",
+    "url": "https://news.hada.io/topic?id=38316&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38316&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "NSA는 국가안보시스템 소유자, 운영자, 공급업체에 양자내성암호(PQC) 전환을 가속하라고 촉구함. 수십 년간 운용할 수 있는 장비를 다루는 만큼, 스스로 일정을 정할 수 있을 때 전환해야 함ONCD, NSA, CISA는 AI 기업들이 현재 사용 중인 암호에 영향을 주는 발견을 공유했다고 밝혔지만, 대상 알고리듬이나 보안 여유 감소 폭, 공격 비용은 공개하지 않음P-256과 Curve25519 계열이 이미 깨졌거나 예상보다 크게 약해졌다는 해석이 있지만, 기존 지침도 P-384와 RSA를 지정했던 만큼 공개 문구만으로는 판단할 수 없음장기 기밀성이…",
+    "score": 0,
+    "published_at": "2026-12-03T17:36:15+00:00",
+    "ai_summary": "미국 NSA가 국가안보시스템 운영자들에게 양자내성암호(PQC)로의 전환 가속화를 촉구했습니다.\n장기 기밀성을 유지해야 하는 장비의 특성을 고려해 선제적인 보안 전환이 필요하다는 입장입니다.\n최근 암호 관련 연구 결과와 보안 여유 감소에 대응하기 위한 조치로 해석됩니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38313",
+    "title": "Show GN: 코너킵 - QR로 건네고 찍어서 모으는 무료 디지털 명함",
+    "url": "https://news.hada.io/topic?id=38313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "명함을 QR이나 링크로 건네고, 받은 종이 명함은 사진으로 찍어 명함첩에 모으는 무료 앱입니다. 이번 주 App Store·Google Play에 출시했고, 웹(cornerkeep.kr)에서도 앱 없이 똑같이 쓸 수 있습니다.받는 사람은 앱 설치 없이 링크만 열면 명함을 보고 연락처에 저장할 수 있음종이 명함 사진에서 이름·회사·전화번호를 자동으로 채움받은 명함 검색·즐겨찾기가로·세로 명함 디자인, 로고·사진 넣기5개 언어(한·영·일·중·스페인어)로그인: Apple, 구글, 카카오, 휴대폰 번호무료, 앱 안 결제 없음현재 한계: iOS 앱은 아이폰 …",
+    "score": 0,
+    "published_at": "2026-12-03T15:45:55+00:00",
+    "ai_summary": "QR코드와 링크를 통해 디지털 명함을 교환하고 종이 명함도 사진으로 스캔해 관리하는 무료 앱입니다.\n앱 설치 없이 웹에서도 동일하게 사용할 수 있으며 연락처 자동 기입 기능을 제공합니다.\n다양한 소셜 로그인과 다국어 지원을 통해 명함 관리의 편의성을 높였습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50736311",
+    "title": "Launching S3 Wormhole",
+    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50736311",
+    "summary": "",
+    "score": 130,
+    "published_at": "2026-12-02T21:15:08+00:00",
+    "ai_summary": "Amazon S3 Wormhole 출시를 통해 데이터 저장 및 관리 기능이 향상되었습니다.\n개발자들이 대용량 오브젝트 스토리지에 접근하고 처리하는 방식에 영향을 줍니다.\n클라우드 인프라와 관련된 새로운 도구와 사용 사례를 제공합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Cloud",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50750293",
+    "title": "Flux 3.1 Image",
+    "url": "https://bfl.ai/blog/flux-3-1",
+    "discussion_url": "https://news.ycombinator.com/item?id=50750293",
+    "summary": "",
+    "score": 55,
+    "published_at": "2026-12-03T18:30:20+00:00",
+    "ai_summary": "새로운 이미지 생성 모델인 Flux 3.1 Image가 발표되었습니다.\n고품질 이미지 생성 성능과 다양한 기능 개선 사항을 포함하고 있습니다.\nAI/ML 엔지니어와 개발자들이 이미지 생성 파이프라인에 활용할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50745164",
+    "title": "All software sucks (2007)",
+    "url": "https://harmful.cat-v.org/software/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50745164",
+    "summary": "",
+    "score": 163,
+    "published_at": "2026-12-03T13:16:56+00:00",
+    "ai_summary": "2007년에 작성된 소프트웨어의 본질적인 결함과 복잡성에 대한 고찰입니다.\n모든 소프트웨어는 결국 문제가 발생할 수밖에 없다는 비판적 시각을 담고 있습니다.\n개발 철학 및 소프트웨어 공학 관점에서 공감을 얻는 에세이입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50706368",
+    "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+    "url": "https://playground.archlang.uk/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50706368",
+    "summary": "",
+    "score": 161,
+    "published_at": "2026-11-30T21:08:14+00:00",
+    "ai_summary": "코드로 평면도를 작성하고 SVG, DXF, PDF로 컴파일하는 ArchLang이 소개되었습니다.\n개발자가 익숙한 코딩 방식을 통해 건축 도면을 생성할 수 있는 도구입니다.\n프로그래밍 언어 설계와 실용적인 개발 툴의 좋은 사례를 보여줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50749041",
+    "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+    "url": "https://arktype.io/docs/blog/3.0",
+    "discussion_url": "https://news.ycombinator.com/item?id=50749041",
+    "summary": "",
+    "score": 27,
+    "published_at": "2026-12-03T17:15:40+00:00",
+    "ai_summary": "집합론 기반의 사전 컴파일형 타입스크립트 유효성 검사기 ArkType 3.0이 출시되었습니다.\n타입스크립트 개발 환경에서 더 빠르고 강력한 타입 검증 기능을 제공합니다.\n프론트엔드 및 백엔드 모두에서 타입 안정성을 높이는 데 유용합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Backend",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50745638",
+    "title": "What Could Object Pascal Look Like in 2030?",
+    "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50745638",
+    "summary": "",
+    "score": 54,
+    "published_at": "2026-12-03T13:50:02+00:00",
+    "ai_summary": "2030년 시점에서 오브젝트 파스칼(Object Pascal) 언어의 미래 발전 방향을 고찰합니다.\n오래된 프로그래밍 언어가 현대적인 요구에 맞춰 어떻게 진화할 수 있는지 다룹니다.\n언어 설계와 프로그래밍 패러다임에 관심 있는 개발자에게 흥미로운 주제입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Language"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "title": "Gemini 4 Live and Gemini 4 Live Translate (7 minute read)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "discussion_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "summary": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": [
+      "구글이 실시간 음성 모델인 'Gemini 4 Live'와 동시 통역 기능을 출시했습니다.",
+      "응답 속도가 0.39초로 이전 버전보다 3배 이상 빨라졌습니다."
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed (5 minute read)",
+    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "discussion_url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "summary": "Discovery Loop has raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. The startup plans to use AI to conduct research experiments, with the results presumably eventually being turned into products. It has so far built a scalable version control system, a distributed file system, a cluster scheduling system, and a coding harness organized around collaboration. Building its own in-house tools gives the startup more control over the experiments it can run and allows it to",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": [
+      "제프 딘의 신생 스타트업 Discovery Loop가 12억 달러 규모의 시드 투자를 유치했습니다.",
+      "AI를 활용한 연구 실험을 위해 자체 버전 관리, 분산 파일 시스템 등 인프라를 구축했습니다."
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Backend",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.arcee.ai/tools/distillkit",
+    "title": "DistillKit (1 minute read)",
+    "url": "https://www.arcee.ai/tools/distillkit",
+    "discussion_url": "https://www.arcee.ai/tools/distillkit",
+    "summary": "DistillKit provides easy-to-use tools to research, explore, and adopt open-source LLM distillation methods. It supports logit-based distillation and hidden states-based distillation. Support for Supervised Fine-tuning, DPO, and CPT is planned. DistillKit can be used with both online and offline distillation workflows.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": [
+      "DistillKit은 오픈소스 LLM 증류(distillation) 연구와 도입을 위한 도구를 제공합니다.",
+      "로짓 기반 및 은닉 상태 기반 증류를 지원하며, SFT와 DPO 지원도 계획되어 있습니다."
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://labs.scale.com/blog/rsi-bench",
+    "title": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves (8 minute read)",
+    "url": "https://labs.scale.com/blog/rsi-bench",
+    "discussion_url": "https://labs.scale.com/blog/rsi-bench",
+    "summary": "RSI Bench was developed with the help of 60 AI researchers, who contributed 45 tasks that span 10 areas of AI research and development. The benchmark asks agents to choose experiments, interpret results, and produce improvements that hold up under independent evaluation. To achieve recursive self-improvement, AI agents need to be at least proficient at these tasks. Initial tests found that recursive self-improvement isn't here yet.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": [
+      "AI 에이전트의 자기 개선 능력을 측정하는 벤치마크인 'RSI Bench'가 소개되었습니다.",
+      "초기 테스트 결과, AI 에이전트의 재귀적 자기 개선(RSI)은 아직 달성되지 않은 것으로 나타났습니다."
+    ],
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/openai/mcpfs",
+    "title": "OpenAI's mcpfs (GitHub Repo)",
+    "url": "https://github.com/openai/mcpfs",
+    "discussion_url": "https://github.com/openai/mcpfs",
+    "summary": "OpenAI's mcpfs turns MCP servers into a read-only filesystem that can be mounted locally or inside a Linux virtual machine. Each resource becomes a file, each skill a directory, and each tool a script that runs from the shell.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": [
+      "OpenAI의 mcpfs는 MCP 서버를 읽기 전용 파일 시스템으로 변환해 줍니다.",
+      "리소스는 파일로, 스킬은 디렉토리로, 툴은 쉘 스크립트로 마운트할 수 있습니다."
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+    "title": "The demand for frontier intelligence (2 minute read)",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+    "discussion_url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+    "summary": "Weekly requests to OpenAI's top reasoning models grew 3.5-fold per active business user between April and late November. Overall requests per user grew 1.4-fold over the same period.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": [
+      "4월부터 11월 사이 OpenAI 비즈니스 사용자의 추론 모델 주간 요청 수가 3.5배 증가했습니다."
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://quadrillion.ai/qualia",
+    "title": "Quadrillion's Qualia Runs Research Experiments in Parallel (3 minute read)",
+    "url": "https://quadrillion.ai/qualia",
+    "discussion_url": "https://quadrillion.ai/qualia",
+    "summary": "Qualia, an autonomous AI researcher, streamlines the ML research process by running experiments, interpreting results, and suggesting new directions. It allows for training transformers and testing improvements on WikiText-103 using scalable workflows and data preprocessing. With collaborative cloud capabilities, Qualia offers traceable findings in a shared knowledge graph and delivers publication-ready writeups.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": [
+      "자율형 AI 연구원 'Qualia'는 실험 실행, 결과 해석, 연구 제안을 자동화합니다.",
+      "공유 지식 그래프를 통해 추적 가능한 연구 결과와 논문 작성 수준의 보고서를 제공합니다."
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://x.com/ycombinator/status/2128185788890591552",
+    "title": "The Case for Training and Owning Your Own AI Models (49 minute video)",
+    "url": "https://x.com/ycombinator/status/2128185788890591552",
+    "discussion_url": "https://x.com/ycombinator/status/2128185788890591552",
+    "summary": "Open-weight models can run up to 1,000 times cheaper than frontier models.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": [
+      "오픈 웨이트 모델은 프론티어 모델보다 최대 1,000배 저렴하게 실행할 수 있습니다."
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "title": "Delete the Paper, Beat the Authors: FrontierCS 2 (9 minute read)",
+    "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "discussion_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "summary": "FrontierCS 2 is a benchmark of 48 tasks built by deleting the core code from a published paper's repository.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": "출판된 논문의 핵심 코드를 제거하여 만든 48개 태스크 기반의 새로운 벤치마크 'FrontierCS 2' 공개",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://devin.ai/blog/devin-gets-a-gpu",
+    "title": "Devin Gets a GPU (8 minute read)",
+    "url": "https://devin.ai/blog/devin-gets-a-gpu",
+    "discussion_url": "https://devin.ai/blog/devin-gets-a-gpu",
+    "summary": "Cognition launched GPU support for Devin's cloud machines, giving each GPU session its own Nvidia T4.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": "Cognition이 Devin의 클라우드 머신에 GPU 지원을 추가하여 각 세션에 Nvidia T4 제공",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/",
+    "title": "DeepSeek Speeds Up Huawei's Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell's Hourly Revenue With Only 17% Of Its FLOPS (7 minute read)",
+    "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/",
+    "discussion_url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/",
+    "summary": "The Ascend 950DT is now pulling in nearly 40 percent of Blackwell's hourly inference revenue.",
+    "score": 0,
+    "published_at": "2026-12-03T21:59:20+00:00",
+    "ai_summary": "DeepSeek가 화웨이 Ascend 950DT의 속도를 2.75배 향상시켜 초당 약 6,800 토큰 생성 달성",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  }
+]
