@@ -430,5 +430,214 @@
       "LLM",
       "Cloud"
     ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38361",
+    "title": "Show GN: tokenfire - Claude Code·Codex 토큰 사용량을 GitHub 프로필용 픽셀 배지로 만드는 CLI",
+    "url": "https://news.hada.io/topic?id=38361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "안녕하세요. Claude Code와 Codex로 쓴 토큰 사용량을 GitHub 프로필에 배지로 보여 주는 CLI, tokenfire를 만들어 공개했습니다.요즘 거의 모든 작업을 Claude Code와 Codex로 하다 보니, 제가 토큰을 얼마나 쓰고 있는지 궁금해졌습니다. 두 도구는 대화 로그를 내 컴퓨터에 남기는데, tokenfire는 이 로그를 읽어 누적 사용량을 세고 그 결과를 움직이는 픽셀 아트 배지로 그려 줍니다. 이 프로젝트도 Claude Code와 Codex로 만들었습니다.배지에는 누적 토큰 수, 연속 사용일, 1년치 일별 사용량이 들어갑니다. 누적량에 따라 모닥불 마스코트가 11단계로 자라고, 마지막으로 갱신한 시각에 따라 배경 하늘이 새벽·낮·노을·밤으로 바뀌는 배지도 있습니다. 테마는 4가지이고 라이트·다크 모드를 모두 지원합니다.…",
+    "score": 0,
+    "published_at": "2026-12-04T07:34:25+00:00",
+    "ai_summary": "Claude Code와 Codex의 토큰 사용량을 추적하여 GitHub 프로필용 픽셀 배지를 생성하는 CLI 도구입니다.\n누적 토큰 수, 연속 사용일, 1년치 일별 사용량을 시각적인 픽셀 아트와 모닥불 마스코트로 표현합니다.\n사용자의 활동량에 따라 배지의 배경과 캐릭터가 동적으로 변화하는 기능을 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38359",
+    "title": "Show GN: Let it snow – Claude Code에 눈을 내리게 하는 크리스마스 테마",
+    "url": "https://news.hada.io/topic?id=38359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Claude Code에 눈이 내리게 하는 플러그인을 만들어 봤습니다.터미널: 전체 화면(/tui fullscreen)에서는 화면 전체에, 일반 화면에서는 프롬프트 위에 눈이 내립니다. 글자는 가리지 않고 빈칸에만 그려집니다.데스크톱 앱(Code 탭): 눈 내리는 밤 배경, 크리스마스 전구와 트리, 크리스마스 색 테마, 은은한 바람·방울 소리가 나옵니다. 라이트 모드에서는 겨울 낮 장면으로 바뀝니다./snow light · normal · heavy · blizzard 로 눈의 양과 속도를 조절하고, /snow off 로 끌 수 있습니다./plugin install let-it-snow --marketpl…",
+    "score": 0,
+    "published_at": "2026-12-04T07:09:15+00:00",
+    "ai_summary": "Claude Code 환경에 크리스마스 테마와 눈 내리는 시각적 효과를 추가해주는 플러그인입니다.\n터미널 및 데스크톱 앱 환경에서 눈의 양과 속도를 조절할 수 있는 커스텀 옵션을 제공합니다.\n개발 도구 사용 시 시각적인 즐거움과 계절감을 더해주는 가벼운 유틸리티입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38357",
+    "title": "중기적 관점에서 AI에 ‘대비하기’",
+    "url": "https://news.hada.io/topic?id=38357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI가 일상 서비스에 스며드는 상황에서 지금 할 수 있는 준비는 디지털 정체성과 정보 소비의 통제권을 되찾는 것임이메일은 여러 온라인 계정의 복구 수단이므로, 해킹뿐 아니라 제공업체의 계정 정지도 심각한 통제권 상실로 이어질 수 있음개인 데이터를 외부 에이전트에 모두 맡기기보다 사용자가 통제하는 에이전트를 지향하고, AI를 자체 호스팅의 기술 장벽을 낮추는 데 활용할 수 있음RSS/Atom 피드로 먼저 읽을 정보를 직접 고르고 소셜 미디어에 접속할 시점을 선택하는 방식은, 개인 경험상 주의력을 관리하고 둠스크롤링을…",
+    "score": 0,
+    "published_at": "2026-12-04T05:34:14+00:00",
+    "ai_summary": "AI가 일상화된 시대에 개인의 디지털 정체성과 정보 소비 통제권을 지키는 방법을 다룹니다.\n외부 에이전트에 모든 데이터를 의존하기보다 사용자가 직접 제어하는 에이전트 지향성을 강조합니다.\nRSS 피드 활용 등을 통해 주의력을 관리하고 둠스크롤링을 방지하는 실천적 조언을 제시합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38356",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://news.hada.io/topic?id=38356&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38356&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Qwen4-35B-A3B 가 Qwen 의 다음 세대 혼합 설계를 제품 단계로 가져왔음.처음부터 여러 종류의 입력을 받는 전문가 혼합이고, 주 매개변수는 약 35B, 토큰마다 켜지는 매개변수는 약 3.8B, 층마다 두는 n-gram 임베딩 매개변수는 약 20.5B, 합은 약 56B텍스트와 이미지와 영상을 받고, 맥락은 1M 토큰이며, 라이선스는 Apache-2.0Qwen 팀과 함께 transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, Inference Endpoints 에 day-0 지원",
+    "score": 0,
+    "published_at": "2026-12-04T05:28:25+00:00",
+    "ai_summary": "차세대 온디바이스 멀티모달 MoE 모델인 Qwen4-35B-A3B가 새롭게 공개되었습니다.\n약 35B 총 파라미터와 3.8B 활성화 파라미터를 가지며 1M 토큰의 대규모 컨텍스트를 지원합니다.\n다양한 프레임워크에서 Day-0 지원을 제공하여 개발자들이 즉시 활용할 수 있습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Language"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38353",
+    "title": "S3 Wormhole 출시, S3를 경유해 AWS 가용 영역 간 전송 비용을 줄이는 네트워킹 기술",
+    "url": "https://news.hada.io/topic?id=38353&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38353&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "S3 Wormhole은 같은 리전의 EC2와 S3 사이 데이터 전송이 무료라는 점을 활용해, S3를 경유하는 가용 영역 간 통신에서 영역 간 데이터 전송 요금을 피함출발지와 목적지 가용 영역의 EC2 엔드포인트가 각각 트래픽을 S3 객체로 기록하고 다시 읽어 네트워크에 주입하며, 서비스 자체는 무료지만 인스턴스와 S3 요청 비용은 발생함Graviton4 기반 인스턴스를 사용한 실험에서 TCP 10 Gbps를 기록했으며, 해당 트래픽의 시간당 비용은 직접 전송 시 90달러에서 5.92달러로 93% 감소함높은 처리량의 워크로드를 대상으로 설계됐으며, 패…",
+    "score": 0,
+    "published_at": "2026-12-04T04:33:28+00:00",
+    "ai_summary": "AWS S3를 경유하여 가용 영역 간 데이터 전송 비용을 극적으로 줄여주는 네트워킹 기술입니다.\n같은 리전 내 EC2와 S3 간 무료 전송 특성을 활용해 영역 간 통신 비용을 93%까지 절감합니다.\n고부하 워크로드 환경에서 네트워크 비용 최적화를 위한 실질적인 아키텍처를 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Cloud",
+      "DevOps",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38350",
+    "title": "Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델",
+    "url": "https://news.hada.io/topic?id=38350&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38350&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Qwen4-35B-A3B의 후학습 가중치와 설정 파일이 Hugging Face Transformers 형식으로 공개됨. 비전 인코더를 갖춘 언어 모델로, 언어 모델 파라미터 350억 개 중 30억 개를 활성화함선형 어텐션과 희소 어텐션을 결합해 긴 시퀀스의 추론 속도와 캐시 효율을 높이며, 기본 컨텍스트 길이는 1,048,576토큰임Qwen4는 장기 에이전트 작업과 지식 업무 수행 능력 개선에 초점을 맞춤. 프런트엔드 개발, 3D 모델링, 게임 개발처럼 시각적 결과물을 만드는 코딩 작업도 주요 개선 영역임추론 강도 4단계를 지원하며 기본값은 high임. 낮은 강…",
+    "score": 0,
+    "published_at": "2026-12-04T03:40:01+00:00",
+    "ai_summary": "100만 토큰 컨텍스트와 멀티모달 기능을 지원하는 Qwen4-35B-A3B 모델의 가중치가 공개되었습니다.\n선형 및 희소 어텐션을 결합해 긴 시퀀스에서의 추론 속도와 캐시 효율성을 대폭 개선했습니다.\n프론트엔드 개발, 3D 모델링 등 시각적 결과물을 다루는 코딩 작업 성능이 향상되었습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Language"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38349",
+    "title": "AI로 제품을 만들기 위해 빅테크를 그만두다",
+    "url": "https://news.hada.io/topic?id=38349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "소프트웨어를 깊이 다뤄본 적 없던 경력 23년 이상의 제품 설계 엔지니어가 AI 코딩 도구로 DrawSolve를 개발함. 손그림이나 화이트보드 사진과 자연어 문제를 받아 계산하는 공학 도구임AI는 웹사이트, 로그인, 결제 같은 반복적인 구현 작업에는 강했지만, 새로운 핵심 로직에서는 불필요한 복잡성을 더하거나 필요한 정보의 존재 여부를 놓침에이전트는 어려운 일을 쉽게 만들기보다 쉬운 일을 없애 어려운 판단만 남김. 1,000회가 넘는 세션에서 설계 결정을 일관되게 유지하려면 명확한 제약과 이를 기록하고 강제하는 체계가 필요했음…",
+    "score": 0,
+    "published_at": "2026-12-04T03:37:01+00:00",
+    "ai_summary": "23년 경력의 제품 설계자가 AI 코딩 도구를 활용해 공학 계산 도구인 DrawSolve를 개발한 경험을 공유했습니다.\nAI는 반복적인 구현 작업에는 유용하지만, 새로운 핵심 로직에서는 복잡성을 더하거나 판단 오류를 유발했습니다.\n일관된 설계 유지를 위해 명확한 제약 조건과 이를 강제하는 체계적인 접근이 필수적임을 강조했습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38346",
+    "title": "Show GN: 쇼츠 속 그 목소리를 쓸 수 있는 타입캐스트 공식 ChatGPT 플러그인",
+    "url": "https://news.hada.io/topic?id=38346&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38346&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "\"OO 는 멘탈이 완전히 나가버렸습니다\" \"너네 그거 알어? or 니들 그거 아냐?\" \"여기 OO가 있습니다. 아주 환장할 노릇이죠\"쇼츠 속 쓰이는 바로 그 목소리를 쓸 수 있는 TTS 서비스 타입캐스트 TTS를 간편하게 챗지피티에서 쓸 수 있는 챗지피티 플러그인을 이번에 출시하여 소개해드립니다.한 번 플러그인 설치하고 연동만 해놓으면 모바일/PC/웹에서 챗지피티에서 바로 TTS를 쓸 수 있습니다.이걸 토대로 쇼츠 영상을 만든다던지 사내 공유하는 기술 영상에 믿음직한 목소리를 쉽게 넣거나, 대화 에이전트를 만들 때 특색있…",
+    "score": 0,
+    "published_at": "2026-12-04T02:47:03+00:00",
+    "ai_summary": "유튜브 쇼츠 등에서 자주 쓰이는 타입캐스트 TTS를 챗지피티에서 간편하게 사용할 수 있는 공식 플러그인이 출시되었습니다.\n한 번의 설치와 연동으로 모바일, PC, 웹의 챗지피티 환경에서 바로 고품질 음성을 생성할 수 있습니다.\n쇼츠 영상 제작이나 사내 기술 영상, 대화형 에이전트 개발 등에 유용하게 활용할 수 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38345",
+    "title": "한 남성이 자신의 1994년형 Jeep Cherokee를 ChatGPT에 연결함",
+    "url": "https://news.hada.io/topic?id=38345&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38345&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Muhammad Zulali가 1994년형 Jeep Cherokee의 전기 시스템에 AI 제어 장치를 연결해 Claude나 ChatGPT로 기존 차량 기능을 조작할 수 있게 함ESP32 마이크로컨트롤러와 릴레이 보드를 사용했으며, AI로 공장 배선 매뉴얼을 요약한 뒤 차량 배선에 연결해 창문, 미러, 조명, 시동을 제어함사제 Apple CarPlay 연동으로 스마트폰에서 냉난방, 크루즈 컨트롤, 미디어를 조작하고 실시간 차량 데이터와 진단 기능을 이용할 수 있음Bluetooth 근접 감지를 활용한 자동 잠금과 안전벨트를 매면 엔진이 시동되는 기능 등 기존 차량에 없던 자…",
+    "score": 0,
+    "published_at": "2026-12-04T02:31:44+00:00",
+    "ai_summary": "개발자가 1994년형 차량의 전기 시스템에 ESP32 마이크로컨트롤러를 연결하여 ChatGPT와 Claude로 제어할 수 있게 만들었습니다.\nAI로 배선 매뉴얼을 분석한 뒤 차량의 창문, 미러, 조명, 시동 등을 조작하는 시스템을 구현했습니다.\n사제 CarPlay 연동 및 블루투스 근접 감지 등 기존 차량에 없던 다양한 스마트 기능을 추가했습니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38335",
+    "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+    "url": "https://news.hada.io/topic?id=38335&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38335&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언하는 UI 전용 언어. 버튼을 눌렀을 때의 처리나 데이터 계산은 TypeScript로 작성화면 요소가 어떤 값에 따라 바뀌는지 적어두면 런타임이 알아서 갱신. 예를 들어 값 하나를 바꾸면 숫자, 막대 길이, 색상이 함께 바뀜언어 명세가 한 파일에 들어갈 만큼 작고, 컴파일러가 어긋난 규칙과 수정 방법을 알려줘 에이전트가 오류를 찾아 고치기 쉬움Inspector에서 화면에 표시된 값이 어떤 코드와 입력에서 나왔는지 추적하고, declare-verify로 타입 검사부터 실제 입력 테스트와…",
+    "score": 0,
+    "published_at": "2026-12-04T00:30:02+00:00",
+    "ai_summary": "화면 구조, 상태, 애니메이션 등을 한 파일에 선언할 수 있는 AI 에이전트 친화적 UI 언어 Declare가 소개되었습니다.\n작은 언어 명세와 컴파일러의 명확한 피드백 덕분에 AI 에이전트가 오류를 스스로 쉽게 찾아 수정할 수 있습니다.\n타입 검사부터 실제 입력 테스트까지 지원하여 인간과 AI가 협업하기에 적합한 구조를 갖추고 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38334",
+    "title": "1.1.1.1은 회문이다",
+    "url": "https://news.hada.io/topic?id=38334&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38334&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Rust 네트워크 라이브러리 nmrs의 바이트 순서 버그로, COSMIC Settings에서 WireGuard 설정을 가져오면 터널 연결과 핸드셰이크는 성공하지만 DNS 조회가 실패하는 문제가 발생함NetworkManager가 요구하는 네트워크 바이트 순서와 u32::from(Ipv4Addr)의 변환 방식이 달라, 리틀 엔디언 환경에서 10.2.0.1이 1.0.2.10으로 뒤집힘수정은 IPv4 옥텟으로부터 u32::from_ne_bytes 로 정수를 만드는 방식이며, 같은 머신의 NetworkManager가 이를 바이트로 해석하므로 로컬 바이트 순서를 사용함기존 테스트는 구현과 동일한 변환 함수로…",
+    "score": 0,
+    "published_at": "2026-12-04T00:02:23+00:00",
+    "ai_summary": "Rust 네트워크 라이브러리의 바이트 순서 버그로 인해 WireGuard 설정 시 DNS 조회가 실패하는 문제가 발생했습니다.\nNetworkManager가 요구하는 바이트 순서와 u32 변환 방식의 차이로 인해 리틀 엔디언 환경에서 IP가 뒤집히는 현상이었습니다.\n로컬 바이트 순서를 사용하는 u32::from_ne_bytes 방식을 통해 문제를 해결했습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50756729",
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50756729",
+    "summary": "",
+    "score": 276,
+    "published_at": "2026-12-04T05:16:56+00:00",
+    "ai_summary": "구글 크롬 브라우저에서 HTTPS 연결의 보안성과 안전성을 유지하기 위한 기술적 개선 내용을 담고 있습니다.\n네트워크 통신 과정에서 발생할 수 있는 보안 위협을 방지하기 위한 브라우저 단의 조치와 관련이 있습니다.\n웹 보안 및 네트워크 안정성과 관련된 주제입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Cloud"
+    ]
   }
 ]
