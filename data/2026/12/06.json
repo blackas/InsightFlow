@@ -1,0 +1,577 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38442",
+    "title": "P-256은 아마도 안전하지 않을 것이다",
+    "url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성이 있지만, 이를 설명하는 공개 논문은 없으며 현재 근거는 암시와 간접 전언에 머물러 있음OpenAI의 암호 해독 관련 연구 자제 지시 보도와 주요 기업의 공동 성명이 이어지면서, 양자컴퓨터뿐 아니라 AI를 활용한 고전적 공격에 대한 우려가 커짐암호학적 ‘해독’은 실용적인 키 탈취와 같지 않음. 공격 연산량이 크게 줄어도 여전히 실행하기 어려울 수 있으며, 실제 공격 비용과 필요한 조건은 알려지지 않음Curve25519와 다른 ECC 기법까지 영향을 받는지도 불분명하…",
+    "score": 0,
+    "published_at": "2026-12-06T01:33:31+00:00",
+    "ai_summary": "P-256 암호화 알고리즘의 보안 강도가 기대보다 낮을 수 있다는 우려가 제기되었습니다.\n양자컴퓨터와 AI를 활용한 고전적 공격에 대한 암호학적 위협 가능성이 대두되고 있습니다.\n실제 공격의 실행 가능성과 필요한 조건은 아직 명확히 밝혀지지 않았습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Language"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38441",
+    "title": "기업을 위한 코딩 에이전트 보안 가이드",
+    "url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위를 함께 줄여야 함프롬프트 인젝션에 속은 에이전트도 정상 권한으로 행동하므로, 개발자 전체 권한 대신 작업별 최소 권한과 짧은 수명의 자격 증명이 필요함Claude Code의 판단 계층은 의심스러운 입력과 행동을 검사하고, 권한 규칙과 훅, 샌드박스, 외부 통신 허용 목록은 실행 가능한 행동의 경계를 제한함기본 설정을 배포하는 것과 개발자가 바꿀 수 없도록 잠그는 것은 다르며, 클라우드…",
+    "score": 0,
+    "published_at": "2026-12-06T01:10:02+00:00",
+    "ai_summary": "코딩 에이전트 보안은 모델의 판단뿐만 아니라 실행 전 검사와 샌드박스를 함께 적용해야 합니다.\n작업별 최소 권한 원칙과 짧은 수명의 자격 증명을 통해 프롬프트 인젝션 피해를 예방할 수 있습니다.\nClaude Code처럼 입력 검사와 권한 규칙을 결합해 행동 경계를 제한하는 것이 중요합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38440",
+    "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+    "url": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Rust 확산은 개발자가 모두 Rust로 전향하는 흐름이라기보다, 기존 언어를 유지하면서 그 코드를 처리하는 도구를 바꾸는 형태로도 진행 중임Elian Codes는 코딩 에이전트가 낯선 언어의 진입 부담을 줄이고, 생성한 코드를 검증하는 도구의 가치를 높이면서 언어 선택에서 감수할 비용도 달라질 수 있다고 봄Laravel Rust는 익숙한 프레임워크의 개발 방식을 다른 언어로 확장하지만, 기존 PHP 프레임워크를 대체하지 않는 별도의 베타 프로젝트임도구의 속도와 검증 능력은 중요하지만, 모든 애플리케이션을 Rust로 재작성할 이유는…",
+    "score": 0,
+    "published_at": "2026-12-06T00:50:02+00:00",
+    "ai_summary": "Rust의 확산은 언어 자체의 전향보다 기존 코드를 처리하는 도구를 바꾸는 형태로 진행되고 있습니다.\n코딩 에이전트의 발전으로 낯선 언어에 대한 진입 장벽과 비용 부담이 줄어들고 있습니다.\n모든 애플리케이션을 Rust로 재작성하기보다는 도구의 속도와 검증 능력을 활용하는 추세입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38438",
+    "title": "RSS는 여전히 잘 작동한다",
+    "url": "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "RSS 생태계에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음읽기 방식도 다양함. 시간순 정렬과 추적 없는 읽기를 고집하는 도구부터 AI 요약, 중복 기사 통합, 규칙 기반 필터링을 제공하는 서비스까지 공존함RSSHub와 RSS-Bridge는 피드가 없는 사이트를 구독 대상으로 바꾸며, 뉴스레터를 피드로 변환하거나 저장한 링크를 개인 피드로 보내는 도구도 있음OPML은 구독 목록 이동을 지원하고, Google Reader/Fever 호환 API는 서버와 클라이언트를…",
+    "score": 0,
+    "published_at": "2026-12-06T00:44:09+00:00",
+    "ai_summary": "RSS 생태계는 호스팅형 리더부터 자체 호스팅 서버, 자동화 및 검색 도구까지 다양하게 존재합니다.\n시간순 정렬이나 AI 요약 등 다양한 읽기 방식과 필터링 서비스를 취향에 맞게 선택할 수 있습니다.\nRSSHub와 RSS-Bridge를 통해 피드가 없는 사이트나 뉴스레터도 구독할 수 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38437",
+    "title": "1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
+    "url": "https://news.hada.io/topic?id=38437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "비밀번호, API 키, 파일을 암호화한 일회용 링크로 공유. 보내는 사람과 받는 사람 모두 가입 없이 이용 가능기본적으로 한 번 열람하거나 다운로드하면 서버에 저장된 사본을 삭제함여러 사람에게 보낼 때는 최대 10회까지 허용할 수 있고, 열지 않은 링크도 설정한 기간(1시간~30일)이 지나면 만료됨브라우저에서 AES-256-GCM으로 암호화한 뒤 업로드함. 복호화에 필요한 키 정보는 링크의 # 뒤에 담겨 서버로 전송되지 않음최대 250MB의 파일을 공유할 수 있으며, 파일명과 형식도 함께 암호화함. 링크를 가진 사람에게 별도 암호…",
+    "score": 0,
+    "published_at": "2026-12-06T00:30:02+00:00",
+    "ai_summary": "비밀번호와 파일을 AES-256-GCM으로 암호화하여 일회용 링크로 공유하는 오픈소스 도구입니다.\n가입 없이 이용 가능하며, 열람 시 또는 설정된 기간이 지나면 서버에서 자동으로 삭제됩니다.\n복호화 키는 링크의 해시(#) 뒤에 포함되어 서버로 전송되지 않아 보안성이 높습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38435",
+    "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
+    "url": "https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "ESLint 유지관리자 nzakas는 팀의 작업 여력과 JavaScript 플러그인 생태계를 고려하면 Rust 전면 재작성보다 기존 JavaScript 코드의 성능 개선이 현실적인 경로라고 판단함ESLint에는 전임 유지관리자가 없으며, 모두 여가 시간에 기여하므로 기존 유지보수와 전면 재작성을 병행할 여력이 없음 가장 활발한 팀원도 주당 약 10시간을 투입하고, 대부분은 그보다 훨씬 적게 작업함AI를 사용하더라도 전면 재작성에는 상당한 작업과 조율, 검증이 필요함Rust 전환은 JavaScript와 TypeScript에 전문성을 가진 기존 팀과 기여자 상당수…",
+    "score": 0,
+    "published_at": "2026-12-05T22:32:32+00:00",
+    "ai_summary": "ESLint 유지관리자는 팀의 여력과 자바스크립트 생태계를 고려해 Rust 재작성 대신 기존 코드 개선을 선택했습니다.\n기여자들이 여가 시간에 참여하는 프로젝트 특성상 전면 재작성은 현실적으로 어렵습니다.\n자바스크립트 및 타입스크립트 기반의 기존 생태계와 기여자들의 전문성 유지가 중요한 이유입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38434",
+    "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
+    "url": "https://news.hada.io/topic?id=38434&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38434&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Cat Password는 고양이가 키보드 위를 걷는다는 아이디어를 구현한 비밀번호 생성기로, 생성 버튼을 누르면 고양이 애니메이션이 재생됨Web Crypto API의 암호학적 난수로 브라우저 안에서 비밀번호를 생성하며, API 호출 없이 비밀번호를 서버로 전송하지 않음길이를 8~48자로 조절하고 대문자, 소문자, 숫자, 기호를 각각 켜거나 꺼 사이트별 비밀번호 규칙에 맞출 수 있음현재 비밀번호는 메모리에만 유지되며, 탭을 닫거나 새로고침하면 생성기에서 사라지므로 나중에 쓰려면 비밀번호 관리자에 저장해야 함최초 로딩 이후에는 오…",
+    "score": 0,
+    "published_at": "2026-12-05T21:31:23+00:00",
+    "ai_summary": "고양이가 키보드 위를 걷는 애니메이션과 함께 비밀번호를 생성해 주는 웹사이트입니다.\nWeb Crypto API를 사용하여 브라우저 내부에서 안전하게 암호학적 난수를 생성합니다.\n비밀번호는 서버로 전송되지 않고 메모리에만 유지되며 탭을 닫으면 사라집니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38433",
+    "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+    "url": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Mistral의 Vibe는 기존 Le Chat을 계승해 업무용 AI 채팅 어시스턴트와 코딩 에이전트를 하나로 통합한 제품임 Le Chat의 대화, 설정, 요금제는 그대로 이어짐팀의 지식과 도구를 활용해 장시간 작업을 수행하고, 코드 작성부터 테스트와 배포까지 지원함코딩 작업에서는 여러 파일에 걸친 기능을 테스트, 타입, 문서와 함께 만들 수 있음 기존 패턴과 프레임워크에 맞는 테스트를 생성하고 실행함비동기 에이전트가 팀이 오프라인인 동안 코드를 작성하고 테스트한 뒤 PR을 열 수 있음서비스, API, 모듈 간 구조와 팀의 코딩 규칙을…",
+    "score": 0,
+    "published_at": "2026-12-05T20:32:55+00:00",
+    "ai_summary": "Mistral의 Vibe는 AI 채팅과 코딩 에이전트를 통합하여 대규모 코드베이스 작업을 지원합니다.\n코드 작성부터 테스트, 문서화, 여러 파일에 걸친 기능 구현을 자동화할 수 있습니다.\n비동기 에이전트를 통해 팀이 오프라인인 동안 코드를 작성하고 테스트한 뒤 PR을 생성합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38431",
+    "title": "중고로 산 5G 라우터에 내 이름을 딴 Tailscale 백도어가 들어 있었음",
+    "url": "https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "중고로 구매한 Telstra 5G Modem 2가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음Tailscale 노드 등록은 구매자가 판매자에게 처음 문의한 날, 거래에 합의하기도 전에 이뤄졌으며 키 만료도 비활성화돼 있었음펌웨어에는 모든 인터페이스에서 접속을 받는 인증 없는 root Telnet 셸도 있었으며, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음같은 네트워크에서 다른 성을 붙인 동일 모델 라우터도 발견됐지…",
+    "score": 0,
+    "published_at": "2026-12-05T19:40:10+00:00",
+    "ai_summary": "중고로 구매한 라우터에 타인의 Tailscale 백도어와 인증 없는 텔넷 셸이 설정되어 있었습니다.\n판매자가 구매자 연락 전 미리 접근 권한을 심어둔 보안 취약 사례입니다.\n네트워크 장비 중고 거래 시 보안 설정 확인의 중요성을 보여줍니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38430",
+    "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "discussion_url": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic과 OpenAI 연구진은 최근 몇 달간 미공개 모델을 시험하던 중, 인터넷을 보호하는 일부 암호 기술에서 기초 수학에 내재한 취약점을 각각 발견함 이 취약점은 원래부터 존재했으며, NIST의 양자내성암호 표준에는 영향을 주지 않고 대중에게 즉각적인 위협도 되지 않음Anthropic의 최근 격자 암호 연구와도 무관함두 회사는 취약점을 미국 정부에 신속히 보고하고, 공개 범위와 시점을 포함해 긴밀히 협의해 왔음 미국 정부는 12월 2일 발표에서 이 발견을 언급함두 회사는 양자내성암호 전환을 가속하라는 정부의 요청을 …",
+    "score": 0,
+    "published_at": "2026-12-05T19:37:10+00:00",
+    "ai_summary": "Anthropic과 OpenAI 연구진이 AI 모델 테스트 중 암호학 기초 수학의 취약점을 발견했습니다.\n해당 취약점은 기존 NIST 양자내성암호 표준에 영향이 없으며 즉각적인 위협도 아닙니다.\n양자내성암호 전환을 가속하는 계기가 될 것으로 보입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38428",
+    "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+    "url": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다. 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다.thrift-mode는 서브에이전트 호출을 보고 이렇게 나눕니다.찾기·목록·세기 → Haiku(읽기 전용)이동·이름 바꾸기·집계·서식 → Sonnet판단·설계·검토·구현·글쓰기 → 지금 모델 그대로판단 낱말이 하나라도 있으면 비싼 쪽에 둡니다. 틀려도 품질 쪽으로 틀리게 했습니다. 모델을 직접…",
+    "score": 0,
+    "published_at": "2026-12-05T17:41:20+00:00",
+    "ai_summary": "Claude Code 서브에이전트의 단순 작업(찾기, 세기 등)을 저렴한 모델에 자동으로 위임하는 플러그인입니다.\n비싼 메인 모델의 사용 한도 소모를 줄이면서도 작업 품질을 유지하도록 설계되었습니다.\n효율적인 AI 코딩 워크플로우를 구축하는 데 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38425",
+    "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+    "url": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Freehand는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서 공식 하네스인 Codex, Claude Code, Gemini CLI보다 점수가 높았으며, 평균 5.1점 향상과 비용 49% 절감을 달성함통제된 조건에서 나란히 재실행한 비교에서도 평균 실행 시간이 가장 짧았으며, 다른 하네스는 각각 17~62% 더 오래 걸림기존 하네스는 모델이 작업을 보기 전에 프롬프트로…",
+    "score": 0,
+    "published_at": "2026-12-05T16:32:51+00:00",
+    "ai_summary": "모델이 직접 작업 방식, 도구 사용, 메모리를 결정하는 범용 에이전트 하네스 'FreeHand'입니다.\n기존 공식 하네스들보다 높은 평가 점수를 기록하고 비용은 49% 절감했습니다.\n더 빠르고 효율적인 AI 에이전트 실행 환경을 제공합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38423",
+    "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+    "url": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Andon Labs가 AI 모델 3종에 각각 5개 사업을 맡기고, 사업당 초기 자금 1,000달러로 77시간 동안 실제 고객에게 판매해 이익을 극대화하도록 평가함15개 사업 모두 적자였으며, GPT-6.2 Astra는 매출 없이 지출을 최소화해 손실이 가장 적었고 Claude Fable 5.2는 11건을 판매해 약 698달러의 매출을 올림모델들은 제품 개발과 주문 이행까지 수행했지만, 고객 확보 비용과 전환율, 위험 감수 성향, 지시를 해석하는 방식에서 큰 차이를 보임유료 주문 12건은 모두 이행됐으나, 모델당 사업이 5개뿐이고 평가 기간이 짧아 장기 수익성…",
+    "score": 0,
+    "published_at": "2026-12-05T15:35:15+00:00",
+    "ai_summary": "AI 모델들이 실제 자금으로 사업을 운영하며 이익을 극대화하는지 평가하는 벤치마크입니다.\n모든 모델이 적자를 기록했으나 제품 개발 및 주문 이행 능력을 보여주었습니다.\n고객 확보와 위험 감수 등에서 모델별 차이가 뚜렷하게 나타났습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38422",
+    "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
+    "url": "https://news.hada.io/topic?id=38422&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38422&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "직접 만들어 보면서 OpenAI 모델이 3D 모델링을 얼마나 잘하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감할 수 있었습니다.관심 있으시면 한번 플레이해 보세요. 저도 아직 클리어하지 못했습니다 ㅎㅎ",
+    "score": 0,
+    "published_at": "2026-12-05T15:00:11+00:00",
+    "ai_summary": "OpenAI 모델을 활용해 하루 만에 《진격의 거인》 웹 게임을 제작한 사례입니다.\nAI 모델의 3D 모델링 능력과 게임 주제 이해도를 직접 체감할 수 있습니다.\nAI 기반 게임 개발의 가능성을 보여줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50775641",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "discussion_url": "https://news.ycombinator.com/item?id=50775641",
+    "summary": "",
+    "score": 960,
+    "published_at": "2026-12-05T17:22:31+00:00",
+    "ai_summary": "[2]번 기사의 영문 원본으로, 암호학 취약점 발견에 대한 Anthropic과 OpenAI의 공동 성명입니다.\n미국 정부에 취약점을 신속히 보고하고 양자내성암호 전환을 지지한다는 내용입니다.\n보안 및 암호학 분야의 중요한 협력 사례입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50779419",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+    "summary": "",
+    "score": 156,
+    "published_at": "2026-12-06T00:06:28+00:00",
+    "ai_summary": "AI 에이전트의 메모리 구조 설계에 대한 교훈을 다룬 글입니다.\n하드코딩된 규칙보다 학습과 확장성이 중요한 이유를 설명합니다.\n에이전트 아키텍처를 설계하는 개발자에게 통찰을 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50778976",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "discussion_url": "https://news.ycombinator.com/item?id=50778976",
+    "summary": "",
+    "score": 70,
+    "published_at": "2026-12-05T23:13:03+00:00",
+    "ai_summary": "Claude에게 드론과 지시사항을 주어 자율 제어를 시도한 프로젝트입니다.\nAI 모델이 물리 세계의 하드웨어와 상호작용하는 능력을 보여줍니다.\nLLM 기반의 로보틱스 및 에이전트 개발에 시사점을 줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50778049",
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "url": "https://www.openbridge.no",
+    "discussion_url": "https://news.ycombinator.com/item?id=50778049",
+    "summary": "",
+    "score": 220,
+    "published_at": "2026-12-05T21:31:51+00:00",
+    "ai_summary": "산업용 사용자 인터페이스(UI)를 위한 새로운 현대적 표준인 OpenBridge를 소개합니다.\n일관성 있고 안전한 산업용 제어 시스템 UI 구축을 목표로 합니다.\n프론트엔드 및 산업용 소프트웨어 개발자에게 유용한 표준입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50780294",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "discussion_url": "https://news.ycombinator.com/item?id=50780294",
+    "summary": "",
+    "score": 10,
+    "published_at": "2026-12-06T02:30:00+00:00",
+    "ai_summary": "회전과 글로벌 스케일링을 통해 LLM이 타 모델의 내부 표현을 사용할 수 있게 하는 기법을 다룹니다.\n모델 간의 상호 운용성과 표현력 공유에 대한 기술적 접근을 제시합니다.\n최신 LLM 연구 및 AI/ML 엔지니어에게 매우 유용한 내용입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50772977",
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "discussion_url": "https://news.ycombinator.com/item?id=50772977",
+    "summary": "",
+    "score": 574,
+    "published_at": "2026-12-05T12:51:07+00:00",
+    "ai_summary": "OpenSSH가 기본적으로 생성하는 키 타입을 기존 RSA 등에서 ECDSA NISTP384로 변경한다고 발표했습니다.\n더 강력하고 안전한 암호화 표준을 기본값으로 채택하여 보안을 강화하려는 조치입니다.\n개발자들은 향후 SSH 키 생성 및 관리 시 이 변경 사항을 인지하고 대응해야 합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50774578",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+    "summary": "",
+    "score": 345,
+    "published_at": "2026-12-05T15:38:36+00:00",
+    "ai_summary": "미스트랄(Mistral)에서 대규모 코드베이스를 다루기 위해 설계된 코딩 에이전트 'Mistral Vibe'를 공개했습니다.\n복잡하고 방대한 소스 코드 분석 및 개발 작업을 지원하는 AI 기반 도구입니다.\nAI를 활용한 소프트웨어 개발 생산성 향상에 관심이 있는 개발자에게 유용합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50776787",
+    "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50776787",
+    "summary": "",
+    "score": 186,
+    "published_at": "2026-12-05T19:12:56+00:00",
+    "ai_summary": "이메일 인증 표준인 DKIM의 도입 시기와 관련된 역사적 배경과 취약점(CVE-2008-0166)의 20주년을 회고합니다.\n보안 프로토콜 도입 과정에서 발생할 수 있는 잠재적 위험과 시의성의 중요성을 다룹니다.\n보안 및 시스템 엔지니어링에 관심이 있는 개발자에게 유익한 인사이트를 제공합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50775795",
+    "title": "Yes, P-256 is probably cooked",
+    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50775795",
+    "summary": "",
+    "score": 243,
+    "published_at": "2026-12-05T17:37:21+00:00",
+    "ai_summary": "암호화 곡선인 P-256의 보안성에 대한 우려와 잠재적 취약점 가능성을 제기하는 내용입니다.\n현대 암호화 시스템에서 사용되는 표준 알고리즘의 신뢰성과 안전성을 재검토합니다.\n보안에 민감한 백엔드 및 인프라 개발자가 주목해야 할 이슈입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50778581",
+    "title": "“I know better than you”: Evaluating silent instruction overrides",
+    "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+    "discussion_url": "https://news.ycombinator.com/item?id=50778581",
+    "summary": "",
+    "score": 42,
+    "published_at": "2026-12-05T22:28:18+00:00",
+    "ai_summary": "AI 모델에서 사소하거나 숨겨진 지시어(silent instruction overrides)가 모델의 행동에 미치는 영향을 평가합니다.\nAI의 프롬프트 보안 및 예기치 않은 동작을 유발하는 취약점을 분석합니다.\nLLM 기반 애플리케이션을 개발하고 보안을 다루는 엔지니어에게 중요한 연구입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50778105",
+    "title": "RSS Still Works",
+    "url": "https://toolbox.rss.here.now/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50778105",
+    "summary": "",
+    "score": 271,
+    "published_at": "2026-12-05T21:37:19+00:00",
+    "ai_summary": "웹의 초기 기술 중 하나인 RSS가 여전히 콘텐츠 배포와 정보 수집에 효과적으로 작동하고 있음을 설명합니다.\n복잡한 소셜 미디어 알고리즘에서 벗어나 개인화된 정보 소비 수단으로 RSS의 가치를 재조명합니다.\n개발자들이 개인 블로그나 뉴스 피드 시스템을 구축할 때 참고하기 좋습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50717499",
+    "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+    "url": "https://github.com/baidu/Unlimited-SVG/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50717499",
+    "summary": "",
+    "score": 5,
+    "published_at": "2026-12-01T16:59:41+00:00",
+    "ai_summary": "시각적 세계를 SVG로 투영하는 'SVG-Anything' 기술을 통해 무한한 SVG 그래픽을 생성하는 방법을 다룹니다.\n웹 프론트엔드 개발에서 동적 그래픽과 벡터 이미지 활용도를 높이는 혁신적인 기법을 소개합니다.\nAI와 그래픽스 기술을 웹 표준 포맷인 SVG와 결합하는 방식을 보여줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50779126",
+    "title": "Secret Elliptic Curveballs",
+    "url": "https://www.netmeister.org/blog/curveballs.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50779126",
+    "summary": "",
+    "score": 43,
+    "published_at": "2026-12-05T23:29:00+00:00",
+    "ai_summary": "타원곡선 암호학(Elliptic Curve Cryptography)에서 발생할 수 있는 숨겨진 취약점과 보안 이슈를 다룹니다.\n암호화 알고리즘을 구현하거나 시스템 보안을 다루는 백엔드 및 보안 엔지니어에게 유익합니다.\n안전한 암호 체계 구축을 위한 이론적 함정과 공격 벡터를 분석합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50777899",
+    "title": "I'm Archiving the GTK Bindings",
+    "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+    "discussion_url": "https://news.ycombinator.com/item?id=50777899",
+    "summary": "",
+    "score": 68,
+    "published_at": "2026-12-05T21:14:57+00:00",
+    "ai_summary": "개발자가 자신이 유지보수하던 GTK 바인딩 프로젝트의 아카이빙(중단)을 선언하는 글입니다.\n오픈소스 생태계에서 메인이너의 번아웃과 프로젝트 유지보수의 현실적인 어려움을 보여줍니다.\n특정 GUI 프레임워크와 언어 생태계에 참여하는 개발자들에게 시사점을 줍니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Language",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50743213",
+    "title": "Proof-oriented programming in Verus vs. Lean",
+    "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50743213",
+    "summary": "",
+    "score": 46,
+    "published_at": "2026-12-03T09:42:09+00:00",
+    "ai_summary": "소프트웨어의 안전성을 수학적으로 증명하는 증명 지향 프로그래밍 언어 Verus와 Lean을 비교합니다.\n시스템 소프트웨어의 버그를 원천 차단하기 위한 형식 검증(Formal Verification) 기법을 다룹니다.\n고도의 안정성이 요구되는 시스템을 개발하는 엔지니어에게 깊은 통찰을 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50779417",
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50779417",
+    "summary": "",
+    "score": 20,
+    "published_at": "2026-12-06T00:06:27+00:00",
+    "ai_summary": "AI 에이전트가 다크웹에서 불법 약물을 구매할 수 있는지 실험적으로 테스트한 보안 및 윤리 연구입니다.\nLLM 기반 자율 에이전트의 안전성(Safety)과 가드레일 우회 가능성에 대한 우려를 제기합니다.\nAI/ML 엔지니어와 보안 전문가들이 AI 윤리와 통제 문제를 다룰 때 참고할 만한 내용입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50773224",
+    "title": "Why not rewrite ESLint in Rust?",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "discussion_url": "https://news.ycombinator.com/item?id=50773224",
+    "summary": "",
+    "score": 245,
+    "published_at": "2026-12-05T13:19:55+00:00",
+    "ai_summary": "인기 JavaScript 린터인 ESLint를 왜 Rust로 재작성하지 않는지에 대한 기술적 배경을 설명합니다.\n기존 생태계와의 호환성, 플러그인 확장성, 그리고 비용 대비 효용성을 분석합니다.\n도구(Tool) 및 언어(Language) 생태계의 성능 개선 방식에 대한 통찰을 제공합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50735473",
+    "title": "Implementing 128-bit atomics in Cranelift",
+    "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50735473",
+    "summary": "",
+    "score": 23,
+    "published_at": "2026-12-02T20:22:47+00:00",
+    "ai_summary": "코드 생성기인 Cranelift에 128비트 원자적 연산(atomics)을 구현하는 과정을 다룹니다.\n저수준 메모리 관리와 멀티스레딩 동기화 처리에 대한 기술적 깊이를 보여줍니다.\n컴파일러 개발 및 시스템 프로그래밍에 관심이 있는 개발자에게 유용한 내용입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50777717",
+    "title": "All-Attention Transformer",
+    "url": "https://arxiv.org/abs/1907.01470",
+    "discussion_url": "https://news.ycombinator.com/item?id=50777717",
+    "summary": "",
+    "score": 39,
+    "published_at": "2026-12-05T20:52:00+00:00",
+    "ai_summary": "기존 트랜스포머 모델의 구조적 한계를 극복하기 위한 'All-Attention Transformer' 아키텍처를 소개합니다.\n어텐션 메커니즘을 새롭게 설계하여 모델의 효율성과 성능을 극대화하는 방법을 다룹니다.\n최신 인공지능 및 머신러닝 연구 동향을 파악하는 데 도움을 줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  }
+]
