@@ -1,0 +1,264 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38733",
+    "title": "Show GN: 컷레이어 - 스티커 칼선을 만들고 .ai로 저장하는 웹 편집기",
+    "url": "https://news.hada.io/topic?id=38733&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38733&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "동생이 스티커 도안의 재단선을 손으로 그리는 데 두 시간씩 걸리는 걸 보고 만들었습니다.PNG나 PDF를 열면 그림 둘레에 칼선이 생깁니다. 선과 그림 사이의 간격을 mm 단위로 조절하고, 점을 끌어서 선을 다듬을 수 있습니다. 투명 스티커에서 색 잉크 아래에 깔 흰색 인쇄 영역도 따로 만들 수 있습니다. 결과는 칼선·이미지·화이트·절단선을 레이어로 나눈 .ai 파일로 저장합니다.처음에는 PNG를 .ai로 바꾸는 파이썬 스크립트였습니다. 지금은 Pyodide로 브라우저 안에서 같은 코드를 실행합니다. 그림은 서버로 전송하지 않습니다. PDF는 현재 첫 페이지만 읽습니다.…",
+    "score": 0,
+    "published_at": "2026-12-10T10:27:51+00:00",
+    "ai_summary": "파이썬 스크립트와 Pyodide를 활용해 브라우저에서 스티커 칼선을 생성하는 웹 편집기를 개발했습니다.\n서버로 그림을 전송하지 않고 클라이언트 측에서 처리하며, 결과를 .ai 파일 레이어로 저장합니다.\n개발자의 실제 불편함을 해결하기 위해 도구를 직접 만든 사례입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool",
+      "Language"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38731",
+    "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
+    "url": "https://news.hada.io/topic?id=38731&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38731&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI Futures 연구진은 상당한 의도적 개발 감속이 없다는 조건에서 초인적 AI 연구자(SAR)가 2027년에 등장할 가능성이 높다고 예측을 앞당김가장 큰 근거는 Anthropic의 AI 연구개발 진전이 과거보다 약 2배 빨라졌다는 METR의 추정이며, 가속분 중 약 80%가 AI 때문이라는 판단을 적용하면 AI 자체의 기여는 약 1.7배 가속에 해당함전체 진전 속도 1.7배는 연구자 생산성 1.7배보다 훨씬 큰 변화이며, 연구진이 재구성한 AI 2027 시나리오보다 약 5개월 앞선 수준임단순 외삽과 조건부 모델은 대체로 2027년부터 2028년 중반 사이의 …",
+    "score": 0,
+    "published_at": "2026-12-10T09:39:51+00:00",
+    "ai_summary": "AI Futures 연구진은 초인적 AI 연구자가 2027년에 등장할 가능성이 높다고 예측했습니다.\nAnthropic의 AI 연구개발 진전 속도가 과거보다 약 2배 빨라졌다는 점이 주요 근거입니다.\n모델의 학습 및 발전 속도가 예상보다 훨씬 가속화되고 있음을 보여줍니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38726",
+    "title": "Show GN: 흐름 - 사주 계산·풀이 API (만세력, 운 흐름, 궁합 등)",
+    "url": "https://news.hada.io/topic?id=38726&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38726&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "직접 운영하는 서비스 소개입니다.흐름(HRUM)은 사주 계산과 풀이를 API로 제공하는 서비스입니다. 만세력, 운 흐름, 궁합, 자미두수, 점성술, 꿈해몽 계산과 AI 사주 리딩을 HTTP로 호출할 수 있습니다. 아래 플레이그라운드에서 가입이나 키 없이 바로 요청을 보내 볼 수 있습니다.기술 메모만세력은 월주를 절기로, 연주를 입춘 기준으로 계산하고 경계 시각을 엔진에서 명시적으로 처리합니다.한국 서머타임 구간(1948-51, 1955-60, 1987-88)과 당시 표준 자오선 변화를 반영합니다.국내 시·군·구 좌표가 들어 있고, 좌표를 직접…",
+    "score": 0,
+    "published_at": "2026-12-10T08:21:59+00:00",
+    "ai_summary": "사주 계산, 만세력, 운 흐름, AI 사주 리딩 등을 HTTP API로 제공하는 서비스를 개발했습니다.\n절기 기준 계산, 서머타임 및 표준 자오선 변화 등 복잡한 시공간적 요소를 엔진에서 처리합니다.\n개발자가 직접 API를 호출하고 테스트할 수 있는 플레이그라운드를 함께 제공합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38725",
+    "title": "Meta의 Universal Brain Model: 뇌 측정 장치 5종을 하나의 인코더로 처리, 11만 3천 시간 사전학습",
+    "url": "https://news.hada.io/topic?id=38725&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38725&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Universal Brain Model은 EEG, MEG, 두개내 EEG, fMRI, fNIRS를 장치별 입력층과 하나의 공통 인코더로 처리하는 뇌 신호 파운데이션 모델임11만 3천 시간의 기록으로 가려진 뇌 신호를 복원하고 텍스트, 음성, 이미지, 영상 자극을 예측하도록 사전학습함74개 과제와 60개 모델을 비교하는 NeuralBench에서 장치별 평가 모두 1위를 기록했으며, 모델 크기와 연산량이 늘수록 성능이 향상됨현재 xtiny부터 base까지 4개 크기를 공개했으나, v0.1 체크포인트는 전체 사전학습 연구 데이터 중 일부로 학습됨. 업데이트된 체크포인트와 l…",
+    "score": 0,
+    "published_at": "2026-12-10T07:38:11+00:00",
+    "ai_summary": "EEG, fMRI 등 5종의 뇌 측정 장치 데이터를 하나의 공통 인코더로 처리하는 뇌 신호 파운데이션 모델입니다.\n11만 3천 시간 분량의 기록으로 사전학습을 거쳐 다양한 뇌 신호 복원 및 자극 예측 과제에서 1위를 기록했습니다.\n모델 크기와 연산량이 증가할수록 성능이 향상되는 경향을 보였습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38724",
+    "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
+    "url": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하려 함기본 규제 대상은 누적 학습 연산량이 10^26회 이상인 모델을 학습했거나 학습 중이며, 계열사 합산으로 최근 12개월간 AI 모델 학습에 1억 달러 이상 지출한 개발사임프런티어 모델을 미세 조정하거나 증류한 파생 모델도 원칙적으로 프런티어 모델에 해당하며, 해당 모델 제작에 1,000만 달러 이상 쓴 개발사에는 별도의 적용 기준을 둠모델을 회수할 수 없는 형태…",
+    "score": 0,
+    "published_at": "2026-12-10T07:35:11+00:00",
+    "ai_summary": "미국의 SAFE AI Act 초안은 프런티어 AI 개발사에 연방 안전 기준 준수와 독립적 평가를 요구합니다.\n누적 학습 연산량 10^26회 이상이거나 막대한 비용을 지출한 개발사를 주요 규제 대상으로 삼고 있습니다.\n오픈 웨이트 모델의 공개 및 파생 모델 제작에도 엄격한 기준을 적용하려 합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38722",
+    "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
+    "url": "https://news.hada.io/topic?id=38722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "브라우저는 웹페이지를 보는 것 외에도 자료를 읽고 검색하거나 정보를 비교하고 메일을 작성하는 등 다양한 작업을 처리하는 공간입니다.이런 작업을 AI 에이전트가 브라우저 안에서 직접 처리할 수 있다면 어떨까 하는 생각에서 시작한 프로젝트입니다.단순히 웹페이지를 요약하거나 질문에 답하는 기능을 넘어 여러 작업을 블록으로 연결하고 실행할 수 있는 크롬 확장 프로그램 Agent Canvas를 만들었습니다.예를 들어 페이지를 읽고 필요한 정보를 추출한 뒤 다른 에이전트가 결과를 검토하도록 구성할 수 있습니다. 질문 유형에…",
+    "score": 0,
+    "published_at": "2026-12-10T06:56:01+00:00",
+    "ai_summary": "브라우저 안에서 AI 에이전트들이 여러 작업을 블록으로 연결하여 실행할 수 있는 크롬 확장 프로그램입니다.\n웹페이지 읽기, 정보 검색, 결과 검토 등 복합적인 브라우저 작업을 에이전트가 직접 처리합니다.\n사용자가 직접 AI 에이전트 워크플로우를 구성하고 실험해볼 수 있는 캔버스 형태의 도구입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38720",
+    "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
+    "url": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "직접 만들어 쓰고 있는 이슈 트래커입니다. 완전 무료이고, 개인이든 회사든 마음대로 가져다 쓰고 고쳐 쓰셔도 됩니다. 팔지만 마세요. ^^써 보는 방법서버로: 저장소를 받아 docker compose up --build 하면 웹·API·DB·파일 저장소가 함께 뜹니다. 처음 가입한 계정이 관리자가 되고, 샘플 프로젝트와 안내 문서가 같이 만들어집니다.서버 없이: macOS·Windows 데스크톱 앱을 설치하고 단독버전을 켜면 가입·로그인 없이 내 컴퓨터에서만 돕니다. https://github.com/TypoStudio/issue-tracker-desktop/releases/latest무엇이 다른…",
+    "score": 0,
+    "published_at": "2026-12-10T06:16:48+00:00",
+    "ai_summary": "JIRA를 대체하기 위해 팀과 AI 에이전트가 함께 사용할 수 있도록 만든 자체 호스팅 이슈 트래커입니다.\nDocker를 통해 서버에 쉽게 구축하거나, macOS 및 Windows 데스크톱 앱으로 단독 실행할 수 있습니다.\n오픈소스 형태로 제공되며 무료로 자유롭게 수정하여 사용할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38715",
+    "title": "GPUI, 독립 저장소로 분리",
+    "url": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Zed의 화면을 그려 온 Rust UI 프레임워크 GPUI가 Zed 저장소에서 분리돼, Apache 2.0 라이선스의 독립 저장소와 새로운 crates.io 릴리스로 제공됨게임 엔진처럼 GPU 셰이더에 데이터를 공급하는 구조로 설계됐으며, 키 입력에 한 프레임 안에 반응하는 편집기를 만들기 위해 처음부터 개발됨Zed의 후속 제품인 Delta를 개발하면서 웹으로 이식됐고, 데스크톱 화면을 그리는 동일한 Rust 코드가 WebAssembly로 컴파일돼 브라우저에서도 실행됨Rust 코딩 에이전트의 발전과 GPUI를 채택하는 팀의 증가가 분리의 계기가 됐으며, 독립 저…",
+    "score": 0,
+    "published_at": "2026-12-10T03:32:35+00:00",
+    "ai_summary": "Zed의 UI를 담당하던 Rust 기반 UI 프레임워크 GPUI가 독립 저장소 및 crates.io로 분리되었습니다.\nGPU 셰이더를 활용해 고성능 렌더링을 제공하며, WebAssembly를 통해 브라우저에서도 실행됩니다.\n코딩 에이전트의 발전과 채택 팀 증가에 힘입어 오픈소스 생태계로 확장되고 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50793339",
+    "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+    "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50793339",
+    "summary": "",
+    "score": 26,
+    "published_at": "2026-12-07T10:05:13+00:00",
+    "ai_summary": "CPU 환경에서 노이즈가 있는 시계열 데이터로부터 미분방정식을 학습하는 O(1) 메모리 알고리즘을 소개합니다.\n효율적인 메모리 사용으로 대규모 시계열 데이터 분석 및 머신러닝 모델 학습이 가능해집니다.\n개발자는 제한된 리소스 환경에서도 고성능 수치 연산과 모델링을 수행할 수 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50834275",
+    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+    "url": "https://github.com/apple-aiml-research/ml-simplefold",
+    "discussion_url": "https://news.ycombinator.com/item?id=50834275",
+    "summary": "",
+    "score": 33,
+    "published_at": "2026-12-10T06:20:01+00:00",
+    "ai_summary": "트랜스포머 아키텍처를 활용하여 생체 분자의 공동 폴딩을 효율적으로 수행하는 Simplefold2를 소개합니다.\n기존 모델 대비 향상된 성능과 효율성으로 바이오 및 단백질 구조 예측 연구를 가속화합니다.\nAI/ML 엔지니어와 바이오인포매틱스 개발자에게 유용한 최신 인공지능 모델 적용 사례를 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50835699",
+    "title": "Ask HN: Where Is the AI Productivity?",
+    "url": "https://news.ycombinator.com/item?id=50835699",
+    "discussion_url": "https://news.ycombinator.com/item?id=50835699",
+    "summary": "",
+    "score": 22,
+    "published_at": "2026-12-10T09:25:20+00:00",
+    "ai_summary": "개발 현장에서 AI 도입이 실제로 생산성 향상으로 이어지고 있는지에 대한 Hacker News의 토론입니다.\nAI 코딩 도구의 장단점과 실무에서의 체감 효과, 기대치와 현실 간의 괴리에 대한 개발자들의 의견을 다룹니다.\n개발 생산성과 AI 도구의 효용성을 고민하는 엔지니어들에게 깊은 통찰을 줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50828804",
+    "title": ".NET Framework flaw lets unauthenticated attackers run code",
+    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "discussion_url": "https://news.ycombinator.com/item?id=50828804",
+    "summary": "",
+    "score": 252,
+    "published_at": "2026-12-09T21:03:04+00:00",
+    "ai_summary": ".NET Framework에서 인증되지 않은 공격자가 원격으로 코드를 실행할 수 있는 보안 취약점이 발견되었습니다.\n해당 취약점은 시스템 전체의 보안을 심각하게 위협할 수 있어 즉각적인 패치 적용이 필요합니다.\n닷넷 기반 소프트웨어를 개발하고 운영하는 엔지니어는 시스템 보안 상태를 점검해야 합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50831338",
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "discussion_url": "https://news.ycombinator.com/item?id=50831338",
+    "summary": "",
+    "score": 183,
+    "published_at": "2026-12-10T00:10:33+00:00",
+    "ai_summary": "Cisco Secure Email Gateway에서 인증 없는 루트 권한 원격 코드 실행(RCE) 취약점이 발견되었습니다.\n현재 이 취약점을 악용한 실제 공격이 활발하게 진행되고 있어 긴급한 보안 조치가 요구됩니다.\n인프라 및 보안 담당 개발자는 즉시 펌웨어 및 소프트웨어 업데이트를 수행해야 합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50799357",
+    "title": "A better description of LSM trees",
+    "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50799357",
+    "summary": "",
+    "score": 29,
+    "published_at": "2026-12-07T19:28:19+00:00",
+    "ai_summary": "로그 구조화 병합 트리(LSM tree)의 개념과 동작 원리를 더 쉽게 이해할 수 있도록 설명합니다.\n대용량 쓰기 작업에 최적화된 데이터베이스 스토리지 엔진의 내부 구조를 명확히 파악할 수 있습니다.\n데이터베이스 내부 동작에 관심이 있는 백엔드 개발자에게 유용한 기술 정보를 제공합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Database",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50823377",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "url": "https://weightspacelabs.ai/theta/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50823377",
+    "summary": "",
+    "score": 556,
+    "published_at": "2026-12-09T14:59:58+00:00",
+    "ai_summary": "신경망 가중치(weights)를 직접 학습하여 처리하는 새로운 파운데이션 모델인 Theta를 소개합니다.\n기존의 텍스트나 이미지 데이터 중심의 학습을 넘어 모델 가중치 자체를 다루는 혁신적인 접근입니다.\nAI/ML 연구자와 고급 머신러닝 개발자에게 새로운 패러다임의 모델 구조를 제시합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  }
+]
