@@ -1,0 +1,346 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38849",
+    "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+    "url": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI를 배울 수 있는 책을 추천받고자 함AI에 대한 호기심에서 읽을 자료를 찾고 있음원하는 자료는 AI 학습을 위한 기술 서적임책뿐 아니라 논문도 추천 대상에 포함됨수학적 세부 사항까지 깊이 파고드는 자료를 특히 원함원하는 학습 자료AI 학습용 책이나 논문 추천을 요청함호기심에서 자료를 찾고 있으며, 수학적 세부 사항을 깊이 다루는 자료가 가장 바람직함",
+    "score": 0,
+    "published_at": "2026-12-12T11:37:21+00:00",
+    "ai_summary": "AI 학습을 위한 깊이 있는 기술 서적과 논문 추천을 요청하는 내용입니다.\n수학적 세부 사항까지 다루는 심도 있는 학습 자료를 찾는 개발자에게 유용합니다.\nAI/ML 분야의 기초 이론을 다지기 위한 자료 수집에 도움이 됩니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38846",
+    "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
+    "url": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Skiva는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임아이마다 일일 플레이 시간과 저장 상태를 따로 관리하며, 시간이 끝나면 자동 저장 후 게임을 종료해 저장 지점을 찾을 때까지 기다릴 필요가 없음Raspberry Pi 5에서 Rust, SDL3, libretro 기반으로 동작하며, 현재 SNES, N64, GBA, PlayStation을 지원함레코드를 빼면 자동 저장하고 다시 올리면 이어서 플레이할 수 있으며, LED 링과 물리 버튼으로 남은 시간 확인과 일시 정지가 가능함코드 기반…",
+    "score": 0,
+    "published_at": "2026-12-12T07:33:03+00:00",
+    "ai_summary": "NFC 태그와 3D 프린트 미니 레코드를 활용해 아이들을 위한 자작 레트로 게임 콘솔을 개발한 사례입니다.\nRaspberry Pi 5 환경에서 Rust, SDL3, libretro를 사용하여 구현되었습니다.\n게임 자동 저장 및 프로필 관리 기능을 포함한 하드웨어 및 시스템 프로그래밍 프로젝트입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38845",
+    "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+    "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Crush는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트임. 1.0에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널을 추가함긴 세션을 압축할 때 최근 대화는 원문 그대로 두고 오래된 대화만 요약함. 컨텍스트가 차면 오래된 도구 출력도 줄임내장 명령 도구 Turtle이 모든 지원 플랫폼에서 기본 활성화되어, cp, grep, sed 같은 명령을 운영체제에 관계없이 같은 방식으로 사용할 수 있음새 메뉴에서 각 작업 모드의 기능을 확인하고 전환할 수 있으며, Plan 모드에서 완…",
+    "score": 0,
+    "published_at": "2026-12-12T06:38:17+00:00",
+    "ai_summary": "터미널에서 AI 모델을 이용해 코드 수정과 명령 실행을 수행하는 코딩 에이전트 Crush 1.0이 출시되었습니다.\n대화형 터미널, 긴 세션 압축, 플랫폼 독립적인 내장 명령 도구 Turtle을 지원합니다.\n개발 생산성을 높이고 터미널 기반 워크플로우를 개선하는 데 직접적인 도움을 줍니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38840",
+    "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
+    "url": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "GPT-6.3 Astra가 최대 추론 노력(max) 설정에서 Artificial Analysis Intelligence Index 64점으로 2위를 기록함. Claude Fable 5.2보다 1점 낮고 GPT-6.2 Astra보다 2점 높음AA 종합 평가의 최대 추론 설정에서 과제당 비용은 Astra 6.13달러, Fable 5.2 26.54달러였으며, Astra의 출력 토큰 사용량은 Fable의 약 6분의 1이었음과학 및 지식 업무에서 강세를 보임. Terminal-Bench-Science 0.1에서 83%로 선두를 차지하고 AA-Briefcase에서는 Anthropic 외 모델 중 가장 높은 Elo를 기록함코딩 성능은 Claude Fable 5.2와의 격차를 좁…",
+    "score": 0,
+    "published_at": "2026-12-12T01:32:27+00:00",
+    "ai_summary": "새로운 AI 모델 GPT-6.3 Astra가 AA 평가에서 Claude Fable 5.2와 유사한 성능을 더 낮은 비용으로 기록했습니다.\n과학, 지식 업무 및 코딩 영역에서 높은 성능과 비용 효율성을 보여줍니다.\n최신 AI 모델의 성능 비교를 통해 개발 도구 선택에 참고할 수 있는 정보입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38839",
+    "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유",
+    "url": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI 네이티브 기업이 채용할 만한 사람 중에는 5년 전이라면 대부분의 면접에서 떨어졌을 사람도 있음 엉뚱한 아이디어를 한꺼번에 벌이고, 끝내지 못한 프로젝트도 수두룩한 사람AI 덕분에 엔지니어와 연구자는 예전보다 훨씬 많은 아이디어와 실험, 제품을 동시에 탐색할 수 있게 됨에이전트가 작업의 90%를 맡아도 실험마다 사람이 내려야 할 작은 결정은 남음수십 개의 실험이 동시에 돌아가면 그 작은 결정도 쌓이기 때문에, 오히려 예전보다 스트레스가 커졌다는 엔지니어와 연구자도 있음이런 환경에서 강점을 발휘하는 사람이…",
+    "score": 0,
+    "published_at": "2026-12-12T01:20:02+00:00",
+    "ai_summary": "AI 네이티브 환경에서 엔지니어가 수많은 실험과 아이디어를 동시에 다루는 방식을 다루고 있습니다.\n에이전트가 대부분의 작업을 처리하더라도 사람이 내려야 할 세부 결정이 늘어남을 설명합니다.\nAI 시대의 개발 프로세스 변화와 엔지니어의 역할에 대한 인사이트를 제공합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38837",
+    "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+    "url": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "모바일 앱, 웹앱, 웹사이트에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시앱이 이미 쓰고 있는 디자인 기준을 유지하며 수정. Android의 Material 3, iPhone의 HIG, 도구 앱의 흑백 스타일, 읽기 중심 화면의 세리프 서체 등주로 손보는 부분 조작을 막는 UI → 위치가 바뀌거나 사라진 버튼, 눌러도 반응 없는 버튼, 키보…",
+    "score": 0,
+    "published_at": "2026-12-12T00:30:02+00:00",
+    "ai_summary": "모바일 앱이나 웹에서 AI가 생성한 부자연스러운 디자인과 UI 문제를 찾아 수정하는 에이전트 스킬입니다.\n다양한 코딩 어시스턴트 도구와 연동되어 실행 중인 앱의 화면과 코드를 분석합니다.\nUI/UX의 품질을 높이고 프론트엔드 개발의 디자인 일관성을 유지하는 데 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38835",
+    "title": "보여주기식 정형 검증",
+    "url": "https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI가 명세 작성과 증명을 도와주면서 정형 검증을 시도하기 쉬워졌지만, 무엇을 어떤 조건에서 증명했는지 설명할 수 없다면 ‘검증했다’는 말은 큰 의미가 없음정형 기법은 코드가 명세나 특정 속성을 만족하는지만 확인할 수 있으므로, 무엇을 증명했고 어떤 환경 가정이 필요한지 알아야 함AI가 작성한 명세를 읽지 못하거나 코드와의 일치 여부를 확인하지 못한다면, AI의 증명 성공 보고만으로 코드의 올바름을 믿어서는 안 됨TLA+나 Lean은 검증할 문제에 맞춰 골라야 함. 함수 하나의 단위 테스트를 Lean으로 옮겨 통과시켰다…",
+    "score": 0,
+    "published_at": "2026-12-12T00:02:48+00:00",
+    "ai_summary": "AI의 도움으로 정형 검증을 시도하기 쉬워졌지만 명세와 환경 가정을 이해하는 것이 중요함을 다룹니다.\nAI의 성공 보고에만 의존하지 않고 코드와 명세의 일치 여부를 검증해야 합니다.\n소프트웨어 안정성과 보안을 높이는 정형 기법 활용 시 주의사항을 다룹니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38826",
+    "title": "암호학 연구자들, Anthropic과 OpenAI에 최신 AI 모델 접근권 요구",
+    "url": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "암호학 연구자들이 공개 성명을 내고, 악용 방지 조치의 범위를 좁혀 정당한 보안 연구에 최신 AI 모델을 쓸 수 있게 해달라고 Anthropic과 OpenAI에 요청함두 회사는 미공개 모델을 시험하다 인터넷을 보호하는 일부 암호 기술의 약점을 각각 발견했으며, 널리 쓰이는 암호를 깨는 새로운 방법의 개발에 모델이 쓰이지 않도록 제한을 강화한다고 밝힘취약점 탐색은 안전한 암호 기술을 설계하고 이를 사용하는 시스템을 보호하는 데 필수적이며, 현재의 제한은 이 작업을 방해함공격자는 다른 모델로 같은 취약점을 찾을 수 있으므로…",
+    "score": 0,
+    "published_at": "2026-12-11T20:31:42+00:00",
+    "ai_summary": "암호학 연구자들이 정당한 보안 연구를 위해 Anthropic과 OpenAI의 최신 AI 모델 접근권을 요구했습니다.\n기업들이 암호 파괴 악용을 막기 위해 제한을 두면서 보안 취약점 연구가 방해받고 있습니다.\nAI 모델의 안전성 한계와 보안 연구 생태계 간의 갈등을 보여주는 내용입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50859578",
+    "title": "Portable Markdown – A PDF Alternative",
+    "url": "https://portablemarkdown.com",
+    "discussion_url": "https://news.ycombinator.com/item?id=50859578",
+    "summary": "",
+    "score": 436,
+    "published_at": "2026-12-11T21:32:56+00:00",
+    "ai_summary": "PDF를 대체할 수 있는 휴대용 마크다운 형식에 대한 제안임.\n문서 작성 및 공유 과정에서 가볍고 호환성이 높은 대안을 제시함.\n개발 문서화 작업이나 노트 필기 도구로 활용될 수 있음.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50828034",
+    "title": "Continual Learning with Symbolic World Models",
+    "url": "https://neocognition.io/blog/continual-learning-is-world-modeling",
+    "discussion_url": "https://news.ycombinator.com/item?id=50828034",
+    "summary": "",
+    "score": 18,
+    "published_at": "2026-12-09T20:03:54+00:00",
+    "ai_summary": "기호학적 세계 모델을 활용한 지속적 학습(Continual Learning) 기법을 소개함.\n인공지능이 새로운 환경에서 과거 지식을 잊지 않고 학습하는 능력을 다룸.\n머신러닝 및 AI 연구 분야의 최신 기술 동향을 보여줌.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50829379",
+    "title": "Managing Ubuntu Desktops \"As Code\"",
+    "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50829379",
+    "summary": "",
+    "score": 46,
+    "published_at": "2026-12-09T21:45:48+00:00",
+    "ai_summary": "우분투 데스크톱 환경을 코드로 관리하는 방식(As Code)을 다룸.\n시스템 설정과 환경 구축을 자동화하고 버전 관리하는 방법을 설명함.\nDevOps 및 시스템 관리 분야와 깊은 연관이 있음.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50857365",
+    "title": "Jank is being renamed to ClojureNative",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50857365",
+    "summary": "",
+    "score": 388,
+    "published_at": "2026-12-11T18:53:40+00:00",
+    "ai_summary": "프로그래밍 언어 생태계와 관련된 프로젝트인 Jank의 이름이 ClojureNative로 변경됨.\nClojure 언어의 네이티브 실행 및 컴파일과 관련된 변화를 의미함.\n프로그래밍 언어 및 런타임 개발에 관심이 있는 개발자에게 유용한 정보임.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50860741",
+    "title": "What's new in TensorFlow 2.22",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50860741",
+    "summary": "",
+    "score": 145,
+    "published_at": "2026-12-11T23:26:07+00:00",
+    "ai_summary": "인기 머신러닝 프레임워크인 TensorFlow 2.22 버전의 새로운 기능과 개선사항을 소개함.\n성능 향상, API 변경점, 버그 수정 등 개발에 필요한 핵심 업데이트를 담고 있음.\nAI/ML 엔지니어와 데이터 과학자에게 직접적인 영향이 있는 기사임.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Language"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "title": "Gemini Transcribe 1 and Transcribe Live 1 (4 minute read)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "discussion_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "summary": "Google released two speech-to-text models: Gemini Transcribe Live 1 for real-time voice agents and Gemini Transcribe 1 for recordings up to eight hours. Live 1 ranks first for streaming accuracy on Voice Arena.",
+    "score": 0,
+    "published_at": "2026-12-12T12:10:40+00:00",
+    "ai_summary": [
+      "Google이 실시간 음성 에이전트용 'Gemini Transcribe Live 1'과 장시간 녹음용 'Gemini Transcribe 1' 출시",
+      "Live 1은 Voice Arena의 스트리밍 정확도 부문에서 1위 기록"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://divagr.com/blog/on-a-second-order-bitter-lesson-gemini-4-neon-and-the-inklings-of-rsi",
+    "title": "On a Second-Order Bitter Lesson, Gemini 4 Neon, and the Inklings of RSI (6 minute read)",
+    "url": "https://divagr.com/blog/on-a-second-order-bitter-lesson-gemini-4-neon-and-the-inklings-of-rsi",
+    "discussion_url": "https://divagr.com/blog/on-a-second-order-bitter-lesson-gemini-4-neon-and-the-inklings-of-rsi",
+    "summary": "Gemini 4 Neon is starting to show traits of RSI. The model can allocate effort intelligently and efficiently, identify where the gaps in its capabilities are, decide what to learn from and what to discard, and learn to get better with practice. Continual development in 'learning to get better' and 'improving the mechanisms driving its intelligence' will lead to systems that are then recursively better at eliciting further improvements.",
+    "score": 0,
+    "published_at": "2026-12-12T12:10:40+00:00",
+    "ai_summary": [
+      "Gemini 4 Neon이 자원 할당, 학습 데이터 선별 등 RSI(재귀적 자기 개선)의 초기 징후를 보임",
+      "지능 향상 메커니즘의 지속적인 개발이 재귀적으로 더 나은 시스템으로 이어질 것"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "title": "AI R&D Risk Update: December 2026 (90 minute read)",
+    "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "discussion_url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "summary": "Anthropic doesn't believe its models are capable of fully automating AI R&D yet. However, its models are capable of accelerating progress significantly. The continuation of current trends will likely lead to greater acceleration, which would greatly increase risks. In August, the company said that catastrophic risks from its internal model were low, but the company has now changed its status to 'uncertain'.",
+    "score": 0,
+    "published_at": "2026-12-12T12:10:40+00:00",
+    "ai_summary": [
+      "Anthropic은 모델이 아직 AI R&D를 완전히 자동화하진 못하지만 진전을 크게 가속화하고 있다고 평가",
+      "재앙적 위험성에 대한 자사 모델의 상태를 '낮음'에서 '불확실함'으로 변경"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "title": "Introducing the browser in the Agent API (9 minute read)",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "discussion_url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "summary": "Perplexity has added a browser tool to its Agent API, allowing agents to perform actions like form submissions within a Chromium sandbox. This tool enables a structured text view of web pages, reducing the need for screenshots and allowing scripts to interact and extract data efficiently. The new browser tool outperformed vendor tools in various benchmarks, providing higher scores at a slightly increased cost per task.",
+    "score": 0,
+    "published_at": "2026-12-12T12:10:40+00:00",
+    "ai_summary": [
+      "Perplexity가 Agent API에 Chromium 샌드박스 기반의 브라우저 툴을 추가",
+      "에이전트가 폼 제출 등 웹 상호작용과 데이터 추출을 효율적으로 수행할 수 있도록 지원"
+    ],
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.raindrop.ai/issue-detection/",
+    "title": "Issue Detection 2.0 (Website)",
+    "url": "https://www.raindrop.ai/issue-detection/",
+    "discussion_url": "https://www.raindrop.ai/issue-detection/",
+    "summary": "Raindrop's Issue Detection is a real-time, unsupervised agent monitoring system. It surfaces broader distribution changes in AI products so businesses can investigate, resolve, or ignore them. Issue Detection monitors event distribution for broader changes worth investigating. It then posts issues to the Issue page along with information about severity, trend, and the events that prove them.",
+    "score": 0,
+    "published_at": "2026-12-12T12:10:40+00:00",
+    "ai_summary": [
+      "Raindrop의 'Issue Detection 2.0'은 AI 제품의 이벤트 분포 변화를 모니터링하는 실시간 비지도 에이전트 시스템",
+      "심각도, 트렌드 등과 함께 문제 상황을 대시보드에 보고하여 신속한 대응 지원"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/QwenLM/Qwen-SVG",
+    "title": "Qwen-SVG (GitHub Repo)",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "discussion_url": "https://github.com/QwenLM/Qwen-SVG",
+    "summary": "Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code. It transforms the multimodal world from implicit, continuous signals into structured code that can be read, edited, composed, and executed. The model builds descriptions of the world that can be understood, modified, and executed. Examples of videos generated with the model are available in the repository.",
+    "score": 0,
+    "published_at": "2026-12-12T12:10:40+00:00",
+    "ai_summary": [
+      "Qwen-SVG는 비전, 언어, 오디오를 코드로 작성된 공유 표현으로 생성하는 멀티모달 모델",
+      "멀티모달 세상을 읽고, 수정하고, 실행할 수 있는 구조화된 코드로 변환"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  }
+]
