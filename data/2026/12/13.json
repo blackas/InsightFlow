@@ -1,0 +1,155 @@
+[
+  {
+    "source": "hackernews",
+    "source_id": "50872481",
+    "title": "SSH-only operating system for the Macintosh SE",
+    "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50872481",
+    "summary": "",
+    "score": 43,
+    "published_at": "2026-12-13T03:11:46+00:00",
+    "ai_summary": "구형 매킨토시 SE 기기를 위한 독특한 SSH 전용 운영체제 프로젝트입니다.\n구형 하드웨어의 한계를 극복하고 네트워크 접속 도구로 활용하는 방법을 보여줍니다.\n임베디드 시스템과 하드웨어 해킹에 관심 있는 개발자에게 흥미로운 사례입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50867581",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "discussion_url": "https://news.ycombinator.com/item?id=50867581",
+    "summary": "",
+    "score": 339,
+    "published_at": "2026-12-12T17:42:47+00:00",
+    "ai_summary": "미디어텍 AP 드라이버에서 WPA2/WPA3 인증 우회 및 DoS 취약점이 발견되었습니다.\n공격자가 무선 네트워크 인증을 우회하고 키를 복구할 수 있는 심각한 결함입니다.\n네트워크 및 보안 엔지니어들은 관련 드라이버 패치와 업데이트를 서둘러야 합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50869674",
+    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+    "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50869674",
+    "summary": "",
+    "score": 124,
+    "published_at": "2026-12-12T21:13:04+00:00",
+    "ai_summary": "OCaml 바이트코드를 하드웨어 레벨에서 실행하는 FPGA 기반 CPU 구현 프로젝트입니다.\n프로그래밍 언어 런타임과 하드웨어 설계(FPGA)를 결합한 독창적인 시도입니다.\n컴파일러, 언어 구조, 하드웨어 저수준 구현에 관심 있는 개발자에게 유익합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50867211",
+    "title": "Critical security update in Home Assistant 2026.12.2",
+    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50867211",
+    "summary": "",
+    "score": 230,
+    "published_at": "2026-12-12T17:04:55+00:00",
+    "ai_summary": "오픈소스 홈 자동화 플랫폼 홈 어시스턴트(Home Assistant)에 긴급 보안 업데이트가 배포되었습니다.\n스마트 홈 시스템을 운영하는 사용자와 개발자들은 즉시 버전을 업그레이드해야 합니다.\nIoT 환경에서의 보안 취약점 대응과 패치 관리의 중요성을 보여줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50805616",
+    "title": "The CertiRocq Verified Compiler",
+    "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50805616",
+    "summary": "",
+    "score": 3,
+    "published_at": "2026-12-08T08:16:49+00:00",
+    "ai_summary": "Coq 기반의 검증된 컴파일러 프로젝트인 The CertiRocq에 대한 내용입니다.\n소프트웨어의 정확성과 신뢰성을 수학적으로 증명하는 기법을 다룹니다.\n주로 컴파일러 개발자와 형식 검증(formal verification) 연구원에게 유용합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50826178",
+    "title": "Playing Whack-a-Mole with Syslinux",
+    "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50826178",
+    "summary": "",
+    "score": 7,
+    "published_at": "2026-12-09T18:08:33+00:00",
+    "ai_summary": "Syslinux 부트로더와 관련된 보안 취약점 및 버그 대응 과정을 다룹니다.\n마치 두더지 잡기 게임처럼 지속적으로 발생하는 보안 이슈를 해결하는 과정을 설명합니다.\n시스템 보안 및 로우레벨 부팅 과정에 관심 있는 개발자에게 흥미로운 내용입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Security",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50825662",
+    "title": "Teaching distributed SQLite to agree on what time it is",
+    "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50825662",
+    "summary": "",
+    "score": 47,
+    "published_at": "2026-12-09T17:32:46+00:00",
+    "ai_summary": "분산 환경의 SQLite에서 노드 간 정확한 시간 동기화(합의)를 맞추는 방법을 다룹니다.\n분산 시스템에서 시계 동기화가 가지는 어려움과 해결책을 기술합니다.\n데이터베이스와 분산 시스템 아키텍처를 다루는 백엔드 개발자에게 매우 유익합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Database",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50870327",
+    "title": "BMDS – Bare Metal Do Stuff",
+    "url": "https://github.com/jthwho/bmds",
+    "discussion_url": "https://news.ycombinator.com/item?id=50870327",
+    "summary": "",
+    "score": 93,
+    "published_at": "2026-12-12T22:17:45+00:00",
+    "ai_summary": "운영체제 없이 하드웨어 위에서 직접 코드를 실행하는 베어메탈(Bare Metal) 프로그래밍을 다룹니다.\n하드웨어 제어와 로우레벨 프로그래밍의 기초적인 개념을 설명합니다.\n임베디드 시스템 및 로우레벨 개발에 관심 있는 개발자에게 적합합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50869295",
+    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+    "url": "https://github.com/Pauli1Go/a12z-linux",
+    "discussion_url": "https://news.ycombinator.com/item?id=50869295",
+    "summary": "",
+    "score": 108,
+    "published_at": "2026-12-12T20:33:39+00:00",
+    "ai_summary": "2020년형 iPad Pro(A12Z SoC 탑재 기기)에 데비안 리눅스를 설치하고 구동하는 과정을 다룹니다.\n비정형 하드웨어에 리눅스 커널을 포팅하고 실행하는 기술적 도전 과제를 설명합니다.\n시스템 엔지니어와 임베디드 리눅스 개발자에게 흥미로운 사례입니다.",
+    "relevance_score": 0.65,
+    "notable": false,
+    "tags": [
+      "DevOps",
+      "Other"
+    ]
+  }
+]
