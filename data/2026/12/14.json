@@ -1,0 +1,452 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38975",
+    "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
+    "url": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다.테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있는데 그 한개 때문에 키를 복사하고 UPDATE 문을 다시 쓰는 게 번거로웠습니다.그래서 GridNib에서는 엑셀처럼 셀을 더블클릭해서 바로 고칠 수 있게 했습니다. 커밋하기 전에 어느 행의 어떤 값이 바뀌는지 한눈에 볼 수 있고, 마음이 바뀌면 롤백할 수 있습니다.PostgreSQL, MySQL, SQLite 등 17개 SQL 엔진에서 연결을 개수 제한 없이…",
+    "score": 0,
+    "published_at": "2026-12-14T07:43:06+00:00",
+    "ai_summary": "SQL 조회 결과에서 엑셀처럼 셀을 직접 편집하고 변경 사항을 검토 후 커밋할 수 있는 DB 툴 GridNib 개발 공유.\nPostgreSQL, MySQL, SQLite 등 17개 SQL 엔진을 지원하며 무제한 연결 제공.\n직관적인 셀 수정과 롤백 기능으로 개발 및 데이터 관리 편의성 향상.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Database",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38974",
+    "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+    "url": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아 둔 개인정보 지킴이 플러그인이 그 파일을 실행하는 명령을 막은 것이었습니다. 실패를 알리는 메일 스크립트에도 같은 주소가 있어서 실패 메일도 못 보냈습니다. 주소를 공용 주소로 바꿔 10곳을 고친 뒤에야 배포가 다시 돌았습니다.저희는 사람 한 명이 결재만 하고, 기획·코드·배포·스토어 제출은 Claude Code 서브에이전트 26개가 나눠 맡는 1인 앱 스튜디오입니다. 그렇게 굴리면서 실제로 쓴 설정을 한국어 가이드 7편으로 정리했습니다. 각 글은 공식 문서(code.claude.com/docs)와 한 줄씩 대조했고, 대조한 날짜를 글에 적었습니다.7편 목록…",
+    "score": 0,
+    "published_at": "2026-12-14T07:02:44+00:00",
+    "ai_summary": "26개의 Claude Code 서브에이전트를 활용해 1인 앱 스튜디오를 운영하며 겪은 경험을 담은 한국어 가이드 7편 공유.\n설치, 권한 모드, hooks 등 실무에서 유용한 설정과 공식 문서 대조 내용 포함.\nAI 에이전트를 활용한 개발 자동화 및 1인 개발 워크플로우에 유익한 인사이트 제공.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38972",
+    "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
+    "url": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "본문:24년 차 게임 기획자가 실제로 쓰는 하네스에서 개인정보와 회사 자료만 걷어 낸 공개판을 만들어 보았습니다.만든 계기: 게임 기획은 규칙이 전부라, 규칙 파일이 5만 자를 넘자 주입 상한(6천 자)에 잘려서, 뒤쪽 89%가 한 번도 AI에게 전달되지 않는 경우가 많았습니다. 그래서 규칙을 더 쓰는 대신 필요한 규칙만 필요한 순간에 넣는 쪽으로 바꿨습니다.필요한 기억만 그때 넣기: 규칙 하나를 파일 하나(atom)에 둡니다. 말을 걸 때마다 프롬프트에 정규식이 맞는 atom을 점수 순으로 최대 3개 골라 먼저 건넵니다. atom 에는…",
+    "score": 0,
+    "published_at": "2026-12-14T06:21:06+00:00",
+    "ai_summary": "AI 코딩 에이전트의 규칙 주입 상한 문제를 해결하기 위해 필요한 규칙만 동적으로 제공하는 개인 하네스 킷 공개.\n규칙을 파일 단위(atom)로 나누고 정규식을 활용해 대화 맥락에 맞는 규칙을 점수 순으로 선별 주입.\nAI 코딩 에이전트의 컨텍스트 효율성과 규칙 준수율을 높여줌.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38968",
+    "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
+    "url": "https://news.hada.io/topic?id=38968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램을 만들었습니다.기존 OCR 라이브러리를 사용하려면 Python 환경이나 별도의 추론 서버를 구성해야 하는 경우가 많아, Rust와 GPUI를 기반으로 독립적으로 실행되는 데스크톱 앱을 개발했습니다.주요 기능PaddleOCR-VL 1.8 기반 문서 인식PP-DocLayoutV4 및 PP-OCRv6 기반 레이아웃 분석과 텍스트 검출한국어를 포함한 다국어 및 일본어 세로쓰기 인식수식을 LaTeX로, 표를 Markdown으로 변환차트 데이터 추출 및 일부 차트 재구성…",
+    "score": 0,
+    "published_at": "2026-12-14T04:28:12+00:00",
+    "ai_summary": "Rust와 GPUI를 기반으로 제작된 독립 실행형 로컬 AI OCR 데스크톱 앱 ocr-rs 공개.\nPython 환경 없이 수식, 표, 차트를 인식하고 Markdown, HTML 등으로 변환 지원.\nPaddleOCR-VL 및 PP-DocLayoutV4 기반의 강력한 레이아웃 분석 및 다국어 인식 제공.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38964",
+    "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+    "url": "https://github.com/pxxguin",
+    "discussion_url": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다.WithHuman 팀에서 개발에 참여한 MLOps Engineer pxxguin입니다.데모: https://withhuman.org/try공식 사이트: https://withhuman.org문서: https://bobwithhuman.github.io/do…",
+    "score": 0,
+    "published_at": "2026-12-14T03:04:16+00:00",
+    "ai_summary": "Claude Code, Cursor 등 코딩 에이전트의 Tool Call을 실행 전 검증하고 허용 범위를 벗어나면 차단하는 보안 엔진 WithHuman 공개.\n오픈소스(MIT)로 제공되며 macOS 환경에서 brew를 통해 손쉽게 설치 가능.\nAI 코딩 에이전트 활용 시 발생할 수 있는 보안 리스크 예방에 기여.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38958",
+    "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
+    "url": "https://news.hada.io/topic?id=38958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Ghostty와 Rex 같은 좋은 개발 도구는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목이 드러남AI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음Ghostty 개발자가 만든 Rex는 터미널 세션을 여러 기기에서 실시간으로 공유해 Mac과 iPhone 어디서든 같은 작업을 이어갈 수 있게 함성공한 1인 개발자의 소프트웨어는 쓸수록 개발자…",
+    "score": 0,
+    "published_at": "2026-12-14T01:40:02+00:00",
+    "ai_summary": "Ghostty와 Rex 같은 훌륭한 개발 도구는 개발자의 철학과 안목을 담고 있습니다.\n터미널 세션을 여러 기기에서 실시간으로 공유하여 어디서나 작업을 이어갈 수 있게 돕습니다.\n성공한 1인 개발자의 소프트웨어는 사용자 경험을 높여주는 디테일을 보여줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38955",
+    "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+    "url": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다고 답함AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약으로 삼아야 함초기 상태, 입력, 기대 결과를 표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리하면 사람이 검토하기 …",
+    "score": 0,
+    "published_at": "2026-12-14T01:30:02+00:00",
+    "ai_summary": "AI 코딩 에이전트 도입으로 기존 테스트에 대한 신뢰도가 낮아지는 문제가 발생하고 있습니다.\nAI가 코드를 생성할 때 개발자는 인수 테스트를 통해 의도한 동작을 명확히 정의해야 합니다.\n초기 상태, 입력, 결과를 분리하여 작성하면 사람이 쉽게 검토하고 검증할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38954",
+    "title": "CSS Wrapped 2026 - 올해 Chrome에 추가된 CSS, HTML, UI 기능 33가지",
+    "url": "https://news.hada.io/topic?id=38954&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38954&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Google Chrome 팀이 매년 공개하는 웹 플랫폼 기능 연말 결산으로, 2026년에 도입된 주요 기능 33가지를 5개 분야로 나눠 소개text-fit 으로 컨테이너 너비에 맞춰 글자 크기를 자동 조절하고, contrast-color() 로 배경색에 따라 가독성이 높은 글자색을 자동 선택JavaScript 없이 스크롤 방향에 따라 헤더를 숨기거나, 특정 위치에서 애니메이션을 시작하고, 키보드 방향키로 UI 요소 간 포커스를 이동할 수 있음반응형 iframe, HTML 문서의 순서와 무관하게 콘텐츠를 전달하는 Out-of-order Streaming, Canvas에 HTML을 직접 그리는…",
+    "score": 0,
+    "published_at": "2026-12-14T01:20:02+00:00",
+    "ai_summary": "Google Chrome 팀이 2026년에 도입된 주요 웹 플랫폼 기능 33가지를 소개했습니다.\n글자 크기 자동 조절과 가독성 높은 글자색 선택 등 편리한 CSS 기능이 추가되었습니다.\nJavaScript 없이 스크롤 애니메이션 구현 및 반응형 iframe 등을 사용할 수 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Frontend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=38952",
+    "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+    "url": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "에이전트 하네스의 모든 구성 요소를 플러그인으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음하네스는 Codex나 Claude Code 같은 제품과 구분되는 헤드리스 런타임으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 컨텍스트 압축 로직도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 플러그인을 교체하고…",
+    "score": 0,
+    "published_at": "2026-12-14T01:10:02+00:00",
+    "ai_summary": "에이전트 하네스의 모든 구성 요소를 플러그인으로 만들어 확장성과 유연성을 높여야 합니다.\n하네스는 실행 상태 유지와 도구 실행 등을 담당하는 헤드리스 런타임 역할을 합니다.\n모델 발전에 따른 아키텍처 변화에 대응하기 위해 설계 변경 비용을 낮추는 것이 중요합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50843049",
+    "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+    "discussion_url": "https://news.ycombinator.com/item?id=50843049",
+    "summary": "",
+    "score": 40,
+    "published_at": "2026-12-10T19:32:50+00:00",
+    "ai_summary": "암호학의 기본 개념인 키, 전술, 주요 위협 요소들을 쉽게 설명합니다.\n보안의 기초 지식이 없는 일반인도 이해할 수 있도록 입문서 형태로 작성되었습니다.\n디지털 보안과 암호화의 중요성을 개괄적으로 다룹니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50880426",
+    "title": "Ask HN: What are you working on? (December 2026)",
+    "url": "https://news.ycombinator.com/item?id=50880426",
+    "discussion_url": "https://news.ycombinator.com/item?id=50880426",
+    "summary": "",
+    "score": 287,
+    "published_at": "2026-12-13T19:58:37+00:00",
+    "ai_summary": "개발자들이 현재 진행 중인 개인 프로젝트와 아이디어를 공유하는 Hacker News의 정기 스레드입니다.\n다양한 분야의 개발자들이 참여하여 흥미로운 도구와 서비스 개발 현황을 살펴볼 수 있습니다.\n개발 커뮤니티의 최신 트렌드와 영감을 얻기에 좋은 토론 공간입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Career",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50853562",
+    "title": "Loading the Dice in SQLite",
+    "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50853562",
+    "summary": "",
+    "score": 13,
+    "published_at": "2026-12-11T14:27:57+00:00",
+    "ai_summary": "SQLite 데이터베이스를 활용하여 무작위성이나 확률적 요소를 다루는 방법에 대한 기술 글입니다.\n데이터 조작 및 쿼리 작성 시 주사위 던지기 같은 확률 시뮬레이션을 구현하는 기법을 다룹니다.\n임베디드 데이터베이스를 창의적으로 활용하고자 하는 개발자에게 유용한 팁을 제공합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Database"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50854572",
+    "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+    "url": "https://lasergrid.app/?from=rd-hn2",
+    "discussion_url": "https://news.ycombinator.com/item?id=50854572",
+    "summary": "",
+    "score": 91,
+    "published_at": "2026-12-11T15:41:03+00:00",
+    "ai_summary": "거울과 포털을 이용해 레이저를 유도하는 논리 퍼즐 게임을 개발자가 직접 선보이는 글입니다.\n웹 또는 소프트웨어 개발 역량을 활용하여 인터랙티브한 게임을 구현한 사례를 공유합니다.\n퍼즐 게임 메커니즘과 구현 방식에 관심 있는 개발자에게 흥미로운 읽을거리를 제공합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50788156",
+    "title": "Slatedb, Etcd in Rust",
+    "url": "https://github.com/slatedb/slatedb",
+    "discussion_url": "https://news.ycombinator.com/item?id=50788156",
+    "summary": "",
+    "score": 64,
+    "published_at": "2026-12-06T21:47:15+00:00",
+    "ai_summary": "Rust 언어로 구현된 임베디드 스토리지 엔진인 Slatedb와 Etcd 관련 기술을 다룹니다.\n고성능 분산 시스템과 데이터베이스 저장소 구조를 Rust로 어떻게 구현했는지 설명합니다.\n백엔드 및 시스템 프로그래밍, 데이터베이스 설계에 관심 있는 개발자에게 매우 유익합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Database",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50876802",
+    "title": "First steps on a new server",
+    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50876802",
+    "summary": "",
+    "score": 540,
+    "published_at": "2026-12-13T14:28:14+00:00",
+    "ai_summary": "새로운 서버를 할당받은 후 보안 설정, 패키지 설치 등 초기 세팅 과정에서 수행해야 할 작업들을 다룹니다.\n서버 관리의 모범 사례와 필수적인 시스템 설정 단계를 체계적으로 정리해 줍니다.\nDevOps 엔지니어와 백엔드 개발자에게 실질적으로 유용한 가이드를 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Backend",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50883499",
+    "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+    "url": "https://colo.to/vtv.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50883499",
+    "summary": "",
+    "score": 86,
+    "published_at": "2026-12-14T00:45:48+00:00",
+    "ai_summary": "1994년 90MHz 펜티엄 프로세서에서 사진 기반 VR을 30 FPS로 구현한 기술적 분석입니다.\n제한된 하드웨어 자원에서 최적화를 달성한 과거의 프로그래밍 기법을 다룹니다.\n레트로 컴퓨팅 및 그래픽스 최적화에 관심이 있는 개발자에게 유용한 통찰을 줍니다.",
+    "relevance_score": 0.65,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50881180",
+    "title": "Native macOS on OnePlus Pad 2 Pro",
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "discussion_url": "https://news.ycombinator.com/item?id=50881180",
+    "summary": "",
+    "score": 196,
+    "published_at": "2026-12-13T21:00:41+00:00",
+    "ai_summary": "원플러스 패드 2 프로 기기에서 네이티브 macOS를 구동하는 프로젝트입니다.\n비정상적인 하드웨어 환경에서 운영체제를 이식하고 실행하는 저수준(Low-level) 엔지니어링을 보여줍니다.\n하드웨어 해킹 및 OS 구동 원리에 관심 있는 개발자에게 흥미로운 주제입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50883376",
+    "title": "Be sure to clean up your SPF records when moving hosts",
+    "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50883376",
+    "summary": "",
+    "score": 90,
+    "published_at": "2026-12-14T00:33:06+00:00",
+    "ai_summary": "웹 호스팅을 이전할 때 SPF(Sender Policy Framework) 레코드를 정리해야 하는 이유와 방법을 다룹니다.\n방치된 SPF 레코드는 보안 취약점으로 이어져 이메일 스푸핑 등에 악용될 수 있습니다.\n인프라 관리 및 보안 유지보수를 담당하는 개발자에게 필수적인 내용입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Cloud",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50876644",
+    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50876644",
+    "summary": "",
+    "score": 363,
+    "published_at": "2026-12-13T14:14:38+00:00",
+    "ai_summary": "구형 에코 닷(Echo Dot)을 활용해 고향을 144km² 크기의 오픈 월드 게임으로 구현한 프로젝트입니다.\n음성 인식과 지형 데이터를 결합하여 독특한 상호작용 환경을 구축했습니다.\n임베디드 기기 활용 및 창의적인 프로그래밍 사례를 보여줍니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50872677",
+    "title": "Opus and Sonnet keep breaking written rules in skills",
+    "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "discussion_url": "https://news.ycombinator.com/item?id=50872677",
+    "summary": "",
+    "score": 211,
+    "published_at": "2026-12-13T03:53:26+00:00",
+    "ai_summary": "클로드의 오푸스(Opus)와 소넷(Sonnet) 모델이 프롬프트 내에서 정의된 규칙을 지속적으로 위반하는 현상을 분석합니다.\nLLM의 지시 사항 준수 능력(Alignment)과 관련된 고질적인 한계를 다룹니다.\nLLM을 활용한 애플리케이션을 개발하는 엔지니어에게 중요한 피드백을 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50869724",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+    "summary": "",
+    "score": 612,
+    "published_at": "2026-12-12T21:18:38+00:00",
+    "ai_summary": "AI 에이전트가 303개 모니터의 키를 분석하여 HDMI의 HDCP 2.x 암호화를 해독했습니다.\nAI를 활용한 보안 취약점 분석 및 리버스 엔지니어링의 가능성을 보여줍니다.\n보안 분야에서 AI의 활용과 잠재적 위협을 시사합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50877748",
+    "title": "Rust Needs to Decentralize",
+    "url": "https://jyn.dev/rust-needs-to-decentralize/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50877748",
+    "summary": "",
+    "score": 237,
+    "published_at": "2026-12-13T15:46:35+00:00",
+    "ai_summary": "Rust 언어의 생태계와 거버넌스 구조를 개선하기 위한 탈중앙화의 필요성을 다루고 있습니다.\n특정 단체나 기업에 대한 의존도를 낮추고 커뮤니티 중심의 운영 방식을 제안합니다.\n언어의 장기적인 발전과 오픈소스 철학 유지에 중요한 시사점을 줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50876782",
+    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "discussion_url": "https://news.ycombinator.com/item?id=50876782",
+    "summary": "",
+    "score": 301,
+    "published_at": "2026-12-13T14:26:20+00:00",
+    "ai_summary": "공개 가중치(Open-Weight) AI 모델을 분산 공유하기 위해 결정론적(Deterministic) BitTorrent 인포해시를 사용하는 방법을 다룹니다.\n대용량 머신러닝 모델의 효율적이고 신뢰할 수 있는 배포 방안을 제시합니다.\nAI/ML 모델 관리와 P2P 네트워크 기술의 결합을 보여줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50880582",
+    "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+    "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50880582",
+    "summary": "",
+    "score": 111,
+    "published_at": "2026-12-13T20:14:45+00:00",
+    "ai_summary": "Btrfs, OpenZFS, XFS 등 현대 파일 시스템에서 데이터 무결성을 위한 체크섬 기능의 중요성을 분석합니다.\n각 파일 시스템의 장단점과 2026년 시점의 기술적 동향을 조망합니다.\n백엔드 인프라 엔지니어와 시스템 관리자에게 유용한 정보를 제공합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Database",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50885345",
+    "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+    "url": "https://github.com/JustDashboard/Just-Dashboard",
+    "discussion_url": "https://news.ycombinator.com/item?id=50885345",
+    "summary": "",
+    "score": 16,
+    "published_at": "2026-12-14T04:45:40+00:00",
+    "ai_summary": "단일 리눅스 서버를 관리하기 위한 셀프 호스팅 기반의 제어판 프로그램(Just Dashboard)을 소개합니다.\n개발자와 시스템 관리자가 서버를 쉽게 모니터링하고 제어할 수 있는 도구를 제공합니다.\nDevOps 및 서버 관리 환경 구축에 실용적인 오픈소스 프로젝트입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50883369",
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "discussion_url": "https://news.ycombinator.com/item?id=50883369",
+    "summary": "",
+    "score": 295,
+    "published_at": "2026-12-14T00:31:21+00:00",
+    "ai_summary": "Dropbear SSH에서 타이밍 공격 취약점(CVE-2026-146431)이 발견되었습니다.\n이 취약점을 통해 공격자는 ECDSA 개인 키를 탈취할 수 있습니다.\n보안 관리자와 개발자는 즉시 Dropbear SSH를 최신 버전으로 패치해야 합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend",
+      "DevOps"
+    ]
+  }
+]
