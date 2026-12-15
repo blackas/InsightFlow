@@ -1,0 +1,121 @@
+[
+  {
+    "source": "hackernews",
+    "source_id": "50854178",
+    "title": "How to get P-384 certificates from Let's Encrypt",
+    "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50854178",
+    "summary": "",
+    "score": 231,
+    "published_at": "2026-12-11T15:14:40+00:00",
+    "ai_summary": "Let's Encrypt에서 P-384 인증서를 발급받는 방법을 설명합니다.\nECDSA P-384 곡선을 사용하여 보안을 강화하는 절차를 다룹니다.\n웹 서버 관리자 및 보안 엔지니어에게 유용한 가이드입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50895419",
+    "title": "Technical Review at Oxide",
+    "url": "https://rfd.shared.oxide.computer/rfd/0801",
+    "discussion_url": "https://news.ycombinator.com/item?id=50895419",
+    "summary": "",
+    "score": 467,
+    "published_at": "2026-12-14T19:25:33+00:00",
+    "ai_summary": "Oxide 컴퓨터 회사에서의 기술 검토(Technical Review) 프로세스를 소개합니다.\n하드웨어 및 소프트웨어 개발 과정에서 품질을 유지하는 방법을 다룹니다.\n엔지니어링 문화와 코드 리뷰 시스템에 대한 통찰을 제공합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Career",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50896804",
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "url": "https://github.com/ds-kimi/keytremor",
+    "discussion_url": "https://news.ycombinator.com/item?id=50896804",
+    "summary": "",
+    "score": 428,
+    "published_at": "2026-12-14T20:43:21+00:00",
+    "ai_summary": "맥북의 내장 모션 센서를 통해 사용자의 키보드 타이핑 입력을 감지할 수 있음을 보여줍니다.\n하드웨어 센서 데이터가 보안상 프라이버시 위협이 될 수 있음을 경고합니다.\n임베디드 및 보안 연구원들에게 흥미로운 하드웨어 해킹 사례입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50865952",
+    "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+    "url": "https://google.github.io/mecari/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50865952",
+    "summary": "",
+    "score": 112,
+    "published_at": "2026-12-12T14:41:20+00:00",
+    "ai_summary": "일본어 발음과 고저 악센트(Pitch Accent)를 예측하는 메르카리(Mecari)의 도구입니다.\n일본어 자연어 처리 및 음성학 관련 개발에 유용하게 활용될 수 있습니다.\n머신러닝을 활용한 언어 학습 및 분석 사례를 보여줍니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50899866",
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "url": "https://taggart-tech.com/edge/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50899866",
+    "summary": "",
+    "score": 184,
+    "published_at": "2026-12-15T01:44:10+00:00",
+    "ai_summary": "기존 네트워크 엣지 아키텍처의 문제점을 지적하고 개선 방안을 제시합니다.\n클라우드 환경에서 네트워크 인프라를 단순화하는 전략을 다룹니다.\nDevOps 및 인프라 엔지니어를 위한 아키텍처 조언을 포함합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Cloud",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50889233",
+    "title": "HashiCorp HCP Terraform is still down after the weekend",
+    "url": "https://status.hashicorp.com",
+    "discussion_url": "https://news.ycombinator.com/item?id=50889233",
+    "summary": "",
+    "score": 696,
+    "published_at": "2026-12-14T12:58:59+00:00",
+    "ai_summary": "HashiCorp의 HCP Terraform 서비스가 주말이 지난 후에도 지속적인 장애를 겪고 있는 상황을 다룹니다.\n클라우드 인프라 자동화 도구의 가용성과 안정성의 중요성을 강조합니다.\nTerraform을 사용하는 DevOps 엔지니어들에게 큰 영향을 미치는 이슈입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50893169",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50893169",
+    "summary": "",
+    "score": 601,
+    "published_at": "2026-12-14T17:12:31+00:00",
+    "ai_summary": "Google의 최신 AI 기술인 Gemini Agent에 대한 소개 및 기능을 다룹니다.\n사용자의 복잡한 작업을 자율적으로 수행하는 LLM 기반 에이전트의 발전 방향을 보여줍니다.\nAI/ML 개발자 및 LLM 활용에 관심 있는 엔지니어에게 매우 관련성이 높습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  }
+]
