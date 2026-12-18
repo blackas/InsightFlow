@@ -1,0 +1,722 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39197",
+    "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+    "url": "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측하는 시계열 파운데이션 모델이번 버전에서는 과거 데이터만으로는 알 수 없는 미래의 사건이나 예정된 변화를 자연어로 설명해 예측에 반영 가능 예를 들어 “다른 리전으로 우회했던 트래픽이 1월 31일 정오부터 3시간에 걸쳐 복귀할 예정”이라고 알려주고 서버 CPU 수요를 예측LLM이 자연어 설명을 Chronos-3가 이해할 수 있는 조건으로 변환한 뒤 예측을 수행단일 시계열, 여러 변수 간의 관계를 고려하는 다변…",
+    "score": 0,
+    "published_at": "2026-12-18T00:40:02+00:00",
+    "ai_summary": "과거 데이터뿐만 아니라 자연어로 된 미래 사건 설명까지 반영하는 시계열 예측 AI 모델 Chronos-3가 공개되었습니다.\nLLM이 자연어 설명을 AI가 이해할 수 있는 조건으로 변환하여 예측에 활용합니다.\n단일 및 다변수 시계열 예측을 지원합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39196",
+    "title": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
+    "url": "https://news.hada.io/topic?id=39196&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39196&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "오랫동안 사용돼 온 다운로드 가속기 Internet Download Manager(IDM) 의 사용 경험을 Rust로 처음부터 새롭게 구현기존 IDM에 익숙한 다운로드 목록, 카테고리, 진행 상황 창, 브라우저 연동 기능 제공네트워크 연결이 끊기거나 프로그램이 종료돼도 중단된 지점부터 다운로드 재개동영상의 화질을 선택하거나 영상, 음원, 자막을 개별적으로 저장다운로드 대기열과 예약 기능으로 야간에 컴퓨터를 깨워 다운로드하고 완료 후 자동 종료Chrome, Edge, Firefox 등 브라우저 확장 프로그램과 87개 언어 지원Windows, Linux, macOS(실…",
+    "score": 0,
+    "published_at": "2026-12-18T00:30:02+00:00",
+    "ai_summary": "기존 Internet Download Manager(IDM)의 사용자 경험을 Rust 언어로 새롭게 구현한 오픈소스 다운로드 가속기입니다.\n중단된 다운로드 재개, 동영상 및 자막 개별 저장, 예약 다운로드 등 다양한 부가 기능을 제공합니다.\nWindows, Linux, macOS 등 주요 운영체제와 브라우저 확장 프로그램을 지원합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39195",
+    "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
+    "url": "https://news.hada.io/topic?id=39195&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39195&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Fish Audio가 통화 음성을 직접 듣고 답변하거나 외부 도구를 호출하는 Realtime1-Mini의 핵심 모델 2종과 가중치를 공개상대가 “네, 네” 하고 맞장구를 치면 설명을 이어가고, 말을 끊고 질문하면 말을 멈추는 양방향 음성 대화 지원320ms마다 상대의 말이 끝났는지 판단해 답변을 미리 준비하고, 상대가 말을 이어가면 준비한 답변을 폐기함OpenAI Realtime API와 호환되며, 이용료는 세션 1시간당 1.20달러로 초 단위 과금한국어를 포함한 10개 언어에서 발화 종료와 맞장구 감지 성능을 측정했으며, 전체 통화 성능은 영어로만…",
+    "score": 0,
+    "published_at": "2026-12-18T00:20:03+00:00",
+    "ai_summary": "Fish Audio가 상대의 맞장구와 끼어들기를 구분하여 자연스러운 대화가 가능한 실시간 음성 모델 Realtime1-Mini를 공개했습니다.\n320ms마다 발화 종료 여부를 판단하여 답변을 준비하거나 취소하는 양방향 음성 대화를 지원합니다.\nOpenAI Realtime API와 호환되며 한국어를 포함한 10개 언어의 성능을 측정했습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39192",
+    "title": "엡스타인 파일 속 파쇄 문서 복원하기",
+    "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra로 재조립해 전체 종이 조각의 89.7% 를 배치함FBI는 앞서 Matchmaker 소프트웨어로 복원을 시도했으나, 전체 조각 중 배치한 비율은 24.7% 였음Astra로 스캔본에서 개별 조각을 분리하고 앞뒷면의 짝을 찾은 뒤, 여러 에이전트에 복원 작업을 분담함직원 명단에서 직함이 같은 두 조각의 배치 오류를 뒷면 대조로 찾아내 앞뒷면 정렬 오차를 436픽셀에서 약 3픽셀로 줄임복원 결과는 182개 패널로 공개했으며, 피해자 보호를 위해 FBI가 이미 …",
+    "score": 0,
+    "published_at": "2026-12-17T22:35:33+00:00",
+    "ai_summary": "FBI가 수거한 파쇄 문서 스캔본 109쪽을 AI 에이전트를 활용해 89.7% 비율로 복원하는 데 성공했습니다.\n개별 조각의 분리, 앞뒷면 짝 찾기, 멀티 에이전트 작업을 통해 복원 정밀도를 크게 높였습니다.\n피해자 보호 조치를 거쳐 복원 결과물이 패널 형태로 공개되었습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39191",
+    "title": "Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장",
+    "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Mistral이 NVIDIA와 공동 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash를 프리뷰로 공개함두 모델 모두 100만 토큰 컨텍스트와 한국어를 포함한 49개 언어를 지원하며, 텍스트와 이미지를 입력받고 도구를 호출할 수 있음Nano는 전체 파라미터 952억 개 중 토큰당 67억 개를 활성화하며, NVIDIA H100이나 H200 한 장에서 실행 가능Flash는 전체 4,221억 개 중 241억 개를 활성화하며, Mistral이 자사 PR 200건으로 만든 코딩 과제의 77% 를 해결함. Mistral Large 4는 같은 평가에서 60%를 기록함프리뷰 API 요금은 100만 토큰당…",
+    "score": 0,
+    "published_at": "2026-12-17T20:32:36+00:00",
+    "ai_summary": "Mistral이 NVIDIA와 공동 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash를 프리뷰로 공개했습니다.\n두 모델 모두 100만 토큰 컨텍스트와 한국어를 포함한 49개 언어를 지원하며 텍스트, 이미지, 도구 호출이 가능합니다.\nNano는 GPU 1장으로 구동 가능하며, Flash는 뛰어난 코딩 과제 해결 능력을 보여줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39190",
+    "title": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
+    "url": "https://conjectures.claude.com/genome-gazing",
+    "discussion_url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic이 자사 과학자들과 Claude가 함께 세운 생물학 가설 270건을 Claude Conjectures에 공개함두 달간 수천 개의 Claude 에이전트가 공개 유전체·단백질 구조 데이터를 탐색하고 서로의 분석을 검토한 뒤, 과학자들이 실험할 가치가 있는 가설을 선별함상어의 뛰어난 후각을 설명할 새로운 수용체가 있는지, 유전 암호를 통상적인 염기 3개 대신 8개씩 읽는 사례가 있는지 등을 다룸Anthropic은 자체 실험에서 가설 4건을 뒷받침하는 예비 증거를 얻었으며, 공개한 가설 중에는 틀리거나 이미 알려진 내용도 있을 수 있다고 밝힘…",
+    "score": 0,
+    "published_at": "2026-12-17T19:41:25+00:00",
+    "ai_summary": "Anthropic이 수천 개의 Claude 에이전트를 활용해 탐색하고 과학자들과 함께 세운 생물학 가설 270건을 공개했습니다.\n유전체 및 단백질 구조 데이터를 분석하여 실험 가치가 있는 가설들을 도출했습니다.\nAnthropic은 자체 실험을 통해 일부 가설에 대한 예비 증거를 확보했습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39189",
+    "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+    "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨주차장 차단기를 열어주는 AI 음성 에이전트가 멈추면서 새벽 1시 57분부터 오전 8시 12분까지 운전자들의 전화에 응답하지 못함평소 실제 통화 일부를 처리하던 Azure로 모든 전화를 전환하고, Firestore 에뮬레이터를 운영 환경에 투입해 정지 사실을 확인한 지 72분 만에 전화 서비스를 복구함Firestore 시점 복구 기능도 프로젝트에 접근할 수 없으니 무용지…",
+    "score": 0,
+    "published_at": "2026-12-17T19:38:25+00:00",
+    "ai_summary": "Google이 구체적인 이유 없이 Canarics의 GCP 프로젝트를 전체 정지시켜 서비스 장애가 발생했습니다.\nAzure 전환 및 에뮬레이터 활용으로 72분 만에 긴급 복구했으나 사전 경고 없는 정지로 큰 혼란을 겪었습니다.\n클라우드 인프라 의존성의 위험성과 고객 지원의 한계를 보여주는 대표적인 사례입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Cloud",
+      "DevOps",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39186",
+    "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+    "url": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "X.Org X 서버 26.1.0이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨macOS용 XQuartz에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨Rootless 모드의 프레임 그리기와 크기 조정 처리를 개선하고, 디스플레이 구성이 바뀌어도 창의 쌓임 순서를 유지하도록 수정함보안 정책을 변경해 단순 서버 충돌, 서비스 거부(DoS) 버그, 규격을 준수하지 않는 하드웨어 관련 문제를 보안 문제로 분류하지 않음Xorg 서버의 일부 버그 수정에 새 API가 필요해 li…",
+    "score": 0,
+    "published_at": "2026-12-17T17:38:55+00:00",
+    "ai_summary": "X.Org X 서버 26.1.0 메이저 릴리스를 통해 5년 만에 대규모 업데이트가 진행되었습니다.\nmacOS용 XQuartz에서 접근성 클라이언트의 X11 창 인식 및 조작 기능이 추가되었습니다.\n프레임 그리기 개선 및 보안 정책 변경 등 전반적인 안정성과 기능이 향상되었습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39184",
+    "title": "OpenCode 2.6.0, Electron 대신 Rune으로 네이티브 데스크톱과 웹 UI 구현",
+    "url": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "OpenCode가 2.6.0에서 Electron과 SolidJS 기반 UI를 Rust와 Rune으로 다시 구현해 데스크톱 앱을 시작할 때 Chromium을 실행하지 않음OpenCode는 기존 Electron 버전보다 속도가 최대 100배 빨라지고 설치 파일 크기는 최대 40% 줄었다고 밝힘OpenCode가 Windows 작업 관리자에서 측정한 메모리 사용량은 CPU 메모리 최저 40MB, GPU 메모리 최저 90MB임다만 내장 브라우저 기능을 켜 두면 앱 실행 직후 약 134~186MB의 브라우저 엔진을 백그라운드에서 내려받음v2.5.1에서 자동으로 마이그레이션되지만, 기존 GUI 플러그인은 새 런타…",
+    "score": 0,
+    "published_at": "2026-12-17T16:40:13+00:00",
+    "ai_summary": "OpenCode 2.6.0이 Electron과 SolidJS 대신 Rust와 Rune을 도입해 네이티브로 재구현되었습니다.\n이로 인해 실행 속도가 최대 100배 빨라지고 설치 파일 크기와 메모리 사용량이 크게 감소했습니다.\n다만 기존 GUI 플러그인 호환성 등 마이그레이션 시 주의할 점이 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39183",
+    "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+    "url": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정이 갑자기 비활성화돼 해결 방법을 찾고 있음SMS 인증이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함Google One에 전화로 문의하고 BBB에 민원도 제기했지만, 계정 복구 도구를 사용하라는 똑같은 답변만 받음OAuth로 로그인하던 여러 서비스에 접근할 수 없어 고가의 구독을 해지하지 못한 채 계속 요금이 청구되고 있음Google이 이런 사태를 막기 위해 어떤 조치를 취하고 있는지, 왜 Gemini 구독 계정과 이런 문제가 연관되는지 궁금함계정…",
+    "score": 0,
+    "published_at": "2026-12-17T16:37:13+00:00",
+    "ai_summary": "기업의 청구서 수신용 Google 이메일 계정이 갑자기 비활성화되어 접근이 차단되었습니다.\nSMS 인증 무한 반복과 이의 신청 불가로 인해 계정 복구에 큰 어려움을 겪고 있습니다.\nOAuth 연동 서비스 이용 불가 및 지속적인 요금 청구 등 클라우드 계정 관리의 리스크를 보여줍니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Cloud",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39179",
+    "title": "iOS의 ‘시스템 데이터’에서 뭐가 이렇게 많은 용량을 차지할까?",
+    "url": "https://news.hada.io/topic?id=39179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Apple의 디스크 공간 진단 프로파일을 설치하면 시스템 데이터에 포함된 파일까지 iPhone의 저장 공간 사용량을 파일별, 폴더별로 확인할 수 있음iOS 18을 사용 중인 iPhone 14 Pro에서 약 4개월마다 시스템 데이터가 10GB에서 50GB로 증가하는 현상이 반복됨파일 시스템 메타데이터를 분석한 결과, 삭제됐어야 할 Google Photos 캐시 사본 435개가 약 34GB를 차지하고 있었음Google Photos가 캐시 파일에 설정한 변경 불가 또는 추가 전용 플래그 때문에 커널이 파일 삭제를 거부한 것으로 보임캐시 삭제 버그는 iOS 18.4에서 처음 …",
+    "score": 0,
+    "published_at": "2026-12-17T14:47:32+00:00",
+    "ai_summary": "Apple의 디스크 진단 프로파일을 통해 iOS 시스템 데이터의 상세한 용량 분석이 가능해졌습니다.\nGoogle Photos 앱이 캐시 파일에 설정한 권한 플래그 때문에 커널이 삭제를 거부하여 대용량을 차지하는 버그가 발견되었습니다.\n해당 캐시 삭제 버그는 iOS 18.4에서 수정될 예정입니다.",
+    "relevance_score": 0.65,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50940325",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50940325",
+    "summary": "",
+    "score": 964,
+    "published_at": "2026-12-17T18:33:57+00:00",
+    "ai_summary": "Mistral AI에서 새롭게 공개한 Nano 및 Flash 모델에 대한 소개와 기술적 특징을 다룹니다.\n경량화된 인공지능 모델로서 다양한 디바이스와 빠른 응답 속도가 요구되는 환경에 적합합니다.\n효율적인 LLM 활용을 위한 새로운 선택지를 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50942394",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "discussion_url": "https://news.ycombinator.com/item?id=50942394",
+    "summary": "",
+    "score": 277,
+    "published_at": "2026-12-17T20:44:55+00:00",
+    "ai_summary": "인기 오픈소스 IAM 솔루션인 Keycloak에서 인증 우회 및 계정 탈취 취약점이 발견되었습니다.\n보안 시스템 관리자 및 백엔드 개발자는 즉시 최신 보안 패치로 업그레이드해야 합니다.\n인증 및 권한 부여 로직의 철저한 검증의 중요성을 보여주는 사례입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50936753",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "discussion_url": "https://news.ycombinator.com/item?id=50936753",
+    "summary": "",
+    "score": 810,
+    "published_at": "2026-12-17T15:01:06+00:00",
+    "ai_summary": "Rune 프로젝트가 무겁고 자원을 많이 소모하는 Electron 프레임워크를 버리고 네이티브 기술로 전환했습니다.\n더 가볍고 빠른 성능을 제공하는 데스크톱 및 웹 환경 구축 방법을 공유합니다.\n크로스플랫폼 데스크톱 애플리케이션 개발 방식에 새로운 시각을 제시합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50945268",
+    "title": "Π1: Expanding the Horizon of Physical Autonomy",
+    "url": "https://www.pi.website/blog/pi1",
+    "discussion_url": "https://news.ycombinator.com/item?id=50945268",
+    "summary": "",
+    "score": 23,
+    "published_at": "2026-12-18T00:32:18+00:00",
+    "ai_summary": "물리적 자율성(Physical Autonomy)의 지평을 넓히기 위한 새로운 모델 'Π1'이 공개되었습니다.\n로봇공학과 AI를 결합하여 실제 물리 세계에서 자율주행 및 제어 능력을 향상시키는 기술입니다.\nAI/ML 기술이 가상 세계를 넘어 물리적 시스템으로 확장되는 트렌드를 보여줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50939439",
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "discussion_url": "https://news.ycombinator.com/item?id=50939439",
+    "summary": "",
+    "score": 330,
+    "published_at": "2026-12-17T17:43:42+00:00",
+    "ai_summary": "인기 비밀번호 관리자 1Password의 자동완성 기능에서 이름, 이메일, 카드 번호 일부가 유출되는 사고가 발생했습니다.\n사용자 데이터 보호와 민감한 정보 처리에 있어 철저한 보안 검증이 필요함을 시사합니다.\n보안 및 프라이버시를 다루는 개발자들에게 중요한 경각심을 줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50942178",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50942178",
+    "summary": "",
+    "score": 168,
+    "published_at": "2026-12-17T20:30:57+00:00",
+    "ai_summary": "유럽에서 운영되는 무료 양자 내성(Post-Quantum) 인증 기관(CA)인 Magnolia가 등장했습니다.\n양자 컴퓨팅 시대의 도래에 대비하여 기존 암호화 체계를 대체할 양자 내성 보안을 제공합니다.\n보안 및 네트워크 인프라 엔지니어들이 주목해야 할 차세대 암호화 기술입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50938868",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "discussion_url": "https://news.ycombinator.com/item?id=50938868",
+    "summary": "",
+    "score": 493,
+    "published_at": "2026-12-17T17:05:34+00:00",
+    "ai_summary": "클로드(Claude) AI와 관련된 새로운 가설(Conjectures)과 연구 내용을 다루고 있습니다.\nLLM의 한계, 추론 능력, 그리고 향후 발전 방향에 대한 인사이트를 제공합니다.\nAI 및 LLM을 활용하거나 연구하는 개발자에게 유용한 정보입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50944081",
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "discussion_url": "https://news.ycombinator.com/item?id=50944081",
+    "summary": "",
+    "score": 44,
+    "published_at": "2026-12-17T22:46:15+00:00",
+    "ai_summary": "zlib -9에 근접한 압축률과 LZ4 수준의 디코딩 속도를 제공하는 Kitten Red가 공개되었습니다.\n고성능 데이터 압축 및 성능 최적화에 관심이 있는 개발자에게 유용한 프로젝트입니다.\n새로운 압축 알고리즘의 구현 방식을 살펴볼 수 있는 오픈소스 기술입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50935913",
+    "title": "BX3D Engine for NES",
+    "url": "https://www.bxfoundry.com/bx3d/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50935913",
+    "summary": "",
+    "score": 107,
+    "published_at": "2026-12-17T14:05:39+00:00",
+    "ai_summary": "패미콤(NES) 콘솔을 위한 3D 그래픽 엔진인 BX3D가 공개되었습니다.\n레트로 하드웨어의 제한된 리소스에서 3D 렌더링을 구현하는 기술을 다룹니다.\n임베디드 및 로우레벨 그래픽스 프로그래밍에 관심 있는 개발자에게 흥미로운 주제입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50941287",
+    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "url": "https://whiteboard.build/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50941287",
+    "summary": "",
+    "score": 30,
+    "published_at": "2026-12-17T19:35:30+00:00",
+    "ai_summary": "1만 줄이 넘는 대규모 풀 리퀘스트(PR)를 위한 코드 리뷰 도구인 Whiteboard가 소개되었습니다.\n방대한 코드 변경 사항을 분석하고 리뷰하는 개발 프로세스의 효율성을 높여줍니다.\n코드 리뷰와 팀 협업을 개선하고자 하는 개발자 및 팀에게 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50940786",
+    "title": "Mojo v1.3.0",
+    "url": "https://mojolang.org/releases/v1.3.0/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50940786",
+    "summary": "",
+    "score": 104,
+    "published_at": "2026-12-17T19:02:31+00:00",
+    "ai_summary": "프로그래밍 언어 Mojo의 새로운 버전인 v1.3.0이 출시되었습니다.\n성능 향상과 함께 다양한 기능 개선 및 버그가 수정되었습니다.\n개발자들이 최신 릴리스를 통해 더욱 효율적으로 코드를 작성할 수 있게 되었습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50926093",
+    "title": "Evolving a Coding Font for Astigmatism",
+    "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+    "discussion_url": "https://news.ycombinator.com/item?id=50926093",
+    "summary": "",
+    "score": 177,
+    "published_at": "2026-12-16T21:03:11+00:00",
+    "ai_summary": "난시를 가진 개발자를 위한 새로운 코딩 폰트 개발 및 진화 과정을 다룹니다.\n시각적 피로도를 줄이고 가독성을 높이기 위해 폰트 구조를 개선했습니다.\n개발 환경에서 장시간 모니터를 보는 개발자의 시력 보호에 기여합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50938897",
+    "title": "Go 1.28 Release Candidate is released",
+    "url": "https://go.dev/doc/go1.28",
+    "discussion_url": "https://news.ycombinator.com/item?id=50938897",
+    "summary": "",
+    "score": 170,
+    "published_at": "2026-12-17T17:08:18+00:00",
+    "ai_summary": "Go 언어의 최신 버전인 Go 1.28 Release Candidate가 공개되었습니다.\n정식 출시를 앞두고 새로운 기능과 성능 개선 사항을 미리 테스트해 볼 수 있습니다.\nGo 개발자들은 신규 버전의 변경 사항을 확인하고 피드백을 제공할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50943885",
+    "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "url": "https://lukstei.com/dsh-plugins/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50943885",
+    "summary": "",
+    "score": 34,
+    "published_at": "2026-12-17T22:30:17+00:00",
+    "ai_summary": "DeepSeek 모델을 개발 워크플로우에 통합하기 위한 하네스 플러그인 모음입니다.\n칸반, 핸드오프, 사이드카, YAML 워크플로우 등의 기능을 제공합니다.\nAI 기반 도구를 활용해 개발 생산성과 협업 효율성을 높일 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50936130",
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "discussion_url": "https://news.ycombinator.com/item?id=50936130",
+    "summary": "",
+    "score": 226,
+    "published_at": "2026-12-17T14:22:02+00:00",
+    "ai_summary": "레거시 문자셋을 이용한 PHP 셸 이스케이프 우회 및 명령 삽입 취약점이 발견되었습니다.\nCVE-2026-128988로 등록된 이 보안 취약점은 시스템에 심각한 위협이 될 수 있습니다.\nPHP 기반 백엔드 시스템 운영자는 즉각적인 보안 패치와 점검이 필요합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Security",
+      "Language"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "title": "Gemini Titanium (9 minute read)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "discussion_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "summary": "Google introduced Gemini Titanium, a frontier cybersecurity model built for cyber defense. In tests on Chrome's code, it found 5x more verified vulnerabilities than competing models in its class.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "구글, 사이버 방어를 위한 보안 모델 Gemini Titanium 공개",
+      "Chrome 코드 테스트에서 경쟁 모델 대비 5배 많은 취약점 발견"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://hamel.dev/blog/posts/benchmarks/index.html",
+    "title": "Lies, Damned Lies, and AI Benchmarks (32 minute read)",
+    "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+    "discussion_url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+    "summary": "Public AI benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. However, researchers keep finding serious flaws in popular benchmarks. Benchmarks will always have flaws, but there are several factors incentivizing AI benchmarks to be intentionally misleading. Never rely on a single third-party benchmark score for decision-making, especially when comparing models that are close in performance. Looking at the data continues to be the highest ROI ",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "공개 AI 벤치마크의 심각한 결함과 의도적인 왜곡 가능성 지적",
+      "단일 벤치마크 점수에 의존하지 말고 직접 데이터를 확인하는 것이 중요"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+    "title": "Testing the Limits of Inference Scaling for Mathematics (17 minute read)",
+    "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+    "discussion_url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+    "summary": "Giving AI models bigger budgets kept paying off on hard, unsolved math problems in Epoch AI's experiment, which cost about $4.5 million. The gains held as runs got longer and more agents worked together. The models solved six problems with no previously published solution.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "AI 모델에 더 큰 연산 예산을 투입할수록 어려운 수학 문제 해결 성능 향상",
+      "기존에 해법이 없던 미해결 수학 문제 6개를 성공적으로 해결"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/",
+    "title": "How to Fit End-to-End Scaling Laws (26 minute read)",
+    "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/",
+    "discussion_url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/",
+    "summary": "Pretraining, SFT, and verifiable RL on code and math obey the same IsoFLOP scaling laws as pretraining alone. Sizing a base model for pretraining cross-entropy alone is suboptimal once post-training is included. Pretraining and post-training need to be sized jointly.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "사전 학습, SFT, 검증된 RL은 모두 동일한 IsoFLOP 스케일링 법칙을 따름",
+      "사전 학습과 사후 학습(post-training)의 크기를 공동으로 최적화해야 함"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1 (7 minute read)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "discussion_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversations. Duplex 1 can see, listen, and talk at the same time, and it debuts at #1 on the Artificial Analysis Speech-to-Speech Index.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "구글, 실시간 음성 및 영상 대화를 위한 Gemini Live 1 및 Duplex 1 출시",
+      "보고, 듣고, 말하는 것을 동시에 수행하며 Speech-to-Speech 인덱스 1위 기록"
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://sgl-project.github.io/sglang-omni/",
+    "title": "SGLang-Omni (Website)",
+    "url": "https://sgl-project.github.io/sglang-omni/",
+    "discussion_url": "https://sgl-project.github.io/sglang-omni/",
+    "summary": "SGLang-Omni is a model server that can transcribe audio, generate speech, and serve models that accept audio, images, and video through OpenAI-compatible APIs. It can stream transcripts and speech as they are generated. SGLang-Omni supports CUDA, Apple Silicon, Ascend NPU, Intel XPU, Intel CPU, and MUSA. Model support varies by platform.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "오디오, 이미지, 비디오를 처리하고 OpenAI 호환 API를 제공하는 SGLang-Omni 모델 서버",
+      "다양한 하드웨어 플랫폼(CUDA, Apple Silicon, NPU 등)을 지원하며 스트리밍 기능 제공"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://huggingface.co/blog/tokenizers-v1-release",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere (20 minute read)",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "discussion_url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "summary": "Hugging Face's tokenizers library reached version 1.0, running up to 50x faster than its last stable release. It produces the same token IDs as before in 99.99% of cases. It works in Python, Rust, and JavaScript, and a new WebAssembly version runs in browsers.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "Hugging Face tokenizers v1.0 출시로 기존 안정 버전 대비 최대 50배 속도 향상",
+      "Python, Rust, JavaScript 지원 및 브라우저 실행을 위한 WebAssembly 버전 제공"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "Language"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.cloudflare.com/crawler-waste-freshness",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter. (13 minute read)",
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness",
+    "discussion_url": "https://blog.cloudflare.com/crawler-waste-freshness",
+    "summary": "Cloudflare's research highlights that 32% of crawler requests are redundant, often fetching unchanged content, causing unnecessary server strain and wasted resources. Search crawlers particularly contribute to this issue by frequently revisiting pages to update indexes but lack prior knowledge of content changes. Proposed remedies include utilizing Cloudflare's network insights to inform crawlers of content changes, thereby reducing redundant requests and ensuring fresher results.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "크롤러 요청의 32%가 변경 없는 콘텐츠를 반복 요청하여 자원을 낭비함",
+      "Cloudflare 네트워크 인사이트를 활용해 크롤러에게 콘텐츠 변경 여부를 알려 중복 요청을 줄이고 효율성 개선"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Cloud",
+      "Backend",
+      "Other"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://cognition.com/blog/zellic-joining-cognition",
+    "title": "Cognition is acquiring Zellic and V12 (2 minute read)",
+    "url": "https://cognition.com/blog/zellic-joining-cognition",
+    "discussion_url": "https://cognition.com/blog/zellic-joining-cognition",
+    "summary": "Cognition acquires Zellic and V12 to enhance cybersecurity solutions for companies. Zellic, known for its team of top competitive hackers, brings expertise in crypto security and has made significant discoveries, like remote code execution bugs in Telegram and Signal. V12, developed from Zellic's DARPA research, offers strong autonomous vulnerability research capabilities, powering future security services like Devin Security and Red Teaming.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "Cognition이 사이버 보안 역량 강화를 위해 Zellic과 V12를 인수함",
+      "자율 취약점 연구 및 암호화 보안 기술을 확보하여 Devin Security 등에 활용 예정"
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Security",
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "title": "Let users sign up and connect to your plugin with their Claude account (3 minute read)",
+    "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "discussion_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "summary": "Claude users can now sign up or sign in to supported plugins with their Claude accounts.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "Claude 사용자가 자신의 Claude 계정으로 지원되는 플러그인에 회원가입 및 로그인 가능"
+    ],
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Backend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "title": "Building AI agents with Angie Jones (10 minute read)",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "discussion_url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "summary": "Angie Jones, VP at Agentic AI, discusses why AI adoption at Block barely impacted shipping speed and offers strategies for improving AI agent utility.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "Agentic AI의 VP Angie Jones가 AI 도입과 개발 속도의 관계 및 AI 에이전트 활용도 향상 전략 논의"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack&amp%3Butm_source=tldrai",
+    "title": "Figma's AI Agent Is Now Available in Slack (1 minute read)",
+    "url": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack&amp%3Butm_source=tldrai",
+    "discussion_url": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack&amp%3Butm_source=tldrai",
+    "summary": "Teams can mention @Figma in Slack channels or threads to apply feedback to existing designs, generate interactive prototypes from discussions, and turn conversations into FigJam boards summarizing decisions and next steps using messages and attachments as context.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "Slack 채널에서 @Figma를 통해 피드백 반영, 프로토타입 생성, FigJam 보드 요약 등 기능 제공"
+    ],
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "title": "Rethinking Claude Code best practices (36 minute read)",
+    "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "discussion_url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "summary": "Claude Code best practices have moved from the prompt to the setup.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "Claude Code의 모범 사례가 프롬프트 작성 중심에서 초기 설정 중심으로 전환됨"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+    "title": "Advancing Claude for Microsoft 365 (3 minute read)",
+    "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+    "discussion_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+    "summary": "Claude for Microsoft 365 now integrates with Outlook, alongside Excel, PowerPoint, and Word, improving email drafts, meeting management, and document redlining.",
+    "score": 0,
+    "published_at": "2026-12-18T01:57:40+00:00",
+    "ai_summary": [
+      "Claude for Microsoft 365가 Outlook과 통합되어 이메일 초안 작성 및 미팅 관리 지원"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  }
+]
