@@ -1,0 +1,472 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39396",
+    "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+    "url": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Antigravity와 Claude Code 등에서 코딩 에이전트 여러 개를 함께 쓰는 5가지 패턴을 연구 결과와 바로 써 볼 수 있는 프롬프트로 소개함어떤 방식을 쓸지는 작업을 독립적으로 나눌 수 있는지, 결과를 자동으로 검증할 수 있는지에 따라 달라짐Google과 MIT 연구에서 여러 에이전트가 독립적인 금융 과제를 나눠 풀 때는 한 에이전트보다 점수가 최대 80.8% 높았지만, 앞 단계의 결과에 의존하는 계획 수립 과제에서는 39~70% 낮았음중요한 코드 변경은 새 대화에서 별도 에이전트가 검증하고, 여러 에이전트가 검토할 때는 각자 다른…",
+    "score": 0,
+    "published_at": "2026-12-21T01:20:02+00:00",
+    "ai_summary": "다중 코딩 에이전트의 오케스트레이션 패턴 5가지와 프롬프트를 소개함.\n독립적인 작업 분할에는 효과적이나 순차적 계획 수립에는 성능이 떨어짐.\n중요한 코드 변경은 별도의 에이전트로 검증하는 전략을 제시함.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39392",
+    "title": "Go vs Rust: 컴파일, 메모리 관리, 동시성 처리 방식은 어떻게 다를까?",
+    "url": "https://news.hada.io/topic?id=39392&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39392&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Go와 Rust는 모두 네이티브 코드로 컴파일되지만, Go는 런타임에 메모리 회수를 맡기고 Rust는 컴파일할 때 소유권을 검사해 실행 파일에 메모리 해제 코드를 넣음Laravel Cloud 벤치마크에서 캐시 없이 처음 빌드하는 데 Go는 1분 4초, Rust는 3분 1초가 걸림Discord의 Go 1.9.2 기반 서비스에서는 가비지 컬렉터가 수백만 건의 캐시 항목을 다시 훑느라 2분마다 CPU 사용량과 지연 시간이 급증함두 작업이 동기화 없이 같은 변수의 값을 동시에 증가시키는 코드를 Rust는 컴파일 단계에서 차단하지만, Go에서는 실행 중에 데이터 경…",
+    "score": 0,
+    "published_at": "2026-12-21T00:50:02+00:00",
+    "ai_summary": "Go와 Rust의 컴파일, 메모리 관리, 동시성 처리 방식을 비교함.\nGo는 런타임 GC를 사용하고, Rust는 컴파일 타임 소유권 검사를 수행함.\n동시성 데이터 경합 등 각 언어의 빌드 및 실행 특성을 설명함.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39388",
+    "title": "AI로 소프트웨어 개발이 달라져도 변하지 않은 것들",
+    "url": "https://news.hada.io/topic?id=39388&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39388&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "《스태프 엔지니어》의 저자이자 전 Uber·Stripe 엔지니어링 리더인 Will Larson이 AI로 개발 도구가 바뀐 뒤에도 스타트업에서 20년간 익힌 문제 해결 방식이 여전히 유효한 이유를 설명함2016년 Uber를 떠난 뒤 2025년 전까지 프로덕션에 반영한 PR은 10건 남짓이었지만, 2026년 10월에는 리더 역할을 유지하면서도 한 주에 100건을 넘김Uber에서 밀린 작업을 직접 처리한 경험으로 자동화를 개선하고 다시 현장으로 돌아가던 방식을 지금은 AI 에이전트에 적용함Digg에서 익힌 초기 Cassandra의 세부 지식은 쓸 일이 없어졌어도, 배…",
+    "score": 0,
+    "published_at": "2026-12-21T00:41:02+00:00",
+    "ai_summary": "AI 도구 도입 이후에도 개발자의 근본적인 문제 해결 능력은 여전히 중요함.\n저자가 현장 경험과 자동화를 결합하여 생산성을 극대화한 방식을 공유함.\n오래된 기술 지식보다 문제를 정의하고 해결하는 역량이 핵심임을 강조함.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Career",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39386",
+    "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+    "url": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "PDF나 스캔 문서의 페이지 이미지를 입력하면 내용과 문서 구조를 한 번에 추출하는 매개변수 22억 개 규모의 경량 비전 언어 모델각 요소의 종류, 위치, 읽는 순서와 내용을 XML 기반 마크업 언어 DocLang으로 변환두 단으로 나뉜 문서의 읽는 순서를 파악하고 제목, 문단, 목록, 코드, 머리글과 바닥글까지 구분표의 머리글과 병합 셀 구조를 보존하고 수식은 LaTeX로 변환그림의 캡션과 이미지 내부의 텍스트도 추출하며, &lt;doclang&gt; [&lt;detailed&gt;]를 지정하면 그림마다 설명을 추가로 생성프롬프트로 필요한 정보만 선택적으로 추…",
+    "score": 0,
+    "published_at": "2026-12-21T00:40:02+00:00",
+    "ai_summary": "한국어 문서의 표, 수식, 읽는 순서를 유지해 마크다운으로 변환하는 경량 AI 모델임.\n문서 구조를 XML 기반 DocLang으로 추출하고 LaTeX 수식을 지원함.\n프롬프트를 통해 필요한 정보만 선택적으로 추출할 수 있음.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39385",
+    "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+    "url": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Google이 저장소의 코드 구조와 의존성을 Spanner에 그래프로 저장해 AI 코딩 에이전트의 반복적인 파일 탐색을 줄이는 SpannerCG를 공개함대규모 오픈소스 저장소를 대상으로 한 Google 내부 A/B 테스트에서 기존 파일 검색 방식보다 토큰 사용량은 최대 50%, 도구 호출 횟수는 최대 65% 줄어듦에이전트가 그래프 쿼리로 필요한 코드 조각과 호출 경로를 조회하고, 여러 저장소에 걸쳐 코드 변경의 영향을 받는 참조와 테스트를 추적할 수 있음MCP를 통해 Claude Code, Google Antigravity, OpenAI Codex와 연동되며, 고객이 관리하는…",
+    "score": 0,
+    "published_at": "2026-12-21T00:37:03+00:00",
+    "ai_summary": "Google이 코드 구조를 그래프로 저장해 에이전트의 토큰 사용량을 줄이는 도구를 공개함.\n기존 방식 대비 토큰 사용량과 도구 호출 횟수를 크게 절감함.\nMCP를 통해 주요 코딩 에이전트 및 개발환경과 연동 가능함.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39382",
+    "title": "Show GN: homebutler - 어제랑 오늘 홈서버에서 뭐가 바뀌었는지만 알려주는 CLI",
+    "url": "https://news.hada.io/topic?id=39382&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39382&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "홈서버 돌리다 보면 이런 일이 있더라고요. docker compose up -d 한 번 하고 잤는데 다음 날 뭔가 이상하고, 대시보드엔 컨테이너 6개가 다 초록불이에요. 개수는 그대로인데 알고 보니 그중 하나가 같은 이름으로 새로 만들어진 다른 컨테이너였던 거죠.그래서 homebutler report를 만들었어요. 서버 상태를 스냅샷으로 남겨 두고, 다음에 돌리면 지난번이랑 비교해서 바뀐 것만 보여줘요. 컨테이너가 사라졌는지, 새로 생겼는지, 이름은 같은데 속이 바뀌었는지, 같은 포트를 다른 프로세스가 잡고 있는지, 디스크가 0.5GB 넘게 움직였는지 같은 것들이요. 다음에 칠 명령도 같이 적어줘요.뭘 안 보여줄지가 제일 어려웠어요…",
+    "score": 0,
+    "published_at": "2026-12-21T00:21:58+00:00",
+    "ai_summary": "홈서버의 상태 변화를 스냅샷으로 비교해 알려주는 CLI 도구임.\n컨테이너 생성, 소멸, 포트 변경, 디스크 용량 변화 등을 추적함.\n서버 관리 시 발생할 수 있는 미세한 변경 사항을 쉽게 파악할 수 있음.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39380",
+    "title": "Meta, 영상과 소리를 함께 생성하고 편집하는 AI 모델 Muse Video 2 공개",
+    "url": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Meta가 텍스트와 참조 이미지, 영상, 오디오를 바탕으로 소리와 영상을 함께 만드는 Muse Video 2를 공개함기존 영상에서 카메라 움직임은 유지한 채 배경을 바꾸거나, 거친 3D 애니메이션을 실사풍 영상으로 바꿀 수 있음캐릭터와 제품의 외형을 참조 자료에 맞춰 유지하고, 기존 영상에 이어지는 장면을 만들거나 동작과 소리만 선택해 편집할 수도 있음한 번에 4~30초 길이의 720p 영상을 생성하며, 21:9 와이드스크린부터 9:16 세로 영상까지 6가지 화면 비율 지원Meta API 요금은 입력 영상과 출력 영상 각각 초당 0.08달러로, …",
+    "score": 0,
+    "published_at": "2026-12-20T23:42:04+00:00",
+    "ai_summary": "Meta에서 공개한 텍스트 및 이미지 기반 영상·오디오 동시 생성 AI 모델임.\n카메라 움직임을 유지하며 배경이나 화풍을 바꾸는 편집 기능을 제공함.\n다양한 화면 비율과 4~30초 길이의 고화질 영상 생성을 지원함.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39379",
+    "title": "macOS에 17년간 숨어 있던 버그",
+    "url": "https://news.hada.io/topic?id=39379&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39379&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "macOS의 install -C 명령이 기존 HFS 압축 파일의 내용을 변경하지 않고도 파일을 0바이트로 보이게 만드는 버그가 발견됨원본과 대상 파일의 내용이 같아도 파일 플래그를 복사하면서 UF_COMPRESSED 플래그를 지워, 파일시스템이 여전히 남아 있는 압축 데이터를 읽지 못하게 됨Apple이 인증서 번들을 직접 패치한 직후, Astral의 macOS CI/CD에서 기존 보안 패치 스크립트가 오히려 Git의 HTTPS 연결 실패를 일으키며 버그가 드러남파일 플래그를 복사하는 코드는 2001년부터 존재했으며, 2009년 OS X 10.6에 파일시스템 압축이 도입…",
+    "score": 0,
+    "published_at": "2026-12-20T23:39:04+00:00",
+    "ai_summary": "macOS의 install -C 명령에서 17년간 유지된 파일 플래그 관련 버그가 발견됨.\n압축 파일 복사 시 UF_COMPRESSED 플래그가 누락되어 파일을 읽지 못하는 문제가 발생함.\nCI/CD 파이프라인에서 보안 패치와 맞물려 Git 연결 실패로 드러남.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39378",
+    "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 &amp; regexp 가속 라이브러리",
+    "url": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "코딩 에이전트는 보통 같은 코드베이스에서 검색을 수십 번씩 반복하는데, 기존 grep이나 rg는 실행할 때마다 매번 전체 파일을 처음부터 다시 읽습니다. 충분히 최적화한 정규식 엔진 위에 가벼운 인덱스를 얹어보면 어떨까 하는 생각에서 ggrep을 만들게 되었습니다.터미널에서는 rg 대신 쓸 수 있는 CLI(gg)로, Go 코드에서는 io/fs.FS 검색이나 표준 regexp를 1줄로 대체하는 라이브러리(github.com/ironpark/ggrep/regexp)로 쓸 수 있습니다.Go 1.27 GOEXPERIMENT=simd로 NEON / AVX2 / AVX-512 검색 커널(Memmem, Slim Teddy 등)을 사용합니다…",
+    "score": 0,
+    "published_at": "2026-12-20T23:31:31+00:00",
+    "ai_summary": "Go 1.27의 SIMD 최적화와 Lazy DFA를 활용해 ripgrep을 대체할 수 있는 고성능 검색 엔진 및 정규식 가속 라이브러리 ggrep을 개발함.\n터미널 CLI와 Go 라이브러리 형태로 제공되어 코드베이스 검색 성능을 크게 향상시킴.\n코딩 에이전트 환경에서 반복되는 파일 검색 작업의 효율성을 높이기 위한 도구로 활용 가능함.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39375",
+    "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
+    "url": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Gemini의 작업 상태 알림을 통해 다른 사용자의 채팅 제목과 대화 ID를 실시간으로 받을 수 있었으며, Google 계정이나 상대방의 사용자 ID조차 필요하지 않았음Google의 알림 서비스 Punctual에서 Gemini의 사용자별 알림은 공개 객체로 설정돼 있었고, 사용자 ID는 접근 권한을 확인하는 대신 이벤트를 선별하는 데만 쓰였음작업이 진행 중일 때부터 프롬프트를 바탕으로 생성한 채팅 제목이 노출됐지만, 전체 프롬프트나 Gemini의 답변, 과거 대화 기록까지 열람할 수는 없었음알림에 포함된 고정된 가명 식별자로 같은 사용자의 여…",
+    "score": 0,
+    "published_at": "2026-12-20T22:36:55+00:00",
+    "ai_summary": "구글의 알림 서비스 설정 오류로 인해 전 세계 Gemini 사용자들의 실시간 채팅 제목이 노출되는 보안 취약점이 발견됨.\n인증 절차의 부재로 계정 정보 없이도 대화 ID와 생성된 채팅 제목을 실시간으로 수집할 수 있었음.\n전체 대화 내용이나 프롬프트는 유출되지 않았으나 클라우드 서비스의 권한 설정 중요성을 보여줌.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Cloud",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39374",
+    "title": "Ask HN: AI가 소프트웨어를 만드는 시대, 경쟁 우위는 어디서 나올까요?",
+    "url": "https://news.ycombinator.com/item?id=50977135",
+    "discussion_url": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI가 이미 소프트웨어 개발 전반을 능숙하게 해내고, 많은 스타트업이 하던 일까지 맡고 있다고 느낍니다이런 변화가 계속된다면 앞으로 무엇이 경쟁 우위가 될까요?우리가 어떤 세상으로 들어서고 있고 그 안에서 경쟁의 규칙은 어떻게 달라질지, 현실적인 전망이 궁금합니다Hacker News 주요 의견매달 쓰던 SaaS를 직접 만들어 보니행사와 케이터링 사업을 하는 참가자는 Dubsado로 하던 고객 관리를 자사 웹사이트에 넣고, ConnectTeam 대신 자체 ERP와 연동되는 일정 및 근태 관리 도구를 만듦. 이렇게 대체한 구독료가 한 달에…",
+    "score": 0,
+    "published_at": "2026-12-20T21:45:51+00:00",
+    "ai_summary": "AI가 소프트웨어 개발을 주도하는 시대에 개발자의 경쟁 우위와 변화하는 소프트웨어 생태계에 대해 논의함.\n많은 사용자들이 AI를 활용해 기존 SaaS를 직접 대체하는 자체 솔루션을 구축하고 있음.\n개발 및 비즈니스 환경의 패러다임 변화 속에서 새로운 경쟁력을 갖추기 위한 현실적인 전망을 다룸.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50980867",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "discussion_url": "https://news.ycombinator.com/item?id=50980867",
+    "summary": "",
+    "score": 471,
+    "published_at": "2026-12-20T19:52:05+00:00",
+    "ai_summary": "구글 Gemini 서비스의 알림 시스템 취약점을 이용해 모든 사용자의 실시간 채팅 제목 피드를 획득한 사건을 다룸.\n클라우드 서비스 아키텍처에서 접근 제어와 보안 설정의 중요성을 시사함.\n[4번 기사와 동일한 사건을 다룬 영문 원본 기사임]",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50952276",
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50952276",
+    "summary": "",
+    "score": 350,
+    "published_at": "2026-12-18T14:51:24+00:00",
+    "ai_summary": "미스트랄(Mistral) 5 모델의 아키텍처와 기술적 특징을 분석한 노트임.\n최신 LLM 모델의 구조적 개선 사항과 성능 향상 요인을 다룸.\n인공지능 연구원과 엔지니어에게 유용한 최신 AI 모델 트렌드 정보를 제공함.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50977627",
+    "title": "Ask HN: What are your predictions for 2027?",
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "discussion_url": "https://news.ycombinator.com/item?id=50977627",
+    "summary": "",
+    "score": 389,
+    "published_at": "2026-12-20T15:06:01+00:00",
+    "ai_summary": "Hacker News 커뮤니티에서 2027년의 기술 및 개발 트렌드를 예측하는 토론을 진행합니다.\n향후 몇 년간 AI, 인프라, 프로그래밍 언어 등의 변화 방향을 가늠해볼 수 있습니다.\n개발자들이 미래 기술 생태계를 전망하고 인사이트를 얻는 데 유용합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Career",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50982646",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "discussion_url": "https://news.ycombinator.com/item?id=50982646",
+    "summary": "",
+    "score": 35,
+    "published_at": "2026-12-20T22:37:03+00:00",
+    "ai_summary": "Transformer 모델의 새로운 아키텍처인 'Mixture-of-Loops'를 소개하는 기술 논문 및 아티클입니다.\n기존 모델의 한계를 극복하고 효율성과 성능을 높이는 새로운 접근 방식을 다룹니다.\n최신 AI 및 머신러닝 연구 동향에 관심이 있는 개발자에게 적합합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50983734",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "discussion_url": "https://news.ycombinator.com/item?id=50983734",
+    "summary": "",
+    "score": 72,
+    "published_at": "2026-12-21T00:50:08+00:00",
+    "ai_summary": "Anthropic의 개발자 정책이나 API 변경 등으로 인해 개발자 커뮤니티의 거센 반발이 일어났습니다.\n이 반발로 인해 GitHub에서 역사적인 기록을 경신하는 등 큰 이슈가 되었습니다.\nAI 서비스 제공사와 개발자 간의 생태계 관계를 보여주는 중요한 사례입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50982994",
+    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "discussion_url": "https://news.ycombinator.com/item?id=50982994",
+    "summary": "",
+    "score": 118,
+    "published_at": "2026-12-20T23:18:37+00:00",
+    "ai_summary": "2026년 한 해 동안 보안 해킹과 CVE(취약점) 발생 건수가 기하급수적으로 폭증했습니다.\n과거에 비해 수십 배 빠른 속도로 새로운 취약점들이 발견되고 있습니다.\n소프트웨어 보안 강화와 신속한 패치의 중요성을 강력하게 경고합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Security",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50981562",
+    "title": "Iskierka – programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka",
+    "discussion_url": "https://news.ycombinator.com/item?id=50981562",
+    "summary": "",
+    "score": 56,
+    "published_at": "2026-12-20T20:53:11+00:00",
+    "ai_summary": "합성 데이터(Synthetic Data) 생성을 위해 특화된 새로운 프로그래밍 언어 'Iskierka'를 소개합니다.\n데이터 부족 문제를 해결하고 AI 학습용 데이터를 효율적으로 생성하는 데 초점을 맞추고 있습니다.\nAI/ML 파이프라인 구축과 언어 설계를 연구하는 개발자에게 유익합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50979750",
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "discussion_url": "https://news.ycombinator.com/item?id=50979750",
+    "summary": "",
+    "score": 152,
+    "published_at": "2026-12-20T18:11:16+00:00",
+    "ai_summary": "macOS에서 무려 17년 동안 방치되어 있던 오랜 버그의 상세한 내역이 공개되었습니다.\n운영체제 내부의 예기치 않은 결함과 레거시 코드의 위험성을 보여줍니다.\n시스템 로우레벨 디버깅과 OS 개발에 관심 있는 개발자에게 흥미로운 분석입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50948672",
+    "title": "Pattern Matching for C++29",
+    "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50948672",
+    "summary": "",
+    "score": 11,
+    "published_at": "2026-12-18T08:48:03+00:00",
+    "ai_summary": "C++29 표준에 도입될 예정인 패턴 매칭 기능에 대한 제안과 논의입니다.\n복잡한 조건문과 데이터 구조 분해를 간결하게 처리할 수 있게 해줍니다.\nC++ 언어 발전과 시스템 프로그래밍에 관심 있는 개발자에게 중요한 정보입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50974454",
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "discussion_url": "https://news.ycombinator.com/item?id=50974454",
+    "summary": "",
+    "score": 545,
+    "published_at": "2026-12-20T07:48:49+00:00",
+    "ai_summary": "타입스크립트에 새로 도입된 Content Mapper API의 중요성과 활용법을 다룹니다.\n복잡한 타입 매핑과 콘텐츠 변환 작업을 더욱 효율적으로 처리할 수 있게 돕습니다.\n프론트엔드 및 타입스크립트 기반 개발자들의 생산성을 크게 향상시킬 수 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50979538",
+    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "url": "https://luxir.org/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50979538",
+    "summary": "",
+    "score": 113,
+    "published_at": "2026-12-20T17:54:24+00:00",
+    "ai_summary": "전문 검색, 벡터 검색, 패싯 검색을 지원하는 오픈소스 풀텍스트 분석 엔진입니다.\n다양한 검색 기능과 분석 기능을 통합하여 고성능 데이터 처리를 제공합니다.\n백엔드 및 데이터베이스 아키텍처를 구축하는 개발자에게 매우 유용한 도구입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Database",
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50979897",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "discussion_url": "https://news.ycombinator.com/item?id=50979897",
+    "summary": "",
+    "score": 254,
+    "published_at": "2026-12-20T18:22:56+00:00",
+    "ai_summary": "대규모 분산 환경에서 고성능을 발휘하는 파일 시스템(3FS)을 소개합니다.\n대용량 데이터를 빠르게 처리하고 저장하기 위한 인프라 기술입니다.\n클라우드, 백엔드, 대규모 시스템 엔지니어링 분야의 개발자에게 핵심적인 내용입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Cloud",
+      "Database"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50976255",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+    "summary": "",
+    "score": 1394,
+    "published_at": "2026-12-20T12:37:23+00:00",
+    "ai_summary": "웹사이트 소유자가 앤트로픽(Anthropic)의 크롤러 및 트래픽을 차단하는 방법을 설명합니다.\n콘텐츠 무단 스크래핑과 AI 학습용 데이터 수집을 방지하기 위한 조치입니다.\nrobots.txt 및 서버 설정 등 실무적인 대응 방법을 다룹니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Backend",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50983657",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "discussion_url": "https://news.ycombinator.com/item?id=50983657",
+    "summary": "",
+    "score": 5,
+    "published_at": "2026-12-21T00:41:17+00:00",
+    "ai_summary": "앤트로픽이 구상하는 AI 안전 가이드라인과 규제 방향성을 분석합니다.\n법적 규제와 암호학적 검증을 결합한 AI 통제 메커니즘을 다룹니다.\n미래 AI 거버넌스 및 보안 아키텍처에 큰 영향을 미칠 주제입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50939404",
+    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "url": "https://mightycamera.com/pro",
+    "discussion_url": "https://news.ycombinator.com/item?id=50939404",
+    "summary": "",
+    "score": 208,
+    "published_at": "2026-12-17T17:41:40+00:00",
+    "ai_summary": "드론과 로봇을 위한 라이다(Lidar)와 SLAM이 탑재된 초소형 카메라를 소개합니다.\n하드웨어와 임베디드 로보틱스 개발에 관심 있는 엔지니어를 위한 프로젝트입니다.\n공간 인식 및 자율주행 소형 기기 제작에 활용될 수 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50984048",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=50984048",
+    "summary": "",
+    "score": 7,
+    "published_at": "2026-12-21T01:30:52+00:00",
+    "ai_summary": "앤트로픽이 클로드(Claude)를 활용해 새로운 AI 모델을 사전 학습(pretrain)하는 것을 금지합니다.\nAI 모델의 무분별한 자가 학습 및 저작권 문제를 예방하기 위한 정책입니다.\nLLM 서비스 이용 약관과 AI 생태계 규제에 큰 변화를 줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  }
+]
