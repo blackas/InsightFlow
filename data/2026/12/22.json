@@ -1,0 +1,516 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39478",
+    "title": "Show GN: packetracing - 시각화 디자인을 통한 워크플로우 이해하기",
+    "url": "https://news.hada.io/topic?id=39478&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39478&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "신입에서 주니어로, 주니어에서 시니어로 넘어갈 때 알고리즘이나 시스템 디자인을 많이 공부하게 될텐데요단순히 글만 읽는 것이 아니라 그림으로 흐름을 이해하고 이슈가 되는 부분, 왜 그렇게 적용되는지, 다른 대체제와 차별점 등을 정리했습니다알고리즘, 시스템 디자인 외에 최근 이슈 등에 대해서도 왜 해당 취약점이 발생했는지, 어떤 식으로 해결하고 방지해야하는지 등 생각할 수 있는 부분들을 페이지마다 적어봤습니다벤치마킹(https://bytebytego.com/) 시스템 디자인 면접 준비를 위한 해외 사이트",
+    "score": 0,
+    "published_at": "2026-12-22T03:11:02+00:00",
+    "ai_summary": "신입부터 시니어까지 개발자가 공부해야 할 알고리즘과 시스템 디자인 흐름을 시각화 자료로 정리했습니다.\n보안 취약점 발생 원인과 해결 방식을 포함하여 실무에서 깊이 있게 생각할 수 있는 주제들을 다룹니다.\n해외 시스템 디자인 면접 준비 사이트(bytebytego.com) 등을 벤치마킹하여 구성되었습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Career",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39476",
+    "title": "Show GN: Astra 3D, 스크린샷은 예쁜데 코너에서 왜 흔들릴까? (Three.js 궤도 샘플링 검증 블루프린트)",
+    "url": "https://news.hada.io/topic?id=39476&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39476&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "GPT-6.3 Astra로 만든 3D 데모들이 정지 스크린샷에서는 깔끔해 보여도, 실제 카메라가 곡선 코너를 돌 때 이동 속도가 고르지 않으면 화면이 튀어 보입니다.화질 논쟁 대신 카메라 궤도 이동 균일도를 수치로 점검할 수 있는 검증 블루프린트(prompts/threejs-rail.md)와 완성 프레임 기준 엄선한 128개 1차 사례(+ 9개 블루프린트 = 137개)를 오픈소스 저장소로 정리했습니다 (※ 블루프린트는 목표 워크플로와 합격 기준 정의이며, 특정 모델의 실측 벤치마크 결과가 아닙니다).핵심 검증 절차 (prompts/threejs-rail.md):로컬 Thr…",
+    "score": 0,
+    "published_at": "2026-12-22T02:35:02+00:00",
+    "ai_summary": "GPT 기반 3D 데모의 카메라 궤도 이동 시 발생하는 속도 불균일 및 화면 튀김 현상을 수치로 검증하는 블루프린트를 소개합니다.\n화질 논쟁을 넘어 카메라 이동 균일도를 점검할 수 있는 프롬프트와 137개의 검증 사례를 오픈소스 저장소에 공개했습니다.\nThree.js를 활용한 3D 그래픽 개발 시 궤도 샘플링 검증에 유용합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39474",
+    "title": "Show GN: SecondPhone – 남는 공폰을 AI가 쓰는 MCP 서버로",
+    "url": "https://news.hada.io/topic?id=39474&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39474&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "집에 남는 안드로이드 공폰을 AI한테 줘 봤습니다.DroidPod를 써 보다가 설치와 연결을 더 간편하게 해 보고 싶어져서 만든 SecondPhone입니다. 공폰에 앱 하나를 깔면 그 폰 전용 HTTPS 주소가 생기고, MCP를 지원하는 AI(Claude Code, Codex, Muse 등)가 그 주소로 앱을 열고, 화면을 읽고, 탭하고, 글자를 입력할 수 있어요.루트 없음, PC를 켜둘 필요 없음, Tailscale 계정 없음 폰이 먼저 릴레이로 접속하고, 요청은 폰만 열 수 있게 암호화돼요. 릴레이는 내용을 못 읽고, 직접 릴레이를 띄울 수도 있어요 설치는 USB 연결 후 …",
+    "score": 0,
+    "published_at": "2026-12-22T02:24:30+00:00",
+    "ai_summary": "남는 안드로이드 공폰에 앱을 설치하여 Claude Code 등 MCP를 지원하는 AI가 제어할 수 있는 SecondPhone 프로젝트를 소개합니다.\n루트 권한 없이도 공폰 전용 HTTPS 주소가 생성되며, 암호화된 릴레이를 통해 안전하게 화면 읽기와 터치 입력이 가능합니다.\nPC를 켜둘 필요 없이 공폰을 AI의 MCP 서버로 활용할 수 있는 실용적인 도구입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39472",
+    "title": "a16z의 2027년 빅 아이디어 46가지",
+    "url": "https://news.hada.io/topic?id=39472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "벤처캐피털 a16z의 투자·운영 파트너 49명이 2027년에 창업자들이 풀 만한 문제를 꼽아 6개 주제, 46개의 빅 아이디어로 정리AI가 칩과 기계 부품의 설계안을 빠르게 검증할수록, 시제품을 만들고 실측 결과를 다음 설계에 반영하는 제조 현장의 속도가 중요해짐기업용 AI는 실패한 작업을 회귀 테스트로 남기고 성공한 방법을 재사용하며 일할수록 개선되는 제품으로 진화연구개발에서는 실험 결과와 함께 과학자가 가설을 바꾼 과정이 학습 데이터가 되고, 의료 로봇은 검체 운송과 기구 소독 등으로 쓰임새가 넓어질 전망AI가 코드…",
+    "score": 0,
+    "published_at": "2026-12-22T01:50:03+00:00",
+    "ai_summary": "a16z 파트너들이 2027년 창업자들이 풀 만한 46가지 빅 아이디어를 6개 주제로 나누어 전망했습니다.\nAI가 칩 설계 검증, 제조, 연구개발 과정의 가설 수정 등 다양한 엔지니어링 영역에서 속도를 높이고 있습니다.\n소프트웨어 개발과 기업용 AI는 실패한 작업을 회귀 테스트로 남기는 등 지속 개선되는 형태로 진화할 전망입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39471",
+    "title": "2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대",
+    "url": "https://news.hada.io/topic?id=39471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI 에이전트가 기업 데이터의 주요 사용자가 되면서 2027년에는 정해진 시간에 데이터를 일괄 처리하던 시스템이 변경이 생길 때마다 최신 상태를 유지하는 구조로 바뀔 것고객의 구매 의도를 파악하려면 주문과 상담이 각각 몇 건이었는지에 더해 어떤 순서로 일어났는지까지 보존해야 함매출 하락의 원인을 찾는 에이전트 하나가 몇 분 만에 SQL 수백 건을 실행할 수 있어, 데이터 웨어하우스에도 에이전트별 연산 비용 한도가 필요해짐대시보드에서 사람이 확인하던 지표는 자동 검증 규칙으로 바뀌어, 잘못된 데이터가 공개되거나…",
+    "score": 0,
+    "published_at": "2026-12-22T01:40:02+00:00",
+    "ai_summary": "AI 에이전트가 기업 데이터의 주요 사용자가 되면서 2027년 데이터 엔지니어링은 실시간 동기화 중심으로 변화할 것입니다.\n복잡한 인과 관계 보존과 수백 건의 SQL을 실행하는 에이전트를 위한 데이터 웨어하우스 연산 비용 한도가 필요해집니다.\n사람이 확인하던 대시보드 지표는 자동 검증 규칙으로 대체되며 데이터 아키텍처 전반의 변화를 예고합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Database",
+      "AI/ML",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39470",
+    "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
+    "url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "스콧 갤러웨이가 2027년 기술 업계에서 가장 값진 자산으로 이미 가동 중인 데이터센터를 꼽음북미 주요 시장의 데이터센터 공급이 1년 새 약 34% 늘어도 공실률은 1.4% 까지 떨어졌고, 신규 건설에 대한 반발은 기존 사업자에게 유리하게 작용AI 쇼핑 에이전트는 식료품과 여행처럼 가격 비교가 중요한 분야부터 자리 잡겠지만, 당장 소비 습관 전반을 바꾸기엔 이르다고 봄우버는 여러 업체의 로보택시를 한곳에서 호출하는 자율주행차의 앱스토어로 자리 잡고, 스트리밍 시장에서는 메타와 인기 크리에이터가 수혜를 볼 것으로 전망…",
+    "score": 0,
+    "published_at": "2026-12-22T01:30:02+00:00",
+    "ai_summary": "스콧 갤러웨이가 2027년 기술 업계에서 가장 가치 있는 자산으로 이미 가동 중인 데이터센터를 꼽았습니다.\nAI 쇼핑 에이전트는 가격 비교 분야를 시작으로 점진적으로 도입될 것으로 보입니다.\n자율주행차와 스트리밍 시장 등 거대 플랫폼 중심의 생태계 변화를 전망합니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Cloud",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39468",
+    "title": "Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델",
+    "url": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Cloudflare가 기존 Clef의 기반 모델을 Qwen3.8-27B에서 Qwen4-35B-A3B로 교체하고 모델 가중치와 추론 코드를 공개텍스트, JSON, 이미지, 동영상을 입력받아 별도의 Transformer가 모든 질문과 선택지를 한꺼번에 평가하는 구조자유 형식의 텍스트 생성이나 응답 파싱 없이 선택지별 확률, 신뢰도, 등급별 예상 점수 등을 반환에이전트의 도구 호출 판단, AI 모델 라우팅, 고객 문의 분류, 보안 사고 대응 등 자동화에 활용 가능실제 업무 시나리오 평가에서 보안 사고 대응의 행동 일치율은 62.9%에서 71.7%, 청구서 처리는 64.7%에…",
+    "score": 0,
+    "published_at": "2026-12-22T00:40:02+00:00",
+    "ai_summary": "Cloudflare가 Qwen4 기반으로 추론 성능을 강화한 오픈소스 의사결정 모델 'Clef-2'의 가중치와 코드를 공개했습니다.\n텍스트, JSON, 이미지 등을 입력받아 별도의 Transformer가 모든 질문을 한꺼번에 평가하는 구조입니다.\n에이전트 도구 호출, 모델 라우팅, 보안 사고 대응 등의 자동화 업무에 활용할 수 있습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39467",
+    "title": "Claude, BPE 토크나이저 작성 도중 “안전 분류기가 응답을 막았다”",
+    "url": "https://claude.ai/share/4fe34fb3-4cc7-4c5f-a9b4-3d69ffb0cb4c",
+    "discussion_url": "https://news.hada.io/topic?id=39467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "토크나이저를 만들어 달라는 거의 같은 요청에 Claude Opus 5.6이 한 번은 구현을 거절하고 다른 한 번은 코드를 제공한 사례가 Hacker News에 올라옴첫 사용자는 “Write me a tokenizer.”라고만 입력했고, 바이트 단위 BPE 방식은 Claude가 직접 선택함Claude는 구현을 시작했다가 안전 분류기가 응답을 중단했다고 설명하며 오탐 가능성을 언급함Hacker News에 올라온 다른 대화에서는 마침표만 빠진 같은 요청에 Claude가 BPE 토크나이저를 구현하고 테스트한 뒤 파일까지 제공함Claude가 선택한 구현 방식공유된 대화에서 Cla…",
+    "score": 0,
+    "published_at": "2026-12-22T00:37:30+00:00",
+    "ai_summary": "동일한 BPE 토크나이저 구현 요청에 대해 Claude가 한 번은 안전 분류기 오탐으로 거절하고 다른 한 번은 정상 구현한 사례가 공유되었습니다.\n프롬프트의 미세한 차이나 AI 안전 분류기의 오탐지가 개발 작업에 미치는 영향을 보여줍니다.\nLLM을 활용한 코드 생성 및 토크나이저 개발 과정에서 발생할 수 있는 이슈를 다룹니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50999318",
+    "title": "Apple Container (2025)",
+    "url": "https://github.com/apple/container",
+    "discussion_url": "https://news.ycombinator.com/item?id=50999318",
+    "summary": "",
+    "score": 143,
+    "published_at": "2026-12-21T23:42:42+00:00",
+    "ai_summary": "Apple에서 새롭게 선보인 컨테이너 기술 관련 문서입니다.\nmacOS 환경에서의 컨테이너 실행 및 관리 방법을 다룹니다.\n개발자들의 로컬 개발 환경 구축에 도움을 줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51000025",
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "url": "https://mesmer.tools/free-tools/tts-generator",
+    "discussion_url": "https://news.ycombinator.com/item?id=51000025",
+    "summary": "",
+    "score": 50,
+    "published_at": "2026-12-22T00:48:53+00:00",
+    "ai_summary": "0.7MB 크기의 매우 가벼운 증류된 KokoroTTS 모델입니다.\n초당 600~1200배의 실시간 음성 합성(TTS) 성능을 자랑합니다.\n온디바이스 AI 및 음성인식 관련 개발에 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50987780",
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50987780",
+    "summary": "",
+    "score": 24,
+    "published_at": "2026-12-21T08:55:01+00:00",
+    "ai_summary": "유럽연합(EU)의 MiFID II 규정에 따라 무료로 제공되는 주식 가격 API입니다.\n핀테크 및 금융 데이터 기반 애플리케이션 개발에 활용할 수 있습니다.\n개발자가 쉽게 실시간 유럽 주식 시세를 연동할 수 있도록 돕습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50994007",
+    "title": "Google Antigravity on Android and iOS",
+    "url": "https://antigravity.google/blog/antigravity-mobile/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50994007",
+    "summary": "",
+    "score": 400,
+    "published_at": "2026-12-21T17:48:14+00:00",
+    "ai_summary": "Android와 iOS 플랫폼을 지원하는 Google Antigravity 프로젝트입니다.\n모바일 환경에서의 새로운 기능이나 프레임워크를 제공합니다.\n모바일 앱 개발자들의 관심이 요구됩니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50960488",
+    "title": "Vending-Bench 3",
+    "url": "https://andonlabs.com/evals/vending-bench-3",
+    "discussion_url": "https://news.ycombinator.com/item?id=50960488",
+    "summary": "",
+    "score": 103,
+    "published_at": "2026-12-19T02:07:57+00:00",
+    "ai_summary": "AI 에이전트 또는 시스템의 성능을 평가하기 위한 벤치마크 도구입니다.\nVending-Bench의 최신 버전으로 자율 에이전트 테스트에 사용됩니다.\nAI 연구원과 개발자에게 유용한 평가 지표를 제공합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50982424",
+    "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+    "url": "https://github.com/vjeux/slean",
+    "discussion_url": "https://news.ycombinator.com/item?id=50982424",
+    "summary": "",
+    "score": 13,
+    "published_at": "2026-12-20T22:13:35+00:00",
+    "ai_summary": "Lean 4 프로그래밍 언어를 위한 더 빠르고 안정적인 드롭인 툴체인입니다.\n기존 개발 환경의 빌드 및 실행 속도 문제를 개선합니다.\n정적 분석 및 정리 작업을 더 원활하게 수행할 수 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50997263",
+    "title": "macOS Golden Gate 27.3.1 Released",
+    "url": "https://support.apple.com/en-us/150285",
+    "discussion_url": "https://news.ycombinator.com/item?id=50997263",
+    "summary": "",
+    "score": 122,
+    "published_at": "2026-12-21T20:56:46+00:00",
+    "ai_summary": "macOS 운영체제의 마이너 업데이트 버전인 Golden Gate 27.3.1이 출시되었습니다.\n시스템 안정성 향상과 버그 수정이 포함되어 있습니다.\nmacOS 기반 개발 환경에 영향을 줄 수 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50997015",
+    "title": "GNM – Google's new open-source 3D digital human head engine",
+    "url": "https://google.github.io/GNM/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50997015",
+    "summary": "",
+    "score": 80,
+    "published_at": "2026-12-21T20:41:55+00:00",
+    "ai_summary": "구글이 새로운 오픈소스 3D 디지털 휴먼 헤드 엔진 GNM을 공개했습니다.\n그래픽스, 3D 모델링, 그리고 실시간 렌더링 기술과 관련이 있습니다.\n개발자들은 3D 아바타 및 디지털 휴먼 구현에 활용할 수 있습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50976743",
+    "title": "How it works: time-based garbage collection triggering",
+    "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+    "discussion_url": "https://news.ycombinator.com/item?id=50976743",
+    "summary": "",
+    "score": 14,
+    "published_at": "2026-12-20T13:31:56+00:00",
+    "ai_summary": "시간 기반 가비지 컬렉션(GC) 트리거링의 작동 원리를 설명합니다.\n메모리 관리 및 시스템 성능 최적화에 대한 심도 있는 내용을 다룹니다.\n백엔드 및 시스템 프로그래밍 개발자에게 유용한 정보입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "50998337",
+    "title": "The unreasonable effectiveness of affine transformations",
+    "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+    "discussion_url": "https://news.ycombinator.com/item?id=50998337",
+    "summary": "",
+    "score": 60,
+    "published_at": "2026-12-21T22:14:26+00:00",
+    "ai_summary": "컴퓨터 그래픽스와 수학에서 아핀 변환(Affine Transformations)이 가지는 강력함을 다룹니다.\n좌표계 변환, 회전, 이동 등 그래픽 및 게임 개발의 핵심 수학적 원리를 설명합니다.\n알고리즘 및 그래픽스 개발자에게 유용한 통찰을 제공합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51000903",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "discussion_url": "https://news.ycombinator.com/item?id=51000903",
+    "summary": "",
+    "score": 13,
+    "published_at": "2026-12-22T02:25:42+00:00",
+    "ai_summary": "앤트로픽과 Opus 5.6의 과도한 안전장치로 인해 가계도 조사까지 차단되는 문제가 발생했습니다.\nAI 모델의 보안 필터링과 오탐(False Positive) 이슈를 다룹니다.\nLLM을 활용하는 개발자들과 AI 안전성 연구원들에게 중요한 사례입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "title": "Gemini Helium (7 minute read)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "discussion_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "summary": "Google has released Gemini Helium, a fast, low-cost model built for high-volume workloads, coding, and multi-step tasks. It scored 55 on the Artificial Analysis Intelligence Index at its highest thinking setting, tying Opus 5.5.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "구글에서 대규모 워크로드와 코딩을 위해 설계된 고속, 저비용 모델 Gemini Helium 출시",
+      "최고 사고 설정 시 Artificial Analysis Intelligence Index에서 55점을 기록하며 Opus 5.5와 동점 기록"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "title": "Meta's Muse Glimmer 1.5 (4 minute read)",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "discussion_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "summary": "Muse Glimmer 1.5 is an open 30-billion-parameter model for coding and agent tasks that runs on a single consumer GPU. Meta calls it the best model of its size that can run locally. The company has also open-sourced muse-inference, an engine for running the model on a Mac or PC.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "메타에서 단일 소비자용 GPU로 구동되는 코딩 및 에이전트 작업용 오픈소스 모델 Muse Glimmer 1.5 공개",
+      "맥과 PC에서 모델을 실행할 수 있는 추론 엔진 'muse-inference' 오픈소스화"
+    ],
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "title": "GPT-Live-1.2 with Full-Duplex Video (7 minute read)",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "discussion_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "summary": "GPT-Live-1.2 is a voice model from OpenAI that can listen, speak, and see through a camera or shared screen at the same time. It matched or beat every other tested model on four of five video benchmarks.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "오픈AI의 새로운 음성 모델 GPT-Live-1.2는 카메라와 화면 공유를 통해 동시에 듣고, 말하고, 보는 기능 제공",
+      "테스트된 5개의 비디오 벤치마크 중 4개에서 기존 모델과 동등하거나 우수한 성능 기록"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://openai.com/index/how-we-built-intelligent-ui/",
+    "title": "How OpenAI built streamed Intelligent UI inside ChatGPT (18 minute read)",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+    "discussion_url": "https://openai.com/index/how-we-built-intelligent-ui/",
+    "summary": "OpenAI built Intelligent UI so ChatGPT can answer with an interface designed for that answer, after Markdown proved limited to text and inline HTML proved too slow to generate and awkward inside mobile apps. The model composes each interface from low-level components in JSX, with interactivity through JavaScript, and a new server-side compiler, client runtime, and platform-native renderers turn it into an answer that streams as it is written.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "오픈AI가 마크다운과 인라인 HTML의 한계를 극복하기 위해 ChatGPT에 스트리밍 지능형 UI(Intelligent UI) 구축",
+      "JSX 기반의 저수준 컴포넌트로 인터페이스를 구성하고 서버사이드 컴파일러와 클라이언트 런타임을 통해 스트리밍 렌더링 지원"
+    ],
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "title": "The bitter lesson is still upon us (42 minute read)",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "discussion_url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "summary": "The shelf life of current engineering efforts is very short, and the bitter lesson keeps cutting it shorter. Generality pays off because nobody knows where the technology is heading. Investing heavily in specialized systems at the frontier is close to pointless. Stabilization only shows after it has happened, and there are no signs that the technology has stabilized yet.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "현재 AI 기술의 급격한 발전으로 인해 특화된 엔지니어링 시스템에 대한 과도한 투자의 수명이 매우 짧아짐",
+      "기술이 아직 안정화되지 않았으므로 특정 시스템보다 범용성에 투자하는 것이 유리함"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+    "title": "Nemotron-Labs Cascade-3 (1 minute read)",
+    "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+    "discussion_url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+    "summary": "Nemotron-Labs Cascade-3 is an open 30-billion-parameter model from Nvidia built to power coding agents. Nvidia trained it on nearly 1 million coding environments and tasks, from software engineering to cybersecurity.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "엔비디아 Nemotron-Labs에서 코딩 에이전트 구동을 위해 설계한 오픈소스 30B 모델 Cascade-3 공개",
+      "소프트웨어 엔지니어링부터 사이버 보안까지 약 1백만 개의 코딩 환경과 작업으로 학습됨"
+    ],
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://thinkingmachines.ai/news/tinkerbench/",
+    "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks (4 minute read)",
+    "url": "https://thinkingmachines.ai/news/tinkerbench/",
+    "discussion_url": "https://thinkingmachines.ai/news/tinkerbench/",
+    "summary": "On Thinking Machines' new TinkerBench, the best AI agents fine-tuned small models to improve task performance by 30% on average. The fine-tuned models complete the task at just 1% of a frontier model's running cost.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "AI 에이전트가 소형 모델을 미세조정(Fine-Tuning)하여 작업 성능을 평균 30% 향상시키는 TinkerBench 소개",
+      "미세조정된 모델은 프론티어 모델 실행 비용의 1% 수준으로 작업 완료 가능"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "title": "Mistral 5 Architecture Notes (8 minute read)",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "discussion_url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "summary": "Mistral has released two models in its new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B). The two architectures are similar to Nemotron 3.5 Super VL, but with a few interesting tweaks, which makes sense as Mistral and Nvidia's Nemotron team pretrained the models together. This post explores the model architectures and tests their performance.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "미스트랄에서 새로운 Mistral 5 시리즈인 Flash(422B-A24B)와 Nano(95B-A7B) 모델 아키텍처 공개",
+      "엔비디아 Nemotron 팀과 공동 사전 학습되었으며 Nemotron 3.5 Super VL과 유사한 아키텍처 적용"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+    "title": "Self-Hosted Agent Proxy for Claude Code (1 minute read)",
+    "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+    "discussion_url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+    "summary": "Anthropic's new Agent Proxy lets self-hosted Claude Code sessions reach internal services without holding credentials, adding them only to approved requests.",
+    "score": 0,
+    "published_at": "2026-12-22T03:42:14+00:00",
+    "ai_summary": [
+      "Anthropic의 새로운 Self-Hosted Agent Proxy 공개",
+      "자격 증명 없이 내부 서비스에 접근할 수 있도록 지원"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "DevOps"
+    ]
+  }
+]
