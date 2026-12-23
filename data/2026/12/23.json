@@ -1,0 +1,704 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39540",
+    "title": "대부분의 조언은 그 말을 한 사람에게는 맞다",
+    "url": "https://news.hada.io/topic?id=39540&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39540&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "마이크로서비스를 도입한 팀과 모놀리스로 돌아간 팀 모두 각자의 팀 규모와 당면한 문제에 맞는 선택을 했을 수 있음남의 조언을 따르기 전에 그 사람이 어떤 상황에서 무슨 문제를 해결했는지, 그 조건이 나에게도 해당하는지 먼저 따져 볼 것기회가 드문 시기에는 뭐든 해 보라는 말이 유용하지만, 이미 열 가지 일을 벌여 놓았다면 거의 다 거절하라는 조언이 더 잘 맞음결정이 어렵다면 가장 뻔한 해법을 이미 실천하고 있는지 확인하고, 효과가 불확실하면 작은 실험으로 직접 알아볼 수 있음AI는 질문자의 생각에 동조하기 쉬…",
+    "score": 0,
+    "published_at": "2026-12-23T01:10:02+00:00",
+    "ai_summary": "기술적 조언은 조언을 한 사람의 상황과 문제에 맞춰 해석해야 합니다.\n남의 방법을 무조건 따르기보다 현재 자신의 팀 규모와 당면한 문제를 고려해야 합니다.\n효과가 불확실한 결정은 작은 실험을 통해 직접 검증해 보는 것이 좋습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39539",
+    "title": "연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언",
+    "url": "https://news.hada.io/topic?id=39539&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39539&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI로 아이디어를 직접 구현하는 비용이 낮아지면서, 아직 조직에서 영향력이 크지 않은 엔지니어도 작동하는 시제품으로 아이디어의 가치를 보여줄 수 있게 됨새로 합류한 사람은 기존 구성원이 익숙해져서 놓친 불편을 발견하거나, 다들 불가능하다고 여긴 일에 의문을 제기하기 유리함회사가 이루려는 목표를 먼저 파악하고, 성공하면 큰 차이를 만들 아이디어 하나에 집중해 주말 동안 프로토타입을 만들어 볼 것Anthropic에서는 합류한 지 얼마 안 된 엔지니어 두 명이 주말에 Claude Code의 그래픽 인터페이스 시제품을 만들었고…",
+    "score": 0,
+    "published_at": "2026-12-23T01:00:05+00:00",
+    "ai_summary": "AI로 인해 아이디어를 직접 구현하고 시제품을 만드는 비용이 크게 낮아졌습니다.\n주니어 엔지니어도 새로운 시각과 실행력을 바탕으로 가치 있는 프로토타입을 만들 수 있습니다.\n핵심 목표에 집중해 주말 동안 빠르게 시제품을 구현하는 능력이 중요해졌습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39538",
+    "title": "Show GN: PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음",
+    "url": "https://news.hada.io/topic?id=39538&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39538&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "이미지 압축, 배경 제거, PDF 합치기, QR코드 만들기 같은 작업을 브라우저에서 바로 할 수 있는 도구 모음입니다. 이 밖에 JSON 정리나 정규식 테스트 같은 개발 도구, 단위 변환, 계산기도 있습니다. 가입이나 설치 없이, 첫 화면에 이미지나 PDF를 놓으면 그 파일에 맞는 도구가 나오도록 동작합니다.일상이나 업무에서 자주 쓰는 기능인데, 매번 도구나 사이트를 찾아 쓰기가 번거롭고 퀄리티도 일정하지 않아 직접 만들었습니다. 기획과 결정, 확인은 제가 하고 코드는 AI의 도움을 많이 받았습니다.파일을 서버로 올리지 않고 …",
+    "score": 0,
+    "published_at": "2026-12-23T00:51:48+00:00",
+    "ai_summary": "서버 전송 없이 브라우저에서 이미지 압축, PDF 합치기 등을 처리하는 도구 모음입니다.\nJSON 정리와 정규식 테스트 등 개발에 유용한 기능도 함께 제공합니다.\n가입이나 설치가 필요 없으며, AI의 도움을 받아 개발되었습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39536",
+    "title": "LangBot - 여러 메신저의 AI 봇과 자동화 작업을 한곳에서 관리하는 플랫폼",
+    "url": "https://news.hada.io/topic?id=39536&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39536&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Slack, Discord, Telegram, WeChat, QQ, Lark에 AI 에이전트를 연결하고 모델 설정부터 대화 테스트와 운영 상태 확인까지 웹 대시보드에서 처리사내 문서에 기반해 Slack에서 업무 질문에 답하거나 Discord 신규 회원에게 커뮤니티 가이드를 안내하는 봇 구축 가능시각적 편집기로 정해진 시간이나 메신저 이벤트에 맞춰 알림을 보내고 참가 신청을 받는 워크플로 구성기존 Dify 에이전트와 n8n 워크플로를 연결하거나 플러그인으로 봇의 기능을 확장할 수 있음macOS와 Windows용 데스크톱 앱은 Python이나 Docker를 따로 설치하지 …",
+    "score": 0,
+    "published_at": "2026-12-23T00:40:02+00:00",
+    "ai_summary": "여러 메신저의 AI 봇과 자동화 작업을 웹 대시보드에서 한곳에 관리하는 플랫폼입니다.\n사내 문서 기반의 AI 봇 구축과 시각적 편집기를 통한 워크플로 구성이 가능합니다.\nPython이나 Docker 설치 없이 데스크톱 앱으로도 실행할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39535",
+    "title": "Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어",
+    "url": "https://news.hada.io/topic?id=39535&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39535&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Blood는 가비지 컬렉터나 수명 매개변수 없이 컴파일 시점에 메모리 소유권을 검사하는 시스템 프로그래밍 언어함수가 사용하는 파일 시스템이나 시계 같은 서비스를 명시하면 컴파일러가 호출 대상을 결정하며, 테스트에서는 다른 구현으로 교체할 수 있음이전 검사 결과를 재사용하는 증분 검사로 Blood 자체 코드 360만 줄에서 컴파일러 함수 한 줄을 수정한 뒤 검사하는 데 약 0.2초가 걸림자체 벤치마크에서 WebAssembly 모듈의 gzip 압축 후 크기가 Rust 버전보다 25~27% 작았음초기 프리알파 단계로 1.0 이전에는 하위 호환성…",
+    "score": 0,
+    "published_at": "2026-12-23T00:31:58+00:00",
+    "ai_summary": "Blood는 메모리 소유권을 컴파일 시점에 검사하는 새로운 시스템 프로그래밍 언어입니다.\n증분 검사 기능을 통해 대규모 코드베이스에서도 빠른 컴파일 속도를 제공합니다.\n가비지 컬렉터 없이 네이티브 코드와 WebAssembly로 컴파일됩니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39534",
+    "title": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
+    "url": "https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Vercel Labs가 만든 터미널 UI 라이브러리로, 개발할 때는 Node.js로 실행하고 배포할 때는 같은 코드를 네이티브 실행 파일로 컴파일할 수 있음공식 벤치마크에서 첫 프레임까지 걸린 시간은 네이티브 1.7ms, Node.js 24는 94ms였음 이때 최대 상주 메모리는 네이티브 빌드 3.6MB, Node.js 24는 101MBview 함수가 현재 상태로 전체 화면을 그리면 이전 프레임과 비교해 바뀐 부분만 터미널에 전송함키보드와 마우스 입력, 붙여넣기, 유니코드 문자 너비를 처리하며 표, 트리, 대화상자 등 기본 컴포넌트를 제공createTestApp으로 실…",
+    "score": 0,
+    "published_at": "2026-12-23T00:30:02+00:00",
+    "ai_summary": "TypeScript 터미널 앱을 Node.js 없이 실행 가능한 단일 네이티브 파일로 빌드합니다.\n기존 Node.js 환경에 비해 첫 프레임 로딩 속도가 빠르고 메모리 사용량이 적습니다.\n터미널 UI 개발을 위한 다양한 기본 컴포넌트와 입력 처리를 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39531",
+    "title": "프로그래밍 언어 이론 연구에서 생성형 AI를 어디까지 쓸 것인가",
+    "url": "https://news.hada.io/topic?id=39531&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39531&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Inria Paris의 Gabriel Scherer는 AI가 어려운 문제를 풀 수 있게 된 지금, 연구 성과를 평가할 때 연구자가 어떤 전문성을 길렀는지도 따져야 한다고 제안함연구자가 비용과 편익을 따져 AI 사용 여부를 스스로 결정하고, AI를 쓰지 않는 연구자도 학술 활동을 이어갈 수 있도록 학회와 학술지에 인간 전용 트랙을 마련하자는 구상다만 논문과 학위논문, 심사평은 직접 쓰는 과정에서 이해가 깊어지고 부실한 투고와 심사를 줄일 수 있다는 이유로 AI를 이용한 글쓰기를 금지하자는 입장API 가격과 업체의 전력 비용을 바탕으로 추정…",
+    "score": 0,
+    "published_at": "2026-12-23T00:16:36+00:00",
+    "ai_summary": "생성형 AI가 프로그래밍 언어 이론 연구에 널리 쓰이면서 연구 성과 평가와 인간의 전문성 유지가 중요한 화두로 떠올랐습니다. 학계에서 AI 사용 여부를 연구자가 스스로 선택하게 하되, 논문 글쓰기는 직접 수행하여 깊이 있는 이해를 도모해야 한다는 의견입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39530",
+    "title": "LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용",
+    "url": "https://news.hada.io/topic?id=39530&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39530&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "hyper를 10년간 유지보수해 온 seanmonstar는 보안 제보가 급증하고 한 건을 검증하는 데 드는 시간까지 늘어 한 분기 내내 대응에 매달림예년엔 연간 10건도 안 되던 제보가 2026년 12월 집계 시점까지 86건으로 늘었고, 11월엔 하루에만 12건이 들어오기도 함이 중 보안 권고문을 낸 건 1건, 일반 버그를 수정한 건 29건이며 나머지 56건은 잘못된 제보로 종결됨이제 거의 모든 제보를 LLM이 작성하고 후속 질문에도 대개 LLM이 쓴 답이 돌아와, 유지보수자가 직접 HTTP 명세와 코드 변경 이력을 뒤져 주장을 검증해야 함제보 덕에…",
+    "score": 0,
+    "published_at": "2026-12-23T00:13:36+00:00",
+    "ai_summary": "오픈소스 프로젝트인 hyper에 LLM을 악용한 대량의 보안 제보가 쏟아지면서 유지보수 비용과 검증 부담이 급증했습니다. 대부분의 제보가 LLM으로 작성되어 잘못된 정보가 많아 개발자가 직접 코드를 검증하는 데 큰 어려움을 겪고 있습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Backend",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39529",
+    "title": "웹 콘텐츠에 Liquid Glass 효과를 적용하는 Apple의 비공개 CSS 속성",
+    "url": "https://news.hada.io/topic?id=39529&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39529&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "WebKit에서 iOS 26의 Liquid Glass 효과를 웹 요소에 적용할 수 있는 Apple의 비공개 CSS 속성 -apple-visual-effect가 발견됨일반 웹에서는 작동하지 않으며, 앱 내 WKWebView에서도 WKPreferences의 비공개 설정인 useSystemAppearance를 켜야 함이 설정을 켜자 웹뷰의 툴바에 Liquid Glass 효과가 나타났지만, 비공개 API를 쓰면 App Store 심사를 통과하기 어려움CSS @supports로 Liquid Glass 지원 여부에 따라 같은 툴바에 유리 효과나 반투명 배경을 적용할 수 있음Apple이 이 속성을 어디에 쓰는지는 알 수 없지만, 잘 만든 …",
+    "score": 0,
+    "published_at": "2026-12-23T00:10:36+00:00",
+    "ai_summary": "WebKit에서 iOS의 Liquid Glass 시각 효과를 웹에 적용할 수 있는 Apple의 비공개 CSS 속성이 발견되었습니다. 비공개 API 사용 시 앱스토어 심사 통과가 어려워, CSS @supports를 활용한 대체 방식이 제안되었습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/article/anthropic-kicking-away-the-ladder",
+    "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+    "url": "https://news.hada.io/topic?id=31900",
+    "discussion_url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder?utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "GPU를 더 살 돈이 없다면, 모델을 더 키우는 게 좋을까요? 아니면 작은 모델에 데이터를 더 많이 학습시키는 게 좋을까요?2022년 딥마인드 연구진은 이 질문에 답하려고 언어 모델을 400개 넘게 학습시켰습니다. 그 결과 나온 모델이 Chinchilla입니다. 앞서 만든 Gopher와 같은 연산량을 쓰면서 매개변수는 4분의 1로 줄이고, 학습 데이터는 4배로 늘렸습니다. 여러 평가에서 이긴 쪽은 작은 모델인 Chinchilla였습니다.이 논문을 잘 써먹은 곳 중 하나가 앤스로픽입니다.지난 7월 앤스로픽 CEO 다리오 아모데이는 오픈 웨이트 모델을…",
+    "score": 0,
+    "published_at": "2026-12-23T00:07:39+00:00",
+    "ai_summary": "모델 크기를 키우는 것과 데이터 양을 늘리는 것 사이의 트레이드오프 연구를 바탕으로 앤스로픽의 사전학습 전략과 오픈 웨이트 모델에 대한 논의를 다룹니다. GPU 자원과 모델 효율성을 극대화하기 위한 머신러닝 연구 방향을 조명합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39527",
+    "title": "Claude의 안전장치가 오히려 Anthropic에 대한 신뢰를 해칠까?",
+    "url": "https://news.hada.io/topic?id=39527&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39527&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "한 Hacker News 이용자가 한때 OpenAI의 대안으로 신뢰했던 Anthropic의 안전 정책에 의문을 갖게 된 과정을 공유함초기에는 보안과 책임 있는 AI 사용을 위해 일부 요청을 제한한다는 설명에 수긍했지만, 올해 머신러닝 연구 작업이 사용자 모르게 방해받았다는 이야기를 접하면서 생각이 달라졌음LLM 자체로는 경쟁 우위를 오래 유지하기 어려운 만큼, Opus 5.6의 제한 확대에도 경쟁사의 추격을 막으려는 의도가 있는 것 아니냐고 의심함개인과 기업 고객의 신뢰가 한 번 무너지면 회복하기 어렵고, 결국 Anthropic의 매출에도 영향…",
+    "score": 0,
+    "published_at": "2026-12-22T23:58:34+00:00",
+    "ai_summary": "앤스로픽의 지나친 AI 안전 정책과 요청 제한이 사용자의 연구 작업을 방해하고 기업에 대한 신뢰를 떨어뜨리고 있다는 비판입니다. AI 기업들의 이러한 정책이 단순한 보안 목적을 넘어 경쟁사 견제를 위한 독점적 수단이 아닌지 의심을 제기합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39524",
+    "title": "Google이 밝힌 Gemini의 선두권 복귀 비결 - 오늘의 실패를 내일의 학습 과제로",
+    "url": "https://news.hada.io/topic?id=39524&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39524&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Google DeepMind에서 Gemini 사후 학습을 이끄는 Melvin Johnson 부사장이 Gemini 3의 코딩 에이전트 약점을 보완하기 위해 학습 데이터와 사후 학습 방식, 평가 체계를 어떻게 다시 설계했는지 설명함Google 엔지니어 10만 명 이상이 에이전트 중심으로 일하기 시작했고, 개발팀은 매일 블라인드 테스트에서 발견한 문제를 이튿날 학습 과제로 만듦새 기반 모델을 사전 학습하는 동안 실험 주기가 짧은 소형 모델 Flash 3.5부터 3.8까지 개선을 거듭해 그 성과를 새 모델에 적용함Google 평가에서 Gemini Neon은 Carbon보다 작업을 너…",
+    "score": 0,
+    "published_at": "2026-12-22T23:53:37+00:00",
+    "ai_summary": "구글 딥마인드가 제미니(Gemini)의 코딩 에이전트 성능을 높이기 위해 사후 학습 방식과 평가 체계를 전면 개편한 비결을 설명합니다. 10만 명 이상의 엔지니어가 에이전트 중심으로 협업하며, 소형 모델을 통한 짧은 실험 주기로 매일 개선을 거듭하고 있습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39523",
+    "title": "나는 AI 기업의 통치에 동의하지 않는다",
+    "url": "https://news.hada.io/topic?id=39523&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39523&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic과 OpenAI가 강력한 AI의 이용 자격을 정해 경제적 승패까지 좌우한다면, 시민의 동의 없이 사실상 통치권을 행사하는 셈이라는 주장Claude나 ChatGPT를 쓰는 사람들과 경쟁해야 한다면, 폐쇄형 AI를 거부하고 싶어도 생계를 위해 결국 쓰게 될 수 있음LLM을 인류 최대의 기술적 성취로 평가하면서도, AI 기업들이 안전을 명분으로 자원과 기술을 독점하려 한다고 의심함유전자변형작물(GMO) 논쟁 때처럼 기업 독점에 대한 우려가 기술 자체에 대한 거부감과 뒤섞여 기술을 공익에 활용하자는 목소리가 묻힐 수 있다고 봄대…",
+    "score": 0,
+    "published_at": "2026-12-22T23:50:43+00:00",
+    "ai_summary": "AI 기업들이 강력한 기술의 이용 자격을 정하며 사실상 사회적 통치권을 행사하는 구조에 대한 우려를 제기합니다. 안전을 명분으로 한 기업들의 자원 및 기술 독점이 기술 자체에 대한 거부감으로 이어질 수 있음을 경고합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39522",
+    "title": "OpenRouter, AI 추론 제공사의 데이터 미보관 약속을 검증하는 Verified ZDR 도입",
+    "url": "https://news.hada.io/topic?id=39522&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39522&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "OpenRouter가 데이터 미보관 요건을 추가로 검증한 제공사에만 요청을 보내는 Verified ZDR을 도입해 출시 첫날부터 127개 모델에서 이용할 수 있음기존 Standard ZDR의 계약상 약속에 더해 분기별 독립 감사를 통과해야 하며, 주요 클라우드 사업자와 모델 개발사는 Stripe의 공급업체 보안 평가로 대신할 수 있음독립 감사에서는 추론 요청이 거치는 전체 경로의 소스 코드와 실제 배포 설정을 대조해 로그, 캐시, 장애 덤프 등에 사용자 데이터가 남는지 확인함법적으로 보관해야 하는 데이터 등 허용된 예외는 보관 기간과 함께 엔…",
+    "score": 0,
+    "published_at": "2026-12-22T23:36:05+00:00",
+    "ai_summary": "OpenRouter가 AI 추론 제공사의 데이터 미보관(ZDR)을 검증하는 'Verified ZDR'을 도입했습니다.\n분기별 독립 감사를 통해 로그나 캐시 등에 사용자 데이터가 남지 않는지 철저히 검증합니다.\n출시 첫날부터 127개의 모델에서 이 기능을 이용할 수 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51008586",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51008586",
+    "summary": "",
+    "score": 1333,
+    "published_at": "2026-12-22T15:58:09+00:00",
+    "ai_summary": "미스트랄(Mistral)에서 과학자들을 위한 프론티어 AI 모델인 'Mistral Discovery'를 발표했습니다.\n과학 연구 및 분석 분야에 특화된 최신 AI 기술을 제공합니다.\n연구 및 개발 환경에서 고성능 AI 활용을 지원합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51012951",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51012951",
+    "summary": "",
+    "score": 367,
+    "published_at": "2026-12-22T20:33:31+00:00",
+    "ai_summary": "OpenRouter가 AI 제공사의 데이터 미보관 정책을 검증하는 'Verified ZDR'을 출시했습니다.\n계약상의 약속뿐만 아니라 엄격한 독립적 감사를 거친 모델만 제공됩니다.\n사용자 데이터 보안과 프라이버시를 강화하는 중요한 업데이트입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51016411",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "discussion_url": "https://news.ycombinator.com/item?id=51016411",
+    "summary": "",
+    "score": 185,
+    "published_at": "2026-12-23T00:28:03+00:00",
+    "ai_summary": "클라우드플레어(Cloudflare)의 책임감 있는 AI 페이지에서 LLM 학습에 데이터를 사용하지 않는다는 문구가 삭제되었습니다.\n사용자 데이터가 AI 모델 학습에 사용될 수 있다는 우려를 낳고 있습니다.\nAI 서비스의 프라이버시 정책 변화를 보여주는 사례입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51014479",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51014479",
+    "summary": "",
+    "score": 177,
+    "published_at": "2026-12-22T22:02:33+00:00",
+    "ai_summary": "미스트랄(Mistral)이 대규모 사용량을 지원하는 새로운 'Max-Tier' 요금제를 출시했습니다.\n'Vibe usage'를 통해 상당한 금액의 API 사용량을 제공합니다.\n고성능 AI 모델을 대규모로 활용하는 개발자들을 타겟으로 합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51012173",
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51012173",
+    "summary": "",
+    "score": 272,
+    "published_at": "2026-12-22T19:47:35+00:00",
+    "ai_summary": "구글이 제미나이(Gemini) 모델을 AI 기술 최전선으로 다시 복귀시켰습니다.\n향상된 성능과 아키텍처 개선을 통해 AI/ML 시장에서의 경쟁력을 강화했습니다.\n개발자와 엔지니어들이 활용할 수 있는 최신 AI 기능과 관련이 깊습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51013015",
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
+    "discussion_url": "https://news.ycombinator.com/item?id=51013015",
+    "summary": "",
+    "score": 354,
+    "published_at": "2026-12-22T20:37:35+00:00",
+    "ai_summary": "새로운 프로그래밍 언어인 'Blood'에 대한 소개를 다루고 있습니다.\n언어의 고유한 문법, 설계 철학, 사용 사례 등을 포함합니다.\n시스템 프로그래밍 및 신규 언어에 관심 있는 개발자에게 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51015197",
+    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "url": "https://tellviolet.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51015197",
+    "summary": "",
+    "score": 84,
+    "published_at": "2026-12-22T22:48:24+00:00",
+    "ai_summary": "seL4 마이크로커널을 기반으로 구축된 스마트폰 운영체제인 VioletOS를 소개합니다.\n높은 보안성과 안정성을 목표로 설계된 모바일 OS 프로젝트입니다.\n임베디드 및 OS 개발자에게 흥미로운 아키텍처를 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51016887",
+    "title": "Tiny Hat Linux – the new distro for old computers",
+    "url": "https://github.com/xyproto/tinyhat",
+    "discussion_url": "https://news.ycombinator.com/item?id=51016887",
+    "summary": "",
+    "score": 18,
+    "published_at": "2026-12-23T01:16:36+00:00",
+    "ai_summary": "구형 컴퓨터를 위해 제작된 새로운 리눅스 배포판인 'Tiny Hat Linux'입니다.\n자원이 제한된 오래된 하드웨어에서도 원활히 동작하도록 최적화되었습니다.\n시스템 엔지니어와 리눅스 애호가들에게 적합한 가벼운 OS입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51006486",
+    "title": "Linux on Apple Silicon M1-M6",
+    "url": "https://aurorasilicon.org/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51006486",
+    "summary": "",
+    "score": 771,
+    "published_at": "2026-12-22T13:38:26+00:00",
+    "ai_summary": "애플 실리콘 M1부터 M6까지의 프로세서에서 리눅스를 구동하는 것에 대한 내용입니다.\n아키텍처 호환성 및 하드웨어 가상화/구동 기술을 다룹니다.\n시스템 및 커널 개발자에게 중요한 플랫폼 이식 관련 정보입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51017485",
+    "title": "Ask HN: AI Labs, are there adults in the room?",
+    "url": "https://news.ycombinator.com/item?id=51017485",
+    "discussion_url": "https://news.ycombinator.com/item?id=51017485",
+    "summary": "",
+    "score": 18,
+    "published_at": "2026-12-23T02:26:06+00:00",
+    "ai_summary": "AI 연구소들의 미숙한 운영과 상업화 중심 태도에 대한 비판적 질문입니다.\n개발자 및 연구원 관점에서 AI 업계의 윤리와 방향성을 다룹니다.\n업계 종사자들 사이에서 AI 랩의 성숙도에 대한 토론을 유도합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51004897",
+    "title": "We have Antithesis at home: testing a Raft implementation in Haskell",
+    "url": "https://laurentrdc.xyz/posts/antithesis-at-home.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51004897",
+    "summary": "",
+    "score": 31,
+    "published_at": "2026-12-22T11:09:18+00:00",
+    "ai_summary": "하스켈(Haskell) 언어로 구현된 Raft 합의 알고리즘을 테스트하는 과정을 다룹니다.\n복잡한 분산 시스템의 안정성을 검증하기 위한 자작 테스트 기법을 소개합니다.\n백엔드 및 분산 시스템 개발자에게 유용한 실무적 통찰을 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Language",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51012335",
+    "title": "Anthropic's Crypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "discussion_url": "https://news.ycombinator.com/item?id=51012335",
+    "summary": "",
+    "score": 166,
+    "published_at": "2026-12-22T19:56:29+00:00",
+    "ai_summary": "앤트로픽(Anthropic)이 도입한 암호학적 메모 또는 보안 관련 개념을 다룹니다.\nAI 시스템의 안전성과 데이터 무결성을 확보하기 위한 접근 방식을 설명합니다.\n보안 및 AI 연구원에게 흥미로운 주제입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51015090",
+    "title": "An update on OpenAI's approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51015090",
+    "summary": "",
+    "score": 57,
+    "published_at": "2026-12-22T22:40:46+00:00",
+    "ai_summary": "오픈에이아이(OpenAI)의 안전성 검증 사례(Safety Cases) 접근법에 대한 최신 업데이트입니다.\nAI 모델의 위험 관리와 안전성 입증을 위한 체계적인 방법론을 공유합니다.\nAI/ML 엔지니어와 안전성 연구원에게 중요한 정보를 제공합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 (18 minute read)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "discussion_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two models for coding, analysis, and design, at the same prices as their predecessors. Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index, ahead of GPT-6.3 Astra's 61. Certain biology, cybersecurity, cryptography, and LLM pretraining requests are redirected to earlier models.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": "앤트로픽이 코딩, 분석, 디자인에 특화된 Claude Opus 5.6 및 Sonnet 5.6을 기존 가격으로 출시했습니다. Opus 5.6은 Artificial Analysis Intelligence Index에서 GPT-6.3 Astra를 앞서는 점수를 기록했습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://openai.com/index/voyager/",
+    "title": "OpenAI Voyager (22 minute read)",
+    "url": "https://openai.com/index/voyager/",
+    "discussion_url": "https://openai.com/index/voyager/",
+    "summary": "OpenAI Voyager is a program that gives companies and researchers access to the next major leaps in AI capabilities. It aims to help partners achieve transformative results in their most transformative projects. The program will give partners access to emerging AI capabilities and work alongside them to develop entirely new ones. The first model available through the program is GPT-Ada, which has shown transformative potential across chip design, kernel optimization, software engineering, animati",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": "오픈에이아이가 기업과 연구자가 차세대 AI 역량에 접근할 수 있도록 돕는 프로그램인 'OpenAI Voyager'를 공개했습니다. 첫 번째로 공개된 모델인 GPT-Ada는 칩 디자인, 커널 최적화, 소프트웨어 공학 등에서 혁신적인 잠재력을 보여줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Backend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "title": "GPT-6.2 Cyber (9 minute read)",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "discussion_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "summary": "OpenAI released GPT-6.2 Cyber, its strongest model for finding software exploits and patching the bugs behind them, even without source code. It outscored Google's Gemini Titanium on a benchmark of attacks on known Chrome flaws.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": "오픈에이아이가 소스 코드 없이도 소프트웨어 취약점을 찾고 패치하는 데 가장 뛰어난 모델인 'GPT-6.2 Cyber'를 출시했습니다. 크롬 취약점 공격 벤치마크에서 구글의 Gemini Titanium을 뛰어넘는 점수를 기록했습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://openai.com/index/gpt-ada-physics/",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems (5 minute read)",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "discussion_url": "https://openai.com/index/gpt-ada-physics/",
+    "summary": "Two preprints describe physicists using GPT-Ada, the first Voyager model, on problems the field had pursued for decades. One derives the simplest model yet of an accelerating universe in M-theory, calculating the contribution of quantum fluctuations with unusual precision, and the other simulates Standard Model particles over time without unwanted particles distorting the run. OpenAI frames both as evidence that the model contributes to open theoretical work rather than only to engineering tasks",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": "물리학자들이 수십 년간 풀지 못했던 난제들을 해결하는 데 GPT-Ada 모델을 활용한 두 편의 연구 프리프린트가 공개되었습니다. M이론 모델 유도 및 표준 모델 입자 시뮬레이션 등에 기여했습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "title": "Updating Claude's constitution (11 minute read)",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "discussion_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "summary": "Anthropic published v2 of Claude's constitution, rebuilt around the interplay of Claude's role and character instead of v1's four ranked values, with safety still the highest priority. It adds a section on autonomous multi-agent work, directing Claude to refuse to join illicit behavior by other agents and report it to a human, and to become \"safely passive\" if it believes its principal hierarchy has been compromised. The version also replaces v1's dual newspaper test and senior-employee heuristi",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": "앤트로픽이 안전성을 최우선으로 하면서 역할과 성격의 상호작용을 중심으로 재구축된 Claude 헌법 v2를 발표했습니다. 자율형 멀티 에이전트 작업에 대한 지침과 불법 행동 거부 규칙이 추가되었습니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+    "title": "LLMs do Lossy Lookups (5 minute read)",
+    "url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+    "discussion_url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+    "summary": "Enabling reasoning substantially improves model ability, unlocking correct answers that otherwise would be effectively unreachable. This may be because introducing new tokens gives the model more chances to create the patterns it needs to find the right facts through rewording or adding entities which can trigger the lookup. This could explain prompt engineering, how giving semantically similar instructions can impact how well the retrieval circuit works for the right information.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": "추론 활성화가 모델의 능력을 크게 향상시키며, 이는 토큰 추가를 통해 검색 회로를 트리거하는 패턴을 더 잘 생성하기 때문이라는 분석입니다. 프롬프트 엔지니어링의 작동 방식을 설명하는 단서가 될 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "title": "Kimi K3.2 Flash (5 minute read)",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "discussion_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "summary": "Kimi K3.2 Flash is a model focused on speed and efficiency. It has a 1M context window and native support for image and video outputs. The model delivers strong performance across coding, reasoning, and agentic tasks. It is now available in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app. API access will be rolled out in the coming weeks.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": "속도와 효율성에 초점을 맞춘 Kimi K3.2 Flash 모델이 출시되었습니다. 1M 컨텍스트 윈도우와 이미지/비디오 네이티브 출력을 지원하며, 코딩과 추론 작업에서 강력한 성능을 발휘합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+    "title": "Encrypted Inference on OpenRouter (3 minute read)",
+    "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+    "discussion_url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+    "summary": "OpenRouter now offers encrypted inference, which keeps AI providers from reading the prompts they process. Adding :tee to a model's name limits requests to providers running it on isolated hardware.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": "OpenRouter가 AI 제공업체가 프롬프트를 읽지 못하도록 차단하는 암호화된 추론 기능을 도입했습니다. 모델 이름에 ':tee'를 추가하여 격리된 하드웨어에서 실행되는 제공업체로 요청을 제한할 수 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system (6 minute read)",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "discussion_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "summary": "Earendil announced Pi Roam, which lets multiple users build, share, and run agents on the Pi harness, alongside a $25 million seed round led by USV, Accel, and Balderton. Co-founder Armin Ronacher describes Pi Roam as an agentic operating system that can reprogram itself into one-off tools, such as a shared glyph editor or a live game boost, with separate roles and permissions inside the space. Pi Durable is already being downloaded 2.4 million times a week. The company sells paid inference and ",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": [
+      "에어렌딜(Earendil)이 오픈소스 에이전트 운영체제 'Pi Roam'을 공개하고 2,500만 달러의 시드 투자를 유치함",
+      "사용자가 역할과 권한을 가지고 협업하는 에이전트를 구축하고 공유할 수 있음"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+    "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten (1 minute read)",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+    "discussion_url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+    "summary": "Chinese developers are tuning models around the limits of domestic chips as US export curbs tighten.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": [
+      "미국의 수출 통제가 강화됨에 따라 중국 AI 개발자들이 자국산 칩에 맞춰 모델을 최적화하고 있음"
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://antigravity.google/blog/antigravity-mobile/",
+    "title": "Introducing Google Antigravity on Android and iOS (2 minute read)",
+    "url": "https://antigravity.google/blog/antigravity-mobile/",
+    "discussion_url": "https://antigravity.google/blog/antigravity-mobile/",
+    "summary": "Google Antigravity now enables developers to build locally or remotely, watch live progress, and guide agents in real time on mobile devices.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": [
+      "구글이 안드로이드와 iOS에서 개발자가 로컬 또는 원격으로 빌드하고 에이전트를 실시간으로 모니터링할 수 있는 'Google Antigravity'를 소개함"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://arxiv.org/abs/2612.32598",
+    "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers (2 minute read)",
+    "url": "https://arxiv.org/abs/2612.32598",
+    "discussion_url": "https://arxiv.org/abs/2612.32598",
+    "summary": "Surge-RSI is a benchmark where AI agents are given 12 hours and a metered $10,000 to post-train a released production model, Inkling 2 Small, for one of four professional-work benchmarks, with the balance also paying for a teacher and grader model.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": [
+      "AI 에이전트가 예산과 시간 내에 프로덕션 모델을 후속 학습(Post-training)하도록 평가하는 벤치마크 'Surge-RSI' 공개"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://cimeister.github.io/blog/in-scaling-we-trust/",
+    "title": "In Scaling We Trust? (140 minute read)",
+    "url": "https://cimeister.github.io/blog/in-scaling-we-trust/",
+    "discussion_url": "https://cimeister.github.io/blog/in-scaling-we-trust/",
+    "summary": "The machine learning community has made remarkable progress through scaling, relying on simple functions to inform its most consequential decisions, but it is still stumbling over some of the most basic problems in statistical modeling when trying to use them.",
+    "score": 0,
+    "published_at": "2026-12-23T03:07:16+00:00",
+    "ai_summary": [
+      "머신러닝 커뮤니티가 스케일링을 통해 엄청난 발전을 이루었으나 기본적인 통계 모델링 문제에서는 여전히 어려움을 겪고 있음"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  }
+]
