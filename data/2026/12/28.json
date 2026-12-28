@@ -1,0 +1,479 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39836",
+    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "url": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다.저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시 열어야 하고 Claude Code 세션 중에 뭐가 나를 기다리는지 찾는 것도 번거로워서 만들었습니다.앱을 끄거나 맥을 재부팅해도 창, 워크스페이스, 탭, 폴더가 돌아옵니다. Claude Code를 쓰던 탭은 대화까지 이어집니다탭마다 Claude가 일하는 중인지, 물어보는 중인지, 쉬는 중인지 보입니다. 끝나거나 질문하면 알림이 오고, 누르면 그 탭으로 갑니다Claude Code가 남기는…",
+    "score": 0,
+    "published_at": "2026-12-28T01:21:42+00:00",
+    "ai_summary": "재부팅 후에도 맥 터미널의 워크스페이스, 탭, 폴더 상태를 그대로 복구해주는 도구입니다.\nClaude Code 세션 중인 탭의 대화 내용까지 유지하고 진행 상태를 알려줍니다.\n작업 흐름이 끊기지 않도록 돕는 개발자 중심의 편리한 유틸리티입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39833",
+    "title": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+    "url": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI 에이전트가 요구사항 분석부터 배포까지 맡는 소프트웨어 공장에서는 수많은 해법을 시험하되 최종 코드에는 꼭 필요한 변경만 남겨야 함PR이 100배, 1,000배로 늘면 어떻게 리뷰할지 논의하기 전에 매일 그만큼 코드를 바꿀 만한 일이 있는지부터 따져봐야 함좋은 제품을 만드는 데 필요한 기능을 고르는 안목과 사용자가 중요하게 여기는 것을 읽는 감각은 코드를 더 많이 쓴다고 생기지 않음대규모 재작성이나 신규 프로젝트 초기에는 코드가 많이 필요할 수 있지만, 대형 기술 기업의 업무 대부분은 이미 성공한 프로젝트를 꾸…",
+    "score": 0,
+    "published_at": "2026-12-28T00:50:03+00:00",
+    "ai_summary": "AI 에이전트가 코딩을 주도하는 시대에는 최종 코드에 꼭 필요한 변경만 남기는 것이 중요합니다.\n코드 양을 늘리는 것보다 올바른 기능을 고르는 제품 안목과 사용자를 읽는 감각이 핵심입니다.\n대형 기술 기업의 업무 대부분은 신규 작성보다 성공한 프로젝트를 유지 관리하는 것입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39832",
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "url": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명할 권한은 없기 때문사람 3명과 에이전트 20여 개가 일하는 SaaStr에서는 에이전트가 실제 데이터로 제품을 시험해 추천하면 상위 두 후보 안에서 거의 모든 구매가 결정됨매출을 총괄하는 에이전트 10K는 전환 실적을 제시하지 않고 여러 달 약정을 요구한 업체를 12시간 안에 후보에서 제외했고, 업체는 협상할 기회조차 얻지 못함1년 치를 선납한 핵심…",
+    "score": 0,
+    "published_at": "2026-12-28T00:40:03+00:00",
+    "ai_summary": "AI 에이전트가 B2B 구매 과정에서 제품을 탐색하고 검증하는 역할을 맡게 됩니다.\n에이전트는 예산이 있어도 연간 계약에 서명할 권한이 없어 월 단위 요금제가 대세가 될 전망입니다.\n실제 데이터로 시험해 빠르게 검증하지 못하는 서비스는 구매 후보에서 제외될 수 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39829",
+    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "url": "https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/",
+    "discussion_url": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "구글이 2026년 한 해 동안 소개한 AI 활용 팁과 프롬프트 70가지를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리Chrome에서는 반복해서 쓰는 프롬프트를 Skills에 저장해 여러 탭에 적용하고, Sheets에서는 웹에서 조사한 자료로 최대 3,000개 셀을 한 번에 채우고 셀별로 출처 확인 가능Gemini 앱에서는 대화와 파일, 프로젝트별 지침을 노트북에 모으고, Agent에 일정 정리와 메일 초안 작성을 맡긴 뒤 같은 대화에서 다른 질문도 가능개발자는 Antigravity의 /swarm으로 큰 변경을 여러 에이전트에 나눠 맡기…",
+    "score": 0,
+    "published_at": "2026-12-28T00:30:03+00:00",
+    "ai_summary": "구글이 문서 작성, 코딩 등 9개 주제로 분류한 2026년 AI 활용 팁과 프롬프트 70가지를 소개합니다.\nChrome의 Skills와 Sheets의 웹 조사 기능, Gemini 앱의 노트북 및 에이전트 활용법을 다룹니다.\n개발자는 Antigravity의 /swarm 기능을 통해 큰 변경을 여러 에이전트에 나눠 맡길 수 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39828",
+    "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+    "url": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "인스타/틱톡/유튜브/X/쓰레드/링크드인/레딧 등 10개 이상의 플랫폼에서 영상이나 이미지 게시물 링크를 가져와 자신의 제품이나 주제에 맞게 재구성하는 도구참고 영상의 화면 구성, 전개 방식, 편집 리듬과 움직임을 분석하고 새로운 인물이나 제품, 소재를 적용해 영상을 제작이미지 게시물은 원본의 레이아웃을 참고해 자신의 문구와 이미지로 여러 장의 카드뉴스나 캐러셀을 만들 수 있음게시물의 각 요소를 코드로 표현해 결과물과 함께 계속 수정할 수 있는 프로젝트를 제공 AI 에이전트와 대화를 이어가며 수정하거나 내장 편…",
+    "score": 0,
+    "published_at": "2026-12-28T00:20:02+00:00",
+    "ai_summary": "SNS 게시물 링크를 분석하여 내 제품에 맞는 영상과 카드뉴스로 재구성해주는 AI 에이전트 스킬입니다.\n참고 콘텐츠의 구성과 전개 방식을 분석해 새로운 인물이나 소재를 적용한 결과물을 만듭니다.\n결과물을 코드로 표현하여 AI와 대화하며 지속해서 수정할 수 있는 프로젝트를 제공합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39825",
+    "title": "Rust의 LLM 기여 정책은 제대로 작동하지 않는다",
+    "url": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Rust 프로젝트가 LLM으로 작성한 코드를 제출할 때 미리 리뷰어를 구하도록 한 건 기존 관행을 명문화하는 데 그쳤다는 비판사전 협의 없이 올라온 변경은 무시되거나 거절되지만, 기여자를 돌려보내기 아쉽거나 변경이 중요하다고 판단하면 제출 후에 리뷰를 자청하는 사람도 있음정기적으로 리뷰를 맡는 사람 대부분은 직접 LLM을 즐겨 쓰더라도 LLM이 기여 과정에 미치는 영향에는 부정적이라는 관찰프로젝트에서 가장 바쁜 구성원 4명에게 정책 논의를 맡기고 만장일치를 요구한 탓에 결정뿐 아니라 논의 자체도 정체됐다는 지적…",
+    "score": 0,
+    "published_at": "2026-12-28T00:07:58+00:00",
+    "ai_summary": "Rust 프로젝트의 LLM 코드 기여 정책이 사전 협의 문화 정착에 한계를 드러내고 있다는 비판입니다.\nLLM으로 작성된 코드 제출 시 리뷰어를 미리 구하도록 했으나 실효성에 의문이 제기됩니다.\n핵심 기여자들 간의 만장일치 요구로 인해 정책 논의와 결정 과정 자체가 정체되었다는 지적입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39824",
+    "title": "“Goodbye, World!” 템스강에서 열린 코딩 장례식",
+    "url": "https://news.hada.io/topic?id=39824&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39824&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "템스강에 모인 개발자들이 떠나보낸 건 코딩이 아니라 한때 자신들의 것이라 믿었던 미래였음새 언어를 배울 때마다 Hello, World!로 시작을 기념하는 개발자들에게도 일의 끝을 함께 기리는 의식은 드묾참석자들은 과거의 자신에게 바치는 추도사를 읽고, 코드와 문서를 인쇄한 쌀종이가 강물에 녹아 사라지는 모습을 지켜봄코딩은 사라지지 않더라도 프로젝트가 끝나고 공동체가 흩어지면 개발자로서의 정체성은 한순간에 사라질 수 있음장례식은 살아 있는 사람을 위한 의식인 만큼, 프로젝트가 실패하거나 애용하던 서비스가 문을…",
+    "score": 0,
+    "published_at": "2026-12-28T00:04:58+00:00",
+    "ai_summary": "템스강에서 개발자들이 모여 프로젝트와 과거의 정체성을 떠나보내는 상징적인 장례식을 치렀습니다.\n새 언어를 배울 때 쓰는 'Hello, World!'와 대비되는 일의 끝을 기념하는 의식입니다.\n프로젝트가 끝나고 공동체가 흩어질 때 개발자로서 겪는 정체성 상실의 아픔을 다룹니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39823",
+    "title": "Anarlog - 회의 봇 없이 녹음부터 요약까지 내 컴퓨터에서 처리하는 오픈소스 AI 노트",
+    "url": "https://www.granola.ai/",
+    "discussion_url": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Granola의 오픈소스 대안으로, 화상 회의에 봇을 초대할 필요 없이 컴퓨터에서 직접 오디오를 캡처해 회의 내용을 기록음성 인식과 회의록 요약에 사용하는 AI 모델을 각각 선택할 수 있어, 두 작업 모두 자신의 컴퓨터에서 처리하거나 외부 API와 조합 가능회의 중 직접 작성한 메모와 녹취록을 바탕으로 AI가 제목과 요약을 생성하고, 회의 내용에 대해 질문할 수 있음한국어 UI 제공, 애플 실리콘 맥에서는 Apple Speech로 한국어, 영어, 일본어 등 10개 언어 중 하나를 선택해 실시간 받아쓰기 가능내장 Whisper로 녹음이 끝난 뒤…",
+    "score": 0,
+    "published_at": "2026-12-28T00:00:04+00:00",
+    "ai_summary": "회의 봇 없이 로컬에서 오디오를 캡처하여 녹음부터 요약까지 처리하는 오픈소스 AI 노트입니다.\n음성 인식과 요약에 사용할 AI 모델을 선택할 수 있으며 한국어 UI와 실시간 받아쓰기를 지원합니다.\n회의록을 바탕으로 AI가 요약을 생성하고 내용에 대해 직접 질문할 수도 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39821",
+    "title": "AI가 바꾼 1인 개발의 미래 - 10년간 100만 달러를 벌고도 인디 해킹을 떠나는 이유",
+    "url": "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "10년간 소프트웨어를 팔아 100만 달러 넘게 벌었지만, 한때 연 30만 달러를 넘던 개인 프로젝트 수입이 2026년에는 약 6만 5천 달러로 감소AI가 코드를 대신 작성하면서 웹 앱 개발용 코드베이스를 판매하는 SaaS Pegasus의 연 매출은 2년 전 정점 대비 80% 감소AI로 제품을 만드는 데는 몇 시간이면 충분하지만, AI가 쏟아내는 홍보물 사이에서 고객의 관심을 얻기는 오히려 더 어려워짐꾸준히 성장하는 사업을 만드는 대신 AI가 해당 시장을 없애기 전에 유행을 좇아 최대한 벌어들이는 방식으로 바뀐 인디 해킹에 흥미를 잃음오히…",
+    "score": 0,
+    "published_at": "2026-12-27T22:37:42+00:00",
+    "ai_summary": "AI의 등장으로 코드 작성과 제품 개발이 쉬워지면서 1인 개발자의 수익과 인디 해킹 생태계가 타격을 입고 있습니다.\nAI가 쏟아내는 콘텐츠 속에서 고객의 관심을 끄는 것이 어려워졌으며, 지속 가능한 사업보다 유행을 좇는 방식으로 변하고 있습니다.\n결과적으로 오랜 기간 인디 해킹을 해온 개발자들이 회의감을 느끼고 떠나는 현상이 나타나고 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career",
+      "Other"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39819",
+    "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+    "url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "코딩 에이전트에서 read, write, edit를 제거하고 Bash만으로 파일을 다루게 해도 GPT와 Claude 모델 4개가 동일한 과제 120회를 모두 통과함전용 도구를 함께 제공했을 때와 성공률은 같았으며, Bash만 사용하면 모델별 평균 입력 토큰이 20~38% 감소네 가지 도구를 모두 제공한 120회 실험에서 파일을 읽는 read 도구는 단 한 번도 호출되지 않음실제 ytimesy 에이전트 구성에서 GPT-6.3 Astra는 Bash만 사용하자 입력 토큰 59%, 소요 시간 53%, 비용 46% 감소개발자 본인의 Claude Code 사용 기록에서도 Opus 5.6은 코드 수정에 e…",
+    "score": 0,
+    "published_at": "2026-12-27T21:53:30+00:00",
+    "ai_summary": "코딩 에이전트에서 별도의 파일 작업 도구 없이 Bash만 사용해도 기존과 동일한 과제 성공률을 기록했습니다.\nBash만 사용할 경우 모델별 평균 입력 토큰이 20~38% 감소하고, 비용과 소요 시간도 크게 줄어드는 효과가 있었습니다.\n실제 개발 환경에서도 에이전트가 파일 수정 및 관리에 Bash를 활용하는 것이 더 효율적임을 보여줍니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39817",
+    "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
+    "url": "https://www.unige.ch/medias/en/2025/detecter-le-cancer-colorectal-grace-aux-bacteries-intestinales",
+    "discussion_url": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "제네바대 연구팀이 개발한 머신러닝 모델은 대변 속 세균 정보만으로 대장암 환자의 90%를 식별함같은 종에 속한 세균도 암 발생에 미치는 영향이 다를 수 있어, 종과 균주의 중간 단계인 아종(subspecies) 단위로 분석함연구팀이 비교 기준으로 제시한 대장내시경의 암 검출률은 94%이며, 보도자료에는 암이 없는 사람의 위양성률이 제시되지 않음연구팀은 대변 검사를 1차 선별에 쓰고 양성이 나오면 대장내시경으로 암 여부를 확인하는 방식을 구상 중암의 진행 단계와 병변 유형에 따라 얼마나 잘 검출하는지 확인하기 위해 제네…",
+    "score": 0,
+    "published_at": "2026-12-27T21:47:30+00:00",
+    "ai_summary": "제네바대 연구팀이 대변 속 세균의 아종 단위를 분석해 대장암 환자의 90%를 식별하는 머신러닝 모델을 개발했습니다.\n기존 대장내시경 검사(검출률 94%)를 보완하는 1차 선별 검사로서의 활용 가능성이 제기됩니다.\n암의 진행 단계나 위양성률 등 추가적인 검증이 필요한 상태입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39815",
+    "title": "인텔, 480GB 메모리를 지원하는 공랭식 AI 추론 GPU D270 성능 공개",
+    "url": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "인텔이 최대 480GB LPDDR5X 메모리와 350W 전력 한도를 갖춘 AI 추론 전용 GPU D270의 초기 성능을 공개표준 PCIe 카드와 공랭식 설계를 채택해 기존 데이터센터에 설치할 수 있으며, PyTorch와 vLLM, SGLang 등 기존 오픈소스 프레임워크를 지원인텔 자체 시험에서 160GiB 메모리를 탑재한 D270 시제품 한 장으로 Qwen4-35B-A3B를 실행해 동시 요청 합산 초당 2,000토큰 이상을 생성대화형 추론에서는 출력 토큰당 평균 지연 시간을 8ms 미만으로 유지하면서 합산 초당 1,000토큰에 근접KV 캐시를 MXFP4로 양자화해 같은 메모리에 B…",
+    "score": 0,
+    "published_at": "2026-12-27T21:41:30+00:00",
+    "ai_summary": "인텔이 최대 480GB LPDDR5X 메모리와 공랭식 설계를 갖춘 AI 추론 전용 GPU D270의 성능을 공개했습니다.\nPyTorch, vLLM, SGLang 등 기존 오픈소스 AI 프레임워크를 지원하여 데이터센터 적용이 용이합니다.\n대규모 언어 모델 실행 시 뛰어난 토큰 생성 속도와 낮은 지연 시간을 보여줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51080048",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080048",
+    "summary": "",
+    "score": 127,
+    "published_at": "2026-12-28T00:56:44+00:00",
+    "ai_summary": "리눅스가 설치된 M4 Max 환경에서 최대 2.8배 향상된 배터리 수명을 제공한다는 내용의 기사입니다.\n애플 실리콘 하드웨어에서 리눅스 운영체제 구동 시 전력 효율성이 크게 개선되었음을 보여줍니다.\n개발 및 모바일 워크스테이션 환경에서 리눅스 사용자의 편의성과 효율이 높아질 수 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51079983",
+    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "url": "https://status.ansible.community",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079983",
+    "summary": "",
+    "score": 55,
+    "published_at": "2026-12-28T00:46:43+00:00",
+    "ai_summary": "앤서블 갤러리(Ansible Galaxy)가 24시간 이상 다운되었으며 아직 복구 일정이 정해지지 않았습니다.\n앤서블 롤과 컬렉션을 공유하는 핵심 플랫폼이 중단되면서 관련 자동화 파이프라인에 차질이 생겼습니다.\n데브옵스 엔지니어들과 인프라 관리자들의 주의와 대체 방안 마련이 요구됩니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Tool",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51080871",
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+    "url": "https://news.ycombinator.com/item?id=51080871",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080871",
+    "summary": "",
+    "score": 26,
+    "published_at": "2026-12-28T02:37:09+00:00",
+    "ai_summary": "Anthropic이 Hacker News에서 Claude의 종료 권한에 관한 게시물을 숨기려 했다는 논란이 제기되었습니다.\nAI 안전성과 기업의 투명성에 대한 개발자 커뮤니티의 관심이 집중되고 있습니다.\nAI 모델의 통제권과 윤리적 문제에 대한 논의를 다루고 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51075712",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51075712",
+    "summary": "",
+    "score": 473,
+    "published_at": "2026-12-27T16:51:00+00:00",
+    "ai_summary": "GPU를 활용하여 JSON 데이터를 고속으로 파싱하는 새로운 알고리즘 'JSON Huang'이 공개되었습니다.\n대용량 데이터를 처리하는 백엔드 및 시스템 성능 최적화에 기여할 수 있습니다.\nGPU 병렬 처리 능력을 비그래픽 작업에 응용하는 사례를 보여줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51079811",
+    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "url": "https://echo.ls/smb1-ace/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079811",
+    "summary": "",
+    "score": 22,
+    "published_at": "2026-12-28T00:21:13+00:00",
+    "ai_summary": "임의 코드 실행(ACE) 취약점을 이용해 슈퍼 마리오 브로스 게임 내에서 신경망을 구동하는 데 성공했습니다.\n저수준 프로그래밍과 에뮬레이터 내부 동작에 대한 깊이 있는 기술적 탐구입니다.\n해킹 및 시스템 분석 관점에서 흥미로운 실험적 성과를 다룹니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51072633",
+    "title": "New Collision Attacks on SHA-512",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "discussion_url": "https://news.ycombinator.com/item?id=51072633",
+    "summary": "",
+    "score": 557,
+    "published_at": "2026-12-27T11:10:56+00:00",
+    "ai_summary": "암호화 해시 함수인 SHA-512에 대한 새로운 충돌 공격(Collision Attack)이 발견되었습니다.\n보안 전문가들과 시스템 개발자들에게 암호화 알고리즘 안전성 검토의 중요성을 일깨워줍니다.\n현대 암호 체계의 취약점 분석과 관련된 핵심 보안 이슈입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51079836",
+    "title": "Open Source Is Broken",
+    "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079836",
+    "summary": "",
+    "score": 30,
+    "published_at": "2026-12-28T00:25:12+00:00",
+    "ai_summary": "현재 오픈소스 생태계가 직면한 구조적 문제점들을 다루고 있습니다.\n유지보수 부족, 번아웃, 지속가능성 및 수익화 모델의 한계를 지적합니다.\n개발자와 기업 간의 오픈소스 기여 및 지원 방식 변화의 필요성을 강조합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Career",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51072336",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51072336",
+    "summary": "",
+    "score": 465,
+    "published_at": "2026-12-27T10:13:54+00:00",
+    "ai_summary": "애플 실리콘 맥에서 Linux를 구동하기 위한 Asahi Linux의 최신 진척 상황입니다.\nLinux 7.4 커널 버전에서의 드라이버 지원 및 하드웨어 호환성 개선을 다룹니다.\nARM 기반 아키텍처에서의 리눅스 개발에 관심 있는 개발자에게 유용합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51042938",
+    "title": "Frequency Modulation Synthesis",
+    "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51042938",
+    "summary": "",
+    "score": 42,
+    "published_at": "2026-12-24T21:23:17+00:00",
+    "ai_summary": "주파수 변조(FM) 신시사이저의 원리와 오디오 신호 생성 방식을 설명합니다.\n디지털 오디오 처리 및 사운드 합성 프로그래밍의 기초가 됩니다.\n게임 개발이나 오디오 소프트웨어 엔지니어에게 관련이 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51076992",
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51076992",
+    "summary": "",
+    "score": 56,
+    "published_at": "2026-12-27T19:02:55+00:00",
+    "ai_summary": "MPEG-1, MPEG-2, MPEG-4 Visual 등 멀티미디어 압축 표준 특허에 대한 내용입니다.\n비디오 코덱의 역사와 기술적 표준화 과정을 다룹니다.\n웹 및 미디어 스트리밍 관련 프론트엔드/백엔드 개발자에게 유용한 지식입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51061178",
+    "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+    "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+    "discussion_url": "https://news.ycombinator.com/item?id=51061178",
+    "summary": "",
+    "score": 3,
+    "published_at": "2026-12-26T14:08:57+00:00",
+    "ai_summary": "무선 통신에서 전파 간섭 현상을 활용하여 데이터를 병렬 연산하는 기법을 설명합니다.\n네트워크 및 하드웨어 수준의 성능 개선과 관련이 있습니다.\n통신 및 임베디드 시스템 엔지니어에게 유용한 정보입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51065904",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51065904",
+    "summary": "",
+    "score": 600,
+    "published_at": "2026-12-26T20:01:22+00:00",
+    "ai_summary": "임의의 모양 내부에 겹치지 않는 절차적 플로럴 패턴을 채워넣는 알고리즘을 다룹니다.\n그래픽스 프로그래밍과 절차적 생성(Procedural Generation) 기법을 설명합니다.\n프론트엔드 시각화나 그래픽스 개발자에게 유용한 알고리즘입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51038586",
+    "title": "Untitled Parquet Joke",
+    "url": "https://blog.leiysky.dev/untitled-parquet-joke/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51038586",
+    "summary": "",
+    "score": 7,
+    "published_at": "2026-12-24T15:10:29+00:00",
+    "ai_summary": "Apache Parquet 데이터 형식과 관련된 개발자 커뮤니티의 유머를 다룹니다.\n빅데이터 생태계에서 흔히 쓰이는 포맷을 소재로 합니다.\n데이터 엔지니어들이 공감할 수 있는 내용입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Database",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51079145",
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079145",
+    "summary": "",
+    "score": 12,
+    "published_at": "2026-12-27T22:55:25+00:00",
+    "ai_summary": "단일 GB10 하드웨어에서 DeepSeek 모델의 최신 버전을 추론할 때의 최적화 기법을 다룹니다.\nLLM 추론 속도 향상과 하드웨어 리소스 효율성에 초점을 맞춥니다.\nAI/ML 엔지니어와 MLOps 전문가에게 매우 실용적인 정보입니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51035710",
+    "title": "I spent 4 days trying to fake a human mouse",
+    "url": "https://sylvestre.dev/blog/human-mouse-movement",
+    "discussion_url": "https://news.ycombinator.com/item?id=51035710",
+    "summary": "",
+    "score": 356,
+    "published_at": "2026-12-24T10:27:21+00:00",
+    "ai_summary": "사람처럼 움직이는 마우스 커서 동작을 가짜로 구현하기 위해 4일간 시도한 경험을 공유합니다.\n봇 탐지 회피, 베이지안 움직임 모델링 등 다양한 기법을 탐구합니다.\n보안, 자동화 봇 제작, 프론트엔드 이벤트 처리에 관심 있는 개발자에게 유익합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51036693",
+    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "discussion_url": "https://news.ycombinator.com/item?id=51036693",
+    "summary": "",
+    "score": 130,
+    "published_at": "2026-12-24T12:27:54+00:00",
+    "ai_summary": "플로피 디스크 크기에 들어갈 정도로 극도로 최적화된 WebRTC 기반 데스크톱 스트리밍 도구입니다.\nTailscale을 활용하여 가볍고 효율적인 원격 제어 기능을 구현했습니다.\n네트워킹과 저수준 최적화에 관심 있는 개발자에게 유용한 프로젝트입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Backend"
+    ]
+  }
+]
