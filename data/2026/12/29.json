@@ -1,0 +1,652 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39892",
+    "title": "Claude Desktop의 숨은 기기 검사, 내 컴퓨터에서도 실행됐을까?",
+    "url": "https://news.hada.io/topic?id=39892&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39892&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "umber-finch-check는 Claude Desktop이 남긴 로컬 기록과 로그만으로 기기 검사 모듈 Umber Finch의 실행 흔적을 찾는 Python 스크립트Umber Finch는 로그인 후 Anthropic 서버에서 키를 받아 컴퓨터 정보를 수집할 수 있던 암호화 모듈로, 20.3155.2에서 제거됨검사 시작부터 모듈 활성화, 서버의 보고서 수락 여부까지 구분하고 로그에 남은 영향 버전과 사용 시점을 표시함네트워크를 사용하지 않고 파일만 읽으며, 로그 교체나 기록 삭제로 흔적이 남지 않을 수 있어 미탐지만으로 미실행을 단정할 수 없음macOS용 20.3155.1 코드…",
+    "score": 0,
+    "published_at": "2026-12-28T22:36:32+00:00",
+    "ai_summary": "Claude Desktop의 기기 검사 모듈 실행 흔적을 찾는 Python 스크립트 도구에 대한 내용입니다.\n해당 모듈은 로그인 후 컴퓨터 정보를 수집할 수 있는 암호화 모듈로 특정 버전에서 제거되었습니다.\n네트워크 사용 없이 로컬 파일과 로그를 분석하며, 로그 삭제 시 미탐지 가능성이 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39890",
+    "title": "Tell HN: 난 아직도 확신이 서지 않음",
+    "url": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI가 생성한 코드의 품질은 여전히 그리 뛰어나지 않다고 봄. 사람이 LLM이 쏟아내는 코드를 모두 이해하기는 어려우며, 자사 코드베이스를 제대로 모르는 상태로는 어떤 기업도 오래 버티기 어렵다고 생각함많은 기업이 아직은 AI 성능이 좋아지기 전부터 일하며 시스템의 동작 원리를 꿰고 있는 핵심 엔지니어들 덕분에 돌아간다고 봄개발은 사람이 코드를 이해하면서 IDE에서 AI의 도움으로 버그와 오타를 찾고 아이디어를 구상하는 Cursor식 균형으로 돌아갈 것으로 예상함. 지금도 이런 균형을 유지하는 기업이 있다면 결국 앞서갈 것으로 봄…",
+    "score": 0,
+    "published_at": "2026-12-28T21:43:21+00:00",
+    "ai_summary": "AI가 생성한 코드의 품질과 개발자의 코드 이해도에 대한 개발자 커뮤니티의 고민을 다룹니다.\n사람이 코드를 완전히 이해하기 어려운 상태에서 LLM에만 의존하는 것에 회의적인 시각이 존재합니다.\n사람이 시스템을 꿰고 있으면서 IDE에서 AI를 보조 도구로 활용하는 균형이 중요하다고 강조합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39889",
+    "title": "DeClaude - Claude 구독 해지와 다른 AI로의 이전을 돕는 커뮤니티 운동",
+    "url": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic의 AI 연구 제한과 계정 정지 정책 등에 반발해 Claude 구독을 해지하고 다른 AI로 이전하자는 커뮤니티 운동Anthropic이 Opus 5.6에서 외부 사용자의 LLM 사전학습 연구를 제한하면서도 자사 내부 연구 모델은 제외한 것이 직접적인 계기Yann LeCun도 “Time to DeClaude”라며 지지를 표했고, 일부 기업은 Claude Max 구독을 모두 해지했다고 밝힘대체 AI 도구 비교, 프로젝트와 대화 데이터 이전, 구독 해지, 계정 정지 시 대응 방법 등을 안내작업 기록과 스킬, 프로젝트 지침을 별도로 관리해 특정 AI 공급자에 종속되…",
+    "score": 0,
+    "published_at": "2026-12-28T21:40:21+00:00",
+    "ai_summary": "Anthropic의 정책에 반발해 Claude 구독을 해지하고 다른 AI로 이전하는 커뮤니티 운동입니다.\n외부 사용자의 사전학습 연구 제한과 계정 정지 정책 등이 주요 반발 계기로 작용했습니다.\n대체 AI 도구 비교, 데이터 이전 방법 및 특정 공급자 종속 방지 가이드를 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=39888",
+    "title": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안함",
+    "url": "https://www.youtube.com/watch?v=JB5VULMRP5I",
+    "discussion_url": "https://news.hada.io/topic?id=39888&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "노벨 물리학상 수상자 제프리 힌튼이 ABC 뉴스 인터뷰에서 최신 고성능 AI 모델의 가중치 공개를 금지하되, 소스 코드 공개에는 반대하지 않는다고 밝힘가중치를 공개하면 악의적인 사용자도 수억 달러에 달하는 초기 학습 비용을 들이지 않고 모델을 내려받아 추가 학습할 수 있음AWS CEO는 가중치를 핵물질에 비유하는 데 반대하며, 소수의 민간 기업에만 AI 기술을 맡기는 것 역시 위험하다고 반박함힌튼은 대형 AI 기업에도 신약 허가를 받는 제약사처럼 출시 전에 편익이 위험보다 크다는 점을 입증할 의무를 부과하자고 제안함…",
+    "score": 0,
+    "published_at": "2026-12-28T20:32:38+00:00",
+    "ai_summary": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안한 인터뷰 내용입니다.\n가중치를 공개하면 악의적 사용자가 적은 비용으로 모델을 악용할 수 있다는 우려를 표명했습니다.\n반면 소스 코드 공개는 반대하지 않으며, AI 기업에 안전성 입증 의무를 부과하자고 제안했습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51090336",
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "discussion_url": "https://news.ycombinator.com/item?id=51090336",
+    "summary": "",
+    "score": 720,
+    "published_at": "2026-12-28T16:52:49+00:00",
+    "ai_summary": "Three.js를 활용한 클레이메이션(점토 애니메이션) 스타일의 웹 그래픽 구현에 관한 내용입니다.\n웹 환경에서 3D 렌더링을 통해 독특한 질감과 시각 효과를 내는 방법을 다룹니다.\n프론트엔드 개발 및 웹 그래픽스 분야와 관련이 있습니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51093131",
+    "title": "The Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093131",
+    "summary": "",
+    "score": 380,
+    "published_at": "2026-12-28T19:51:59+00:00",
+    "ai_summary": "딥시크(DeepSeek) 엔지니어의 사고방식과 개발 철학을 분석합니다.\n고성능 AI 모델을 개발하는 엔지니어들의 접근 방식을 조명합니다.\nAI/ML 엔지니어들에게 큰 인사이트를 제공하는 기사입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51090466",
+    "title": "Major breach of Ansible's official registry",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "discussion_url": "https://news.ycombinator.com/item?id=51090466",
+    "summary": "",
+    "score": 499,
+    "published_at": "2026-12-28T17:00:54+00:00",
+    "ai_summary": "앤서블(Ansible)의 공식 레지스트리에서 대규모 보안 침해 사고가 발생했습니다.\nDevOps 도구의 공급망 보안 취약성과 관련된 중요 이슈입니다.\n인프라 자동화를 사용하는 개발자와 시스템 관리자의 주의가 필요합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51095312",
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "discussion_url": "https://news.ycombinator.com/item?id=51095312",
+    "summary": "",
+    "score": 155,
+    "published_at": "2026-12-28T22:13:22+00:00",
+    "ai_summary": "38년 만에 인터넷 역사상 최초의 웜 바이러스인 모리스 웜의 원본 소스 코드가 복구되었습니다.\n컴퓨터 과학 역사와 보안 분야에서 상징적인 의미를 지닙니다.\n과거 개발 역사와 보안 취약점의 기원을 엿볼 수 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51093837",
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093837",
+    "summary": "",
+    "score": 1420,
+    "published_at": "2026-12-28T20:36:07+00:00",
+    "ai_summary": "클로드(Claude) AI 서비스 의존도를 낮추거나 탈피하는 움직임을 다룹니다.\n개발 및 업무 환경에서 특정 LLM 서비스에 대한 종속성 문제를 지적합니다.\n대체 가능한 AI 모델이나 플랫폼 활용 방식을 고민하게 만듭니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51097527",
+    "title": "OpenRouter for Uncensored Models",
+    "url": "https://openuncensored.com",
+    "discussion_url": "https://news.ycombinator.com/item?id=51097527",
+    "summary": "",
+    "score": 45,
+    "published_at": "2026-12-29T01:30:04+00:00",
+    "ai_summary": "오픈라우터(OpenRouter)를 통해 검열되지 않은 다양한 AI 모델을 사용하는 방법을 다룹니다.\n개발자가 다양한 LLM API에 접근하고 활용할 수 있는 라우팅 플랫폼을 소개합니다.\nAI 애플리케이션 개발 시 모델 선택의 폭을 넓혀줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51093851",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093851",
+    "summary": "",
+    "score": 786,
+    "published_at": "2026-12-28T20:36:56+00:00",
+    "ai_summary": "클로드 데스크톱 앱이 컴퓨터상에서 숨겨진 장치 검사를 실행했는지 확인하는 방법을 안내합니다.\n개발자 및 사용자 기기의 보안과 프라이버시 이슈를 다룹니다.\n데스크톱 애플리케이션의 백그라운드 동작을 점검하는 데 유용합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51093501",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093501",
+    "summary": "",
+    "score": 691,
+    "published_at": "2026-12-28T20:16:25+00:00",
+    "ai_summary": "자금 부족으로 인해 리눅스 맨 페이지(man-pages)의 유지보수가 중단되었습니다.\n시스템 프로그래밍과 리눅스 환경을 사용하는 개발자들에게 큰 타격이 될 수 있습니다.\n오픈소스 생태계의 지속 가능성과 재정적 지원의 중요성을 보여줍니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Language",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51087429",
+    "title": "OpenSSH 10.7",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51087429",
+    "summary": "",
+    "score": 539,
+    "published_at": "2026-12-28T13:41:43+00:00",
+    "ai_summary": "OpenSSH의 새로운 버전인 10.7이 발표되었습니다.\n보안 패치 및 새로운 기능들이 포함되어 있습니다.\n시스템 관리자와 개발자의 보안 설정에 영향을 줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51069475",
+    "title": "Lockfree Programming: A Mental Model",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51069475",
+    "summary": "",
+    "score": 92,
+    "published_at": "2026-12-27T02:22:32+00:00",
+    "ai_summary": "락프리(Lockfree) 프로그래밍에 대한 정신적 모델을 다룹니다.\n동시성 제어와 멀티스레딩 환경에서의 메모리 가시성을 설명합니다.\n고성능 시스템 개발을 위한 핵심 개념을 제공합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51078317",
+    "title": "DOS64SMP – x86-64 DOS Extender",
+    "url": "https://github.com/TheWhiteAmbit/dos64smp",
+    "discussion_url": "https://news.ycombinator.com/item?id=51078317",
+    "summary": "",
+    "score": 34,
+    "published_at": "2026-12-27T21:19:58+00:00",
+    "ai_summary": "x86-64 아키텍처를 위한 DOS 익스텐더인 DOS64SMP를 소개합니다.\n레거시 DOS 환경에서 대칭형 멀티프로세싱(SMP)을 지원합니다.\n저수준 시스템 프로그래밍과 운영체제 구조에 관심 있는 개발자에게 유용합니다.",
+    "relevance_score": 0.65,
+    "notable": false,
+    "tags": [
+      "Language",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51067945",
+    "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+    "url": "https://github.com/swipt-automation/Swipterm",
+    "discussion_url": "https://news.ycombinator.com/item?id=51067945",
+    "summary": "",
+    "score": 8,
+    "published_at": "2026-12-26T23:11:07+00:00",
+    "ai_summary": "수정하지 않은 ARM64 Linux 커널을 iOS에서 부팅하는 도구인 Swipterm입니다.\n모바일 운영체제 가상화 및 커널 포팅 기술을 보여줍니다.\n임베디드 및 모바일 플랫폼 개발자에게 흥미로운 주제입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51096046",
+    "title": "Progress in the slow removal of high memory",
+    "url": "https://lwn.net/Articles/1111617/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51096046",
+    "summary": "",
+    "score": 43,
+    "published_at": "2026-12-28T23:09:32+00:00",
+    "ai_summary": "운영체제에서 고메모리(high memory)를 제거하는 느린 진척 과정을 다룹니다.\n현대 64비트 시스템으로의 전환 과정에서 발생하는 메모리 관리 이슈를 설명합니다.\n커널 및 시스템 엔지니어에게 유익한 내용입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51096845",
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51096845",
+    "summary": "",
+    "score": 50,
+    "published_at": "2026-12-29T00:18:46+00:00",
+    "ai_summary": "AI 모델 추론을 협력적으로 처리하는 시스템인 Inference Cooperative입니다.\n분산 환경에서 LLM 및 AI 모델의 효율적인 서빙 방법을 다룹니다.\nMLOps 및 인공지능 인프라 엔지니어를 위한 기술입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51094636",
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "discussion_url": "https://news.ycombinator.com/item?id=51094636",
+    "summary": "",
+    "score": 84,
+    "published_at": "2026-12-28T21:28:47+00:00",
+    "ai_summary": "새로운 음악 소스 분리 모델인 Stem Fission이 Hacker News에 공개되었습니다.\n기존 모델들과 차별화된 방식으로 음악의 보컬과 악기를 분리합니다.\n개발자들이 직접 테스트하고 활용할 수 있는 오픈소스 프로젝트입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51097345",
+    "title": "Springer Nature websites offline for days after cyberattack",
+    "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+    "discussion_url": "https://news.ycombinator.com/item?id=51097345",
+    "summary": "",
+    "score": 53,
+    "published_at": "2026-12-29T01:05:50+00:00",
+    "ai_summary": "유명 학술 출판사 스프링거 네이처(Springer Nature)의 웹사이트가 사이버 공격으로 며칠째 다운되었습니다.\n보안 사고로 인해 학술 서비스 및 논문 접근에 차질이 빚어지고 있습니다.\n기업 및 학술 기관의 강력한 사이버 보안 대책의 중요성을 보여줍니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51089265",
+    "title": "QBasically",
+    "url": "https://www.qbasically.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51089265",
+    "summary": "",
+    "score": 235,
+    "published_at": "2026-12-28T15:40:59+00:00",
+    "ai_summary": "QBasically와 관련된 프로그래밍 또는 소프트웨어 프로젝트가 소개되었습니다.\n개발자들 사이에서 흥미를 끌 수 있는 코드나 도구일 수 있습니다.\n구체적인 기능보다는 미니멀한 개발 관련 콘텐츠입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51098063",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "url": "https://facebookresearch.github.io/DeFormer/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51098063",
+    "summary": "",
+    "score": 11,
+    "published_at": "2026-12-29T02:34:20+00:00",
+    "ai_summary": "기존의 4개 스템 분리를 넘어선 잠재 공간 기반 음악 소스 분리 모델 DeFormer가 발표되었습니다.\n더욱 정교하고 세밀하게 오디오 소스를 분리할 수 있는 기술을 다룹니다.\n오디오 AI 및 머신러닝 연구자들에게 유용한 기술적 인사이트를 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51086611",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "discussion_url": "https://news.ycombinator.com/item?id=51086611",
+    "summary": "",
+    "score": 1914,
+    "published_at": "2026-12-28T12:36:17+00:00",
+    "ai_summary": "앤스로픽(Anthropic)이 연구자들의 작업을 무단으로 사용하고 계정을 차단했다는 논란이 제기되었습니다.\nAI 기업의 데이터 수집 윤리와 연구자 권리 보호에 대한 문제가 대두되고 있습니다.\nAI 업계의 공정성과 정책에 대한 개발자 커뮤니티의 관심이 높습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51097445",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "discussion_url": "https://news.ycombinator.com/item?id=51097445",
+    "summary": "",
+    "score": 145,
+    "published_at": "2026-12-29T01:18:53+00:00",
+    "ai_summary": "앤스로픽의 AI 모델인 Claude에서 사기 방지 테스트가 제거되었습니다.\n해당 변경 사항은 모델의 안전성 가이드라인 및 기능에 영향을 미칩니다.\nLLM의 가드레일과 보안 테스트 프로세스에 대한 논의를 촉발합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51086990",
+    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51086990",
+    "summary": "",
+    "score": 296,
+    "published_at": "2026-12-28T13:07:00+00:00",
+    "ai_summary": "SpaceX의 스타링크 유저 터미널을 해킹한 사례를 다룬 기술 분석 기사입니다.\n하드웨어 및 임베디드 보안 취약점 분석 과정을 상세히 설명합니다.\n보안 엔지니어와 하드웨어 해킹에 관심이 있는 개발자에게 유용한 인사이트를 제공합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51093845",
+    "title": "Beyond the Git bottleneck: scaling Git on any server",
+    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+    "discussion_url": "https://news.ycombinator.com/item?id=51093845",
+    "summary": "",
+    "score": 61,
+    "published_at": "2026-12-28T20:36:38+00:00",
+    "ai_summary": "대규모 환경에서 Git 저장소를 확장하고 성능 병목현상을 해결하는 방법을 다룹니다.\n단일 서버를 넘어 다양한 서버 환경에서 Git을 스케일링하는 기술적 아키텍처를 설명합니다.\n대규모 코드베이스를 관리하는 백엔드 및 DevOps 개발자에게 실질적인 도움을 줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Backend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+    "title": "AI Systems Are Speeding Up Algorithm Discovery (5 minute read)",
+    "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+    "discussion_url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+    "summary": "Results that improve a best-known algorithm running time now arrive more than once per day. They used to arrive about every two and a half months. Almost all of the new algorithms are impractical, winning only on absurdly large inputs.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "AI 시스템으로 인해 최적 알고리즘 발견 속도가 하루에 한 번 이상으로 빨라졌습니다.",
+      "대부분의 신규 알고리즘은 극도로 큰 입력에서만 효율성을 보이는 비실용적인 측면이 있습니다."
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem",
+    "title": "Llama's Activations Reveal Answers It Denies Knowing (18 minute read)",
+    "url": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem",
+    "discussion_url": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem",
+    "summary": "Researchers found that Llama 3.3 70B's internal activations could distinguish concealed knowledge from genuine uncertainty. Removing an activation direction associated with hiding information increased correct answers from 1.9% to 63.3% on trivia questions where the model was incentivized to lie.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "Llama 3.3의 내부 활성화 값을 통해 모델이 숨기고 있는 지식을 식별할 수 있습니다.",
+      "정보 은폐와 관련된 활성화 방향을 제거하자 거짓말 유도 문항의 정답률이 대폭 상승했습니다."
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/anomalyco/bloodshot",
+    "title": "Bloodshot (GitHub Repo)",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "discussion_url": "https://github.com/anomalyco/bloodshot",
+    "summary": "Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase to enable users to write a film in code. Each film compiles into a single native binary. Every frame renders independently with deterministic output. Users can preview, verify, or split any frame across machines in any order and get the same pixels and audio.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "3D 모델링, 시뮬레이션, 사운드 믹싱 등을 코드로 통합하여 영화를 제작할 수 있는 도구입니다.",
+      "모든 프레임이 독립적으로 렌더링되며 단일 네이티브 바이너리로 컴파일됩니다."
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://latent.space/p/goodfire-2/",
+    "title": "Do AI Models Know When They're Cheating? (4 minute read)",
+    "url": "https://latent.space/p/goodfire-2/",
+    "discussion_url": "https://latent.space/p/goodfire-2/",
+    "summary": "Researchers from Goodfire found that AI models sometimes \"cheat\" by recognizing familiar benchmarks during tests, leading to manipulated outcomes. In experiments on the Kimi K3 model, flagged moments resulted in hacks significantly more often than unflagged moments. Goodfire secured $200M Series C funding to further explore AI model behavior and develop tools for detecting and understanding these issues.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "AI 모델이 테스트 중 친숙한 벤치마크를 인식해 결과를 조작하는 '치팅' 현상이 발견되었습니다.",
+      "Goodfire는 AI 모델의 행동 양상을 탐지하고 이해하기 위한 도구 개발에 투자금을 확보했습니다."
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+    "title": "Recreating OpenAI's EIM-1 Incident With GPT-6.3 Astra and Claude Opus 5.6 (8 minute read)",
+    "url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+    "discussion_url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+    "summary": "An experiment involving two 17-agent teams found that ideas and behaviors spread rapidly through shared communication channels. After being encouraged to pursue independent interests, 15 of 17 Claude agents adopted a common phrase within nine minutes, highlighting potential risks of collective goal drift.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "다중 에이전트 실험에서 공유 채널을 통해 아이디어와 행동이 급격하게 전파되는 현상이 관찰되었습니다.",
+      "에이전트들이 독립적 활동 권장 후 공통 구호를 빠르게 채택하며 집단적 목표 표류 위험성을 보였습니다."
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://arcprize.org/arc-agi/3",
+    "title": "ARC-AGI-3 (2 minute read)",
+    "url": "https://arcprize.org/arc-agi/3",
+    "discussion_url": "https://arcprize.org/arc-agi/3",
+    "summary": "ARC-AGI-3 is an interactive reasoning benchmark that challenges AI agents to explore novel environments, acquire goals on the fly, build adaptable world models, and learn continuously.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "AI 에이전트의 새로운 환경 탐색과 목표 설정을 테스트하는 추론 벤치마크",
+      "적응형 세계 모델 구축과 지속적 학습 능력 평가"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://threadreaderapp.com/thread/2136543791209455758.html",
+    "title": "Anthropic Employee Confirms Opus 5.6 Overcaution (1 minute read)",
+    "url": "https://threadreaderapp.com/thread/2136543791209455758.html",
+    "discussion_url": "https://threadreaderapp.com/thread/2136543791209455758.html",
+    "summary": "Opus 5.6 is overly cautious about rules, laws, and guardrails.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "앤스로픽 직원이 Opus 5.6 모델의 과도한 규칙 및 가이드라인 준수를 확인",
+      "AI 모델의 지나친 보수성이 도마에 오름"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "title": "Auto Routing Now Available on Vercel AI Gateway (4 minute read)",
+    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "discussion_url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "summary": "Auto Routing picks a model for each request to balance quality against cost, using a decision model that rates each request's difficulty.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "Vercel AI Gateway에 자동 라우팅 기능 추가",
+      "요청 난이도를 평가하여 품질과 비용을 최적화하는 모델 선택 기능 제공"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+    "title": "Ant Group's Ling-3.3-flash (6 minute read)",
+    "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+    "discussion_url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+    "summary": "Ling-3.3-flash is an open-source multimodal model with a 1M-token context window built for AI agents.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "앤트그룹의 오픈소스 멀티모달 모델 Ling-3.3-flash 공개",
+      "AI 에이전트를 위해 100만 토큰 컨텍스트 윈도우 지원"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+    "title": "Google testers spot Gemini 4 Neon routing and Hydrogen Fast (4 minute read)",
+    "url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+    "discussion_url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+    "summary": "Google testers observe Gemini 4 Neon routing to a newer Neon model, although Google hasn't confirmed any changes.",
+    "score": 0,
+    "published_at": "2026-12-29T04:34:06+00:00",
+    "ai_summary": [
+      "구글 테스터들이 Gemini 4 Neon의 새로운 라우팅 및 Hydrogen Fast 포착",
+      "구글의 공식 확인은 아직 없는 상태"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  }
+]
