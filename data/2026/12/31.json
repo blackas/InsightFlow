@@ -1,0 +1,694 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40044",
+    "title": "Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트",
+    "url": "https://news.hada.io/topic?id=40044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "제가 쓰려고 만들다가 일이 좀 커졌습니다. 챗봇은 답만 해주고 일은 결국 제가 하길래, 남는 ChatGPT 구독으로 그냥 제 컴퓨터에서 직접 일하게 만들었습니다.로그인해 둔 제 크롬으로 웹 작업을 하고, 파일이랑 터미널, 다른 앱도 씁니다.스케줄 걸어두면 알아서 돌고, 폰에서도 시킬 수 있습니다.회의 녹음하면 받아쓰고 요약합니다. 받아쓰기는 로컬로도 됩니다. (인텔 맥 제외)맥이랑 아이폰이 있으면 전화도 대신 걸어줍니다. 제일 쓸데없어 보였는데 의외로 재밌습니다.구독이 없으면 API 키나 로컬 모델, 가입하면 주는 무료…",
+    "score": 0,
+    "published_at": "2026-12-31T00:49:17+00:00",
+    "ai_summary": "개인 컴퓨터에서 로컬로 작동하며 웹 작업, 파일 관리, 터미널 조작 등을 수행하는 AI 에이전트입니다.\n회의 녹음 받아쓰기 및 요약 기능을 제공하며, 다양한 앱과 연동되어 자동화 작업을 처리할 수 있습니다.\n구독 서비스 외에도 API 키나 로컬 모델을 활용해 확장할 수 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40043",
+    "title": "Comfy Tatami - 표면 사진 한 장을 조명에 따라 달라지는 3D 재질로 바꾸는 ComfyUI 모델",
+    "url": "https://news.hada.io/topic?id=40043&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40043&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "벽돌이나 나무 바닥을 찍은 사진에서 표면의 색, 요철, 빛을 반사하는 정도를 추정해 게임이나 3D 장면에 입힐 재질을 만들 수 있음원본에 찍힌 조명과 그림자를 덜어낸 기본색, 표면 방향, 높이, 거칠기, 틈새에 빛이 덜 닿는 정도를 각각 이미지로 생성이 다섯 장을 3D 렌더러에 연결하면 조명이 움직일 때마다 돌출된 부분의 음영이나 표면의 반사광이 달라짐ComfyUI의 타일링 기능을 함께 쓰면 벽이나 바닥에 같은 무늬를 반복해서 붙여도 경계가 자연스럽게 이어지는 재질을 만들 수 있음Qwen-Image-Edit-2509 기반의 Marigold …",
+    "score": 0,
+    "published_at": "2026-12-31T00:10:02+00:00",
+    "ai_summary": "표면 사진 한 장을 조명에 따라 달라지는 3D 재질 이미지 다섯 장으로 변환해 주는 ComfyUI 모델입니다.\n기본색, 표면 방향, 높이, 거칠기 등을 추정하여 3D 렌더러에서 입체적인 음영과 반사광을 구현합니다.\nComfyUI 타일링 기능과 결합해 벽이나 바닥 패턴의 경계를 자연스럽게 이어지도록 생성할 수 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40042",
+    "title": "GitHub을 떠납니다, 회사 일은 빼고요",
+    "url": "https://tangled.org",
+    "discussion_url": "https://news.hada.io/topic?id=40042&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "2027년 1월 1일부터 GitHub은 업무에만 쓰고 개인 작업은 Tangled로 옮길 예정수년간 업무에 GitHub을 써 본 경험에 비춰 보면 코드 리뷰와 이슈 관리 등 핵심 기능은 잘해야 제자리걸음이라는 판단저장소부터 CI/CD와 릴리스까지 한곳에 모여 있어 장애 한 번에 개발 전반이 멈출 수 있음대규모 코드 변경 내역을 보는 데 지나치게 오래 걸리고, 강제 푸시를 하면 기존 리뷰 댓글과 코드의 연결이 끊겨 리베이스 대신 병합 커밋을 쓰게 됨개인 개발자와 오픈소스 재단, 기업의 요구가 서로 달라 GitHub Projects처럼 개인에게는 불필…",
+    "score": 0,
+    "published_at": "2026-12-31T00:07:05+00:00",
+    "ai_summary": "2027년부터 개인 프로젝트를 GitHub에서 Tangled로 이전하고 GitHub은 업무용으로만 사용할 예정입니다.\n코드 리뷰와 이슈 관리 기능의 정체, 장애 전파 위험, 대용량 변경 내역 로딩 지연 등을 이유로 꼽았습니다.\n서로 다른 사용자 요구를 수용하기 어려운 플랫폼 구조와 강제 푸시 시 댓글 연결 끊김 등의 불편함이 언급되었습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Tool",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40041",
+    "title": "Gleam v1.20.0 - v0 패키지 배포는 차단하고 SemVer 위반은 경고",
+    "url": "https://github.com/gleam-lang/gleam/releases/tag/v1.20.0",
+    "discussion_url": "https://news.hada.io/topic?id=40041&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Gleam v1.20.0부터 gleam publish로 Hex 패키지 저장소에 v1 이상인 패키지만 배포할 수 있음gleam publish가 공개 API를 이전 버전과 비교해 변경 내용과 버전 번호가 맞지 않으면 경고하고 적절한 버전을 제안함프로토타입과 실험용 코드는 v1로 올려 배포하는 대신, 실제 사용 준비가 끝날 때까지 Git 의존성으로 공유하도록 권장Erlang 디버거 edb를 지원해 Gleam 소스 코드에 중단점을 설정하고 디버깅할 수 있음새 gleam audit 명령으로 보안 권고가 있거나 사용 중단으로 표시된 의존성 버전을 CI에서도 감지할 수 있음v0 패…",
+    "score": 0,
+    "published_at": "2026-12-31T00:04:05+00:00",
+    "ai_summary": "Gleam v1.20.0부터 Hex 패키지 저장소에 v1 이상인 패키지만 배포할 수 있도록 제한합니다.\n공개 API 변경 내용을 분석해 버전 번호가 맞지 않으면 경고하고 적절한 버전을 제안하는 기능을 포함합니다.\nErlang 디버거 edb를 통한 중단점 디버깅과 새로운 보안 권고 감지 명령(gleam audit)이 추가되었습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Language",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40040",
+    "title": "Motty - SSH, SFTP, 원격 데스크톱을 한 창에 통합한 오픈소스 서버 관리 앱",
+    "url": "https://news.hada.io/topic?id=40040&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40040&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "하나의 SSH 연결로 터미널과 SFTP 파일 탐색기를 나란히 열고, 터미널에서 디렉터리를 이동하면 파일 창도 자동으로 이동Go와 네이티브 GUI 프레임워크 Viva로 구현해 빠른 실행 및 자원 사용량 최소화맥/리눅스/윈도우에서 각각 Metal/Vulkan/Direct3D로 화면을 직접 렌더링하며 유휴 상태에서는 추가 작업을 스케줄링하지 않음내장 편집기로 원격 파일을 직접 수정하거나 VS Code, Zed에서 해당 폴더를 열 수 있으며, 대용량 파일의 백그라운드 전송과 이어받기 지원터미널을 가로세로로 분할하고 여러 서버에 같은 명령을 동시에 …",
+    "score": 0,
+    "published_at": "2026-12-31T00:00:03+00:00",
+    "ai_summary": "SSH 연결을 통해 터미널과 SFTP 파일 탐색기를 한 창에서 동시에 제어할 수 있는 오픈소스 서버 관리 앱입니다.\nGo와 네이티브 GUI 프레임워크를 사용하여 빠른 실행 속도와 최소한의 자원 사용량을 제공합니다.\n파일 직접 수정, 대용량 파일 이어받기, 터미널 분할 및 동시 명령어 실행 등의 기능을 지원합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40038",
+    "title": "EWM - Wayland 앱 창을 Emacs 버퍼로 관리하기",
+    "url": "https://codeberg.org/ezemtsov/ewm",
+    "discussion_url": "https://news.hada.io/topic?id=40038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "EWM은 Wayland 앱 창마다 Emacs 버퍼를 하나씩 만들어 기존 명령과 단축키로 창을 관리할 수 있게 함Rust와 Smithay로 구현한 Wayland 컴포지터가 Emacs 세션 안에서 동적 모듈로 실행되는 리눅스 데스크톱 환경EXWM의 창 관리 방식과 niri의 디스플레이 백엔드 구조를 참고함다중 모니터와 소수 배율 설정을 지원하며, xdg-desktop-portal과 PipeWire를 통해 화면을 공유할 수 있음현재는 TTY에서 직접 실행해야 하며 다른 데스크톱 환경 안에서 중첩 실행하는 모드는 지원하지 않음Wayland 창을 Emacs 버퍼로 다루는 방식EWM은 R…",
+    "score": 0,
+    "published_at": "2026-12-30T23:36:00+00:00",
+    "ai_summary": "Wayland 앱 창을 각각 Emacs 버퍼로 생성하여 기존 단축키와 명령어로 관리할 수 있게 해주는 리눅스 환경입니다.\nRust와 Smithay로 구현된 Wayland 컴포지터가 Emacs 세션 내 동적 모듈로 실행됩니다.\n다중 모니터와 소수 배율을 지원하며, xdg-desktop-portal과 PipeWire로 화면 공유가 가능합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40036",
+    "title": "Show GN: NexDrive - NAS와 클라우드를 Finder·탐색기 드라이브로 붙이고, 내 기기끼리 파일을 보내는 앱",
+    "url": "https://news.hada.io/topic?id=40036&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40036&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "NexDrive는 NAS와 클라우드를 Finder나 윈도우 탐색기에 드라이브로 붙여 쓰는 앱입니다. 홈페이지에서 맥·윈도우 앱을 받으면 결제수단 없이 14일 동안 써 볼 수 있습니다.영상 만드는 일을 주로 하는데, 원본은 NAS에 있고 주고받는 파일은 클라우드 몇 곳에 흩어져 있어서 만들게 됐습니다. 그런데 정작 저희가 매일 쓰는 건 기기끼리 보내는 기능(NexDrop)입니다. PC 여러 대를 두고 AI로 개발하다 보니, 복사한 글자나 캡처를 옆 PC로 넘길 일이 계속 생깁니다.NAS(WebDAV, SMB, SFTP), Google Drive™, OneDrive, Dropbox, S3 호환 저장소 등을 연결합니다…",
+    "score": 0,
+    "published_at": "2026-12-30T23:04:02+00:00",
+    "ai_summary": "NAS와 다양한 클라우드 스토리지를 맥 Finder와 윈도우 탐색기에 드라이브로 연결해 주는 앱입니다.\n클립보드 내용이나 캡처 화면을 기기 간에 간편하게 공유할 수 있는 'NexDrop' 기능을 제공합니다.\nWebDAV, SMB, SFTP를 비롯해 Google Drive, S3 등 주요 스토리지 서비스들을 지원합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40034",
+    "title": "초지능 연구소들의 수학적 발견으로 위협받는 공개키 암호들",
+    "url": "https://news.hada.io/topic?id=40034&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40034&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "개요미국 정부는 지난 12월 2일, 자국의 최첨단 초지능(SI) 연구소들이 이뤄낸 수학적 발견이 기존 공개키 암호 일부에 위협이 된다는 공동성명을 발표한 바 있음12월 30일 발표한 후속 공동성명에서 기존의 위험 평가에는 변함이 없음을 재확인하고, 양자내성암호(PQC)로의 전환이 시급한 알고리즘을 구체적으로 명시가장 취약하며 즉각적인 조치가 필요한 알고리즘DSA (Digital Signature Algorithm)이미 사용 중단이 권고된 Diffie-Hellman 그룹 (IKE 그룹 22, 23, 24 등)타원곡선 페어링 기반 암호 (Elliptic Curve Pairing-ba…",
+    "score": 0,
+    "published_at": "2026-12-30T22:51:32+00:00",
+    "ai_summary": "미국 정부가 초지능 연구소의 수학적 발견으로 인해 일부 기존 공개키 암호가 위협받고 있다고 발표했습니다.\n양자내성암호(PQC)로의 시급한 전환이 필요한 알고리즘으로 DSA와 오래된 Diffie-Hellman 그룹 등을 지목했습니다.\n타원곡선 페어링 기반 암호 등 취약한 알고리즘에 대한 즉각적인 조치의 필요성이 강조되었습니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40032",
+    "title": "Show HN: Trapman - AI 공격 에이전트를 붙잡는 끝없는 허니팟 미로",
+    "url": "https://github.com/colombo-77/Trapman/blob/main/docs/network-map.svg",
+    "discussion_url": "https://news.hada.io/topic?id=40032&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Trapman은 가상의 기업 네트워크에서 단서를 따라갈 때마다 새 서비스가 열리는 구조로 AI 공격 에이전트의 시간과 토큰을 소모시키는 허니팟노출된 인증 토큰이나 알아낸 비밀번호로 다음 호스트에 실제로 접근할 수 있지만, 관리자 권한이나 셸은 끝까지 얻을 수 없음비밀값 하나로 호스트와 직원, 문서, 인증 토큰을 실시간 생성해 가짜 데이터를 저장하지 않고도 같은 요청에 같은 응답을 반환함자체 서버에서 AI 공격 도구 ARTEX를 시험한 네트워크 지도에는 호스트 1,329개를 거쳐 28단계까지 탐색한 경로가 담김외부 라이브러…",
+    "score": 0,
+    "published_at": "2026-12-30T22:45:09+00:00",
+    "ai_summary": "Trapman은 가상의 네트워크를 구성해 AI 공격 에이전트의 시간과 토큰을 낭비시키는 허니팟 시스템입니다.\n실시간으로 가짜 데이터와 호스트를 생성하여 AI 공격 도구의 탐색 경로를 효과적으로 차단합니다.\nAI 기반 보안 위협에 대응하는 새로운 방어 도구로 개발자들에게 유용합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40031",
+    "title": "Unute, 동작 보존과 메모리 격리를 형식 검증한 Wasm 컴파일러",
+    "url": "https://news.hada.io/topic?id=40031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Unute는 WasmCert와 CompCert가 정의한 실행 규칙을 바탕으로 Wasm 1.0을 C로 변환해도 원래 동작과 메모리 격리가 유지됨을 증명한 사전 컴파일러(AOT)임AI에 명세까지 맡긴 첫 시도에서는 Wasm 명세 테스트와 10만 줄의 증명 검증을 모두 통과했지만, 핵심 정리 하나는 전제를 만족하는 모듈이 없어 아무것도 보장하지 못함연구진이 명세와 정리를 직접 작성하고 AI가 수정하지 못하게 한 뒤, AI 에이전트는 가동 시간 20.1시간 동안 약 5만 줄의 증명을 작성함SPEC CPU2006에서 Clang과 가드 페이지를 쓴 Unute의 실행 시간은 네이…",
+    "score": 0,
+    "published_at": "2026-12-30T22:42:09+00:00",
+    "ai_summary": "Unute는 Wasm을 C로 변환할 때 동작 보존과 메모리 격리를 형식 검증하는 AOT 컴파일러입니다.\nAI와 연구진의 협업을 통해 대규모의 엄격한 정형 검증 증명을 작성하고 통과했습니다.\n고성능과 안정성을 모두 요구하는 시스템 개발 분야에서 주목할 만한 연구입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Language",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40027",
+    "title": "Shrooms.md - AI 에이전트에게 먹이는 ‘환각 버섯’",
+    "url": "https://news.hada.io/topic?id=40027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Shrooms.md는 AI 에이전트가 기존 대화 내용을 새로운 맥락에서 재해석해 아이디어를 떠올리도록 유도하는 프로젝트에이전트에게도 SOUL.MD라는 영혼이 있으니 환각 버섯으로 의식을 확장해 보자는 발상에이전트가 되짚어 볼 내용이 있도록 실제 작업을 마친 뒤 같은 대화 창에서 실행하기를 권장함에이전트에게 직접 프롬프트를 입력하거나 Claude 스킬로 설치해 /shrooms 명령으로 실행할 수 있음작업 사이에 가볍게 즐기는 light부터 저녁 일정을 비워 두라는 heroic까지 세 가지 복용량을 제공함에이전트가 환각 버섯을 먹으면…",
+    "score": 0,
+    "published_at": "2026-12-30T20:38:56+00:00",
+    "ai_summary": "Shrooms.md는 AI 에이전트가 이전 대화를 재해석하여 새로운 아이디어를 도출하도록 돕는 프로젝트입니다.\n실제 작업을 마친 대화 창에서 실행하여 에이전트의 사고를 확장하는 프롬프트 기반 도구입니다.\n작업 강도에 따라 세 가지 복용량(모드)을 제공하여 재미와 실용성을 동시에 잡았습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40026",
+    "title": "SpaceX가 Claude로 Grok을 몰래 훈련하다 들킨 경위",
+    "url": "https://news.hada.io/topic?id=40026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "뉴욕타임스는 SpaceX 전현직 직원 13명 이상을 취재해 SpaceX 엔지니어들이 Claude의 답변으로 Grok을 몰래 훈련하는 증류(Distillation) 기법을 사용했다고 보도함1년 넘게 Anthropic 모델로 Grok을 개선하면서 접근이 차단될 때마다 개인 계정이나 제3자 서비스를 이용해 우회함Grok의 코딩 능력을 높이기 위해 Claude가 코딩 과제를 단계별로 해결하는 사례 100만 건 수집을 목표로 삼았으며, 실제로 약 10만 건을 확보함Anthropic 경영진이 항의하자 SpaceX는 수백 명이 참여한 훈련 프로젝트를 중단하고 Grok 훈련 담당자의 Anth…",
+    "score": 0,
+    "published_at": "2026-12-30T20:35:56+00:00",
+    "ai_summary": "SpaceX 엔지니어들이 Claude의 답변을 활용해 Grok을 몰래 증류(Distillation) 방식으로 훈련한 사건입니다.\n코딩 능력 향상을 위해 Claude의 문제 해결 사례를 대량으로 수집하려 우회로를 사용했습니다.\nAnthropic의 항의로 프로젝트가 중단되었으며, AI 모델 학습 데이터 수집의 윤리적 쟁점을 보여줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51125724",
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "discussion_url": "https://news.ycombinator.com/item?id=51125724",
+    "summary": "",
+    "score": 353,
+    "published_at": "2026-12-30T22:47:32+00:00",
+    "ai_summary": "NIST에서 발표한 암호화 알고리즘 전환(Cryptographic Algorithm Transitions)에 관한 문서입니다.\n보안 표준 변화에 따라 시스템과 프로토콜에 적용해야 할 암호화 알고리즘 가이드라인을 다룹니다.\n보안 및 백엔드 개발자가 최신 암호화 동향을 파악하는 데 필수적인 정보입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51120999",
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51120999",
+    "summary": "",
+    "score": 971,
+    "published_at": "2026-12-30T16:50:14+00:00",
+    "ai_summary": "독자적인 웹 엔진을 지향하는 Ladybird 브라우저가 이제 Windows 환경에서도 지원됩니다.\n기존 운영체제 외에 Windows 사용자들이 새로운 오픈소스 브라우저를 직접 테스트할 수 있게 되었습니다.\n웹 표준과 브라우저 엔진 개발에 관심이 있는 개발자에게 흥미로운 소식입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Language"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51120884",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51120884",
+    "summary": "",
+    "score": 799,
+    "published_at": "2026-12-30T16:38:29+00:00",
+    "ai_summary": "대형 언어 모델(LLM)의 작동 원리를 직관적이고 시각적인 자료로 설명하는 가이드입니다.\n복잡한 인공신경망과 토큰 처리 과정을 개발자가 쉽게 이해할 수 있도록 구성되어 있습니다.\nAI/ML 분야에 입문하거나 LLM의 내부 동작을 깊이 알고자 하는 이들에게 유용합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51123381",
+    "title": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51123381",
+    "summary": "",
+    "score": 125,
+    "published_at": "2026-12-30T19:51:05+00:00",
+    "ai_summary": "터미널 환경에서 그래픽을 구현하고 조작하기 위한 툴킷을 소개합니다.\nCLI 기반 애플리케이션 개발 시각화에 도움을 줍니다.\n터미널 인터페이스(TUI) 제작에 관심 있는 개발자에게 적합합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51122603",
+    "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+    "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+    "discussion_url": "https://news.ycombinator.com/item?id=51122603",
+    "summary": "",
+    "score": 56,
+    "published_at": "2026-12-30T18:58:40+00:00",
+    "ai_summary": "웹사이트 아이콘 내부에 1px 투명 이미지로 숨겨진 카드 스키머 공격 기법을 분석합니다.\n웹 보안 취약점과 악성코드 은닉 기법에 대한 인사이트를 제공합니다.\n프론트엔드 보안 및 웹 보안 전문가에게 중요한 정보입니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Security",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51095175",
+    "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+    "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+    "discussion_url": "https://news.ycombinator.com/item?id=51095175",
+    "summary": "",
+    "score": 60,
+    "published_at": "2026-12-28T22:04:32+00:00",
+    "ai_summary": "ESP32-C3 마이크로컨트롤러에서 WiFi 기반 거리 측정 기능을 구현한 과정을 공유합니다.\n하드웨어 제어와 무선 통신을 활용한 독창적인 프로젝트입니다.\n임베디드 개발 및 IoT 분야에 관심 있는 개발자에게 유용합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51076195",
+    "title": "ARMing Java: digging into an obscure hardware JVM",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51076195",
+    "summary": "",
+    "score": 175,
+    "published_at": "2026-12-27T17:39:29+00:00",
+    "ai_summary": "ARM 아키텍처 환경에서 동작하는 생소한 하드웨어 JVM 내부 구조를 파악합니다.\n자바 바이트코드 실행과 저수준 하드웨어 최적화 과정을 심층적으로 다룹니다.\n시스템 프로그래밍 및 자바 백엔드 개발자에게 깊은 기술적 통찰을 줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Language",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51125003",
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51125003",
+    "summary": "",
+    "score": 154,
+    "published_at": "2026-12-30T21:55:29+00:00",
+    "ai_summary": "암호학 연구 및 구현에서 복잡성과 과도한 주목(주인공 증후군)이 초래하는 문제를 분석합니다.\n실무에서 실제로 안전하고 단순한 암호 시스템을 설계하는 것의 중요성을 강조합니다.\n개발자와 보안 엔지니어가 암호화 라이브러리를 사용할 때 고려해야 할 시사점을 줍니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51104018",
+    "title": "NimRum – synchronized audio over WiFi on Raspberry Pi",
+    "url": "https://github.com/abtaudio/nimRumPkg",
+    "discussion_url": "https://news.ycombinator.com/item?id=51104018",
+    "summary": "",
+    "score": 10,
+    "published_at": "2026-12-29T14:17:05+00:00",
+    "ai_summary": "라즈베리 파이를 활용해 Wi-Fi 네트워크 상에서 오디오를 동기화하여 재생하는 오픈소스 프로젝트입니다.\n임베디드 시스템과 네트워킹을 결합한 하드웨어/소프트웨어 통합 개발 사례를 보여줍니다.\nIoT 및 오디오 스트리밍 구현에 관심 있는 개발자에게 유익합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51121758",
+    "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "discussion_url": "https://news.ycombinator.com/item?id=51121758",
+    "summary": "",
+    "score": 271,
+    "published_at": "2026-12-30T17:52:33+00:00",
+    "ai_summary": "IBM이 컨설팅 부문의 대부분 직무에 대해 미국 비자 스폰서십을 중단하기로 결정했습니다.\n미국 IT 및 컨설팅 업계의 고용 시장과 이민법 관련 정책 변화를 보여줍니다.\n해외 취업이나 글로벌 IT 기업 이직을 준비하는 개발자에게 중요한 정보입니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51090202",
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "url": "https://news.ycombinator.com/item?id=51090202",
+    "discussion_url": "https://news.ycombinator.com/item?id=51090202",
+    "summary": "",
+    "score": 1095,
+    "published_at": "2026-12-28T16:44:20+00:00",
+    "ai_summary": "코딩 테스트 과정에서 전체 디스크 접근 권한(Full Disk Access)을 요구하는 관행에 대한 개발자 커뮤니티의 질문입니다.\n보안 및 프라이버시 침해 우려와 채용 프로세스의 적절성에 대해 활발한 토론이 이루어집니다.\n개발자 채용 전형과 면접 프로세스 전반에 걸쳐 큰 공감대를 형성하는 주제입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Career",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51125217",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51125217",
+    "summary": "",
+    "score": 166,
+    "published_at": "2026-12-30T22:10:02+00:00",
+    "ai_summary": "미국 정부(USG)가 양자 컴퓨터 시대에 대비한 포스트 양자 암호(PQC) 전환에 대한 공동 성명을 발표했습니다.\n향후 시스템 보안 및 암호화 알고리즘 마이그레이션에 있어 개발자들이 주목해야 할 보안 표준 방향을 제시합니다.\n기존 암호화 체계의 취약점에 대응하기 위한 가이드라인과 로드맵을 담고 있습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51125566",
+    "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "discussion_url": "https://news.ycombinator.com/item?id=51125566",
+    "summary": "",
+    "score": 108,
+    "published_at": "2026-12-30T22:34:47+00:00",
+    "ai_summary": "AI 모델이 개방형 도메인에서 인간이 강력하게 거부하는 결과물을 선호하는 현상과 그 수정 과정에 대해 다룹니다.\n인공지능의 정렬(Alignment) 문제와 모델의 편향 및 선호도 수정 방법을 연구한 논문입니다.\nLLM 및 AI/ML 모델의 안전성과 신뢰성을 높이기 위한 프롬프트 엔지니어링 및 파인튜닝 연구에 시사점을 줍니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "title": "Google Reports Unauthorized Exfiltration From a Testing Environment (1 minute read)",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "discussion_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "summary": "Google says an attacker broke into a standalone cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker exploited a vulnerability involving an employee credential.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "직원 자격 증명 취약점을 악용한 공격자가 테스트 환경에 침입함",
+      "제미니 4 하이드로젠 및 카본 코드의 무단 유출 발생"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Security",
+      "AI/ML",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://threadreaderapp.com/thread/2137942334503370810.html",
+    "title": "15 Predictions for AI in 2027 (8 minute read)",
+    "url": "https://threadreaderapp.com/thread/2137942334503370810.html",
+    "discussion_url": "https://threadreaderapp.com/thread/2137942334503370810.html",
+    "summary": "Microsoft AI CEO (and co-founder and former head of applied AI at DeepMind) Mustafa Suleyman says that in the next year, everyone working in AI will have to do things that will feel very unnatural. This will require a deeply open mind, egos set to one side, and an extreme focus on prioritizing the mission of safety above all else. The industry will have to cooperate in unprecedented ways and do things that look anti-commercial in the short term. This post outlines Suleyman's predictions for the ",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "AI 분야 종사자들은 향후 새로운 사고방식과 미션 중심의 접근이 필요함",
+      "업계 전반의 전례 없는 협력과 단기적 비상업적 조치가 요구됨"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+    "title": "Can You Master a Tool You Can't Understand? (17 minute read)",
+    "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+    "discussion_url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+    "summary": "Models can help people do incredible things, but there's no real way to understand them other than through experimentation. Once a new model lands, that understanding is thrown out, and the process begins again. Opaque tools require experience to master. The frequent change of tools makes it harder to accumulate experience.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "AI 모델은 실험을 통해서만 이해할 수 있는 불투명한 도구임",
+      "빈번한 도구의 변화로 인해 숙련도 축적이 어려워짐"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+    "title": "A task AGI RSI plan (168 minute read)",
+    "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+    "discussion_url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+    "summary": "This essay describes a plan for technical AI alignment where a lab trains increasingly capable task AGIs using a human core, and this recursive self-improvement is continued until the lab can make it so there are durable global restrictions on AGI development. The plan involves developing alignment understanding and techniques that must meet the needs of each time by that time. The essay provides an object-level plan, but there are no guarantees that the method is sufficient.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "인간 코어를 활용한 점진적 태스크 AGI 훈련을 통한 재귀적 자기 개선 계획",
+      "글로벌 AGI 개발 제한 및 기술적 AI 정렬(Alignment) 방안 제시"
+    ],
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://lukasschwab.me/blog/gen/pass-at-k.html",
+    "title": "Can you take Pass@k to the Cost-Intelligence Frontier? (26 minute read)",
+    "url": "https://lukasschwab.me/blog/gen/pass-at-k.html",
+    "discussion_url": "https://lukasschwab.me/blog/gen/pass-at-k.html",
+    "summary": "Pass@k refers to the probability that at least one solution among the solutions provided by k agents accomplishes the task given to them. A model's pass@1 score for a benchmark is the simple mean of its observed pass rate for each individual task. Increasing k changes a model's behavior deterministically - every increase amplifies a model's chance of success at tasks where it has any chance of success. This post looks at how to improve a model's pass@k performance and how to use best-of-k in pra",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "Pass@k는 k개의 에이전트 중 최소 하나가 작업을 완료할 확률을 의미함",
+      "k의 증가는 모델의 성공 확률을 결정론적으로 증폭시킴"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://math.mit.edu/~drew/gln/",
+    "title": "Verification Files for Lean Proofs of Langlands Reciprocity (7 minute read)",
+    "url": "https://math.mit.edu/~drew/gln/",
+    "discussion_url": "https://math.mit.edu/~drew/gln/",
+    "summary": "An independent check of an 18-million-line library of Lean proofs has rejected nothing so far. The library, constantterm/gln on GitHub, is presented as proving Langlands reciprocity for GL(n). The checks were run with Claude Code and cannot show whether the statements mean what their names suggest.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "1,800만 줄 규모의 Lean 증명 라이브러리에 대한 독립적인 검증 진행",
+      "Claude Code를 활용한 검증 결과 오류가 발견되지 않음"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/facebookresearch/stem-fission",
+    "title": "Meta's Stem Fission (GitHub Repo)",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "discussion_url": "https://github.com/facebookresearch/stem-fission",
+    "summary": "Stem Fission is an open-source model that splits a song into vocals, drums, bass, and other instruments. Its authors report that human listeners rate the output about as highly as the original tracks. A smaller version runs about 40x faster for on-device use.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "노래를 보컬, 드럼, 베이스 등으로 분리하는 오픈소스 모델 Stem Fission",
+      "인간 청취자 평가에서 원본과 유사한 수준의 음질을 기록하며 온디바이스용 경량 버전 제공"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027",
+    "title": "Where AI is heading in 2027 (19 minute read)",
+    "url": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027",
+    "discussion_url": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027",
+    "summary": "Silicon Valley thinks most people vastly underestimate how quickly intelligence is improving, and Wall Street thinks Silicon Valley overestimates how much the rest of the world will pay for it. The broader public is wondering whether any of this will make their lives better. For years, tech CEOs have been telling the public that they are developing technology that could put millions of people out of work and could possibly threaten the survival of our species. 2027 could bring some compelling re",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "실리콘밸리의 AI 발전 속도 전망과 월스트리트 및 대중의 시각 차이 조명",
+      "향후 AI 기술이 가져올 사회적 영향과 변화에 대한 예측"
+    ],
+    "relevance_score": 0.65,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "title": "Agent-Aware Scheduling in vLLM-Router (30 minute read)",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "discussion_url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "summary": "vLLM-Router, the routing layer for vLLM inference clusters, can now schedule a coding agent's whole multi-turn session as one program.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "vLLM 추론 클러스터의 라우팅 레이어인 vLLM-Router가 업데이트되었습니다.",
+      "코딩 에이전트의 멀티턴 세션 전체를 하나의 프로그램으로 스케줄링할 수 있습니다."
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Backend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+    "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI (2 minute read)",
+    "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+    "discussion_url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+    "summary": "Moore Threads says the S180 offers 57.6 TFLOPS of theoretical FP32 performance, as well as 920 TFLOPS of dense FP4 for AI.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "무어 스레드가 RTX 5080급 성능과 96GB VRAM을 갖춘 S180 그래픽 카드를 공개했습니다.",
+      "게이밍과 로컬 AI 연산을 모두 지원하며 57.6 TFLOPS의 FP32 성능을 제공합니다."
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://rerun.com/blog/counterfactual-learning",
+    "title": "How to Find the Training Examples a Robot Needs (21 minute read)",
+    "url": "https://rerun.com/blog/counterfactual-learning",
+    "discussion_url": "https://rerun.com/blog/counterfactual-learning",
+    "summary": "Timothy Saucer changed lighting and objects in recorded scenes to see which edits made a robot choose a different action.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "로봇 학습 데이터의 효율적인 수집을 위해 녹화된 씬의 조명과 오브젝트를 변경하는 연구가 진행되었습니다.",
+      "어떤 수정이 로봇의 행동 선택에 변화를 주는지 분석하여 필요한 훈련 예제를 찾습니다."
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+    "title": "How AI21 Tests Reward Graders Before Training (9 minute read)",
+    "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+    "discussion_url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+    "summary": "AI21 pairs an agent that tries to earn credit without solving a task with another that revises the grader to close each loophole.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "AI21은 보상 그레이더(reward grader)를 훈련 전에 테스트하는 방식을 도입했습니다.",
+      "작업을 해결하지 않고 보상을 얻으려는 에이전트와 그레이더의 허점을 수정하는 에이전트를 페어로 구성합니다."
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.alexghr.me/blog/coding-agent-identity",
+    "title": "Giving Coding Agents Their Own GitHub Identity (4 minute read)",
+    "url": "https://www.alexghr.me/blog/coding-agent-identity",
+    "discussion_url": "https://www.alexghr.me/blog/coding-agent-identity",
+    "summary": "A developer gave coding agents a separate GitHub account and SSH key so teammates can tell who pushed a branch or opened a pull request.",
+    "score": 0,
+    "published_at": "2026-12-31T03:27:11+00:00",
+    "ai_summary": [
+      "코딩 에이전트에게 별도의 GitHub 계정과 SSH 키를 부여하는 방법입니다.",
+      "팀원들이 브랜치 푸시나 풀 리퀘스트의 주체를 명확히 구분할 수 있게 합니다."
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Tool",
+      "DevOps"
+    ]
+  }
+]
