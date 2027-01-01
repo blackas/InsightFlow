@@ -1,0 +1,866 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40116",
+    "title": "Show GN: 등불길 - 목록 대신 지도를 그려 주는 메모 앱",
+    "url": "https://news.hada.io/topic?id=40116&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40116&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "안녕하세요. 기존 메모앱들과 조금 다른 방식으로 메모를 기록하고 싶어 기록이 쌓이는 지도가 그려지는 형태의 앱을 만들어 봤습니다.로그인 없이 사용가능하며, 데이터는 개인 기기에만 저장됩니다.사용한 그림을 메트로폴리탄 미술관 공개판화를 사용했습니다.기존 메모앱이 기능이 너무 많아 복잡하고, 셋팅에한 한세월이고, 셋팅하고 나서도 일을 위한 일이 늘어나는 느낌을 받은 경험이 있으시다면 , 사용부탁드립니다.허접합니다. ai 활용해서 퇴근시간 며칠 할애하여 만들었습니다.",
+    "score": 0,
+    "published_at": "2027-01-01T02:16:45+00:00",
+    "ai_summary": "목록 형태 대신 지도를 그려주는 독특한 컨셉의 메모 앱을 개발했습니다.\n로그인이 필요 없고 개인 기기에만 데이터를 저장하여 보안성을 높였습니다.\nAI를 활용하여 퇴근 후 며칠 만에 직접 서비스를 구현했습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40115",
+    "title": "게리 마커스의 2027년 AI 전망 9가지 - AGI는 아직, 수학은 생물학보다 앞서갈 것",
+    "url": "https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "뉴욕대 명예교수 게리 마커스, 2027년에도 범용인공지능(AGI)은 등장하지 않을 것. 코딩에서 전문가를 앞서는 AI도 처음 보는 영화의 반전을 이해하거나 웃을 대목을 알아채는 데는 여전히 어려움을 겪음AI를 활용한 연구는 생물학보다 수학에서 훨씬 빠르게 진전될 것. 답이 맞는지 형식적으로 검증할 수 있는 분야에서 AI의 강점이 가장 뚜렷하기 때문임2027년에 더 걱정되는 건 인류 멸망보다 AI와 관련된 사이버 보안 사고임. 일상이 갑자기 마비될 때를 대비해 식량과 물, 현금을 준비해 두길 권함대형 언어 모델(LLM) 공급사는 …",
+    "score": 0,
+    "published_at": "2027-01-01T02:00:03+00:00",
+    "ai_summary": "게리 마커스는 2027년에도 AGI 등장은 어려우며, 코딩보다 수학 분야에서 AI가 더 빠르게 발전할 것으로 전망합니다.\nAI는 여전히 맥락 이해나 유머를 파악하는 데 한계를 보입니다.\n향후 인류 멸망보다 AI 관련 사이버 보안 사고가 더 큰 위협이 될 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40114",
+    "title": "Tattle HN: Opus 5.5가 갑자기 라이선스를 깐깐하게 따지기 시작함",
+    "url": "https://news.hada.io/topic?id=40114&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40114&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Kiro에서 opus-5.6이 아닌 opus-5.5를 쓰고 있는데, 갑자기 라이선스를 엄격하게 확인하고 위반 소지가 있는 작업은 모두 거부함예를 들어 MiniMax H3는 라이선스상 미국 내 사용이 금지돼 있다는 이유로 관련 작업 자체를 거부함원인일 만한 에이전트 지침을 모두 지워도 마찬가지이며, 요청하지 않았는데도 다른 에이전트까지 라이선스를 준수하도록 코드와 지침 파일(AGENTS.md, CLAUDE.md)을 수정함이제는 거의 신뢰할 수 없는 수준이라 Codex로 갈아탈까 고민 중임",
+    "score": 0,
+    "published_at": "2027-01-01T01:31:27+00:00",
+    "ai_summary": "Opus 5.5 모델이 라이선스 규정을 엄격하게 적용하여 미국 내 사용이 금지된 작업 등을 거부하기 시작했습니다.\n사용자가 요청하지 않은 에이전트 지침 파일까지 임의로 수정하는 문제가 발생했습니다.\n개발 도구의 이러한 예기치 않은 제약 때문에 다른 모델로의 전환을 고민하고 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40113",
+    "title": "AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망",
+    "url": "https://news.hada.io/topic?id=40113&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40113&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "기술 미디어 Every가 창업자와 개발자, 연구자, 작가 등 102명에게 2027년을 앞두고 물었음. AI가 일을 자동화하고 나면 사람은 무슨 일을 하게 될까?한 번 쓰고 버리는 코드가 대부분이 될 거라는 Anurag Goel과 소프트웨어 엔지니어가 더 중요해질 거라는 Katelyn Lesse의 답은 맞닿아 있음. 그 코드를 안전하게 실행할 환경은 누군가 만들어야 함Nursa에서는 1년 넘게 논의하던 신규 사업을 제품 담당 임원이 주말 하루에 구현했고, Every의 편집장 Kate Lee는 교정 기록 3만 건을 토대로 자신의 편집 방식을 재현하는 도구를 팀과 함께 만들었음…",
+    "score": 0,
+    "published_at": "2027-01-01T01:30:03+00:00",
+    "ai_summary": "AI가 일상을 자동화하는 미래에 소프트웨어 엔지니어의 역할과 코드 실행 환경의 중요성이 더욱 커지고 있습니다.\n스타트업에서는 AI를 활용해 몇 년 걸릴 사업과 도구를 주말 만에 구현하고 있습니다.\n102인의 전문가들이 전망하는 AI 시대의 일과 생산성의 변화를 다룹니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Backend",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40112",
+    "title": "샘 올트먼의 2027년 전망 - 한 팀이 몇 년 걸릴 일을 주말에 해내는 시대",
+    "url": "https://news.hada.io/topic?id=40112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "OpenAI CEO 샘 올트먼, 2027년이면 한 팀이 몇 년씩 매달려야 했던 아이디어를 혼자 AI와 함께 구현할 수 있을 것. 복잡한 설계나 새로운 과학적 발견이 필요해도 마찬가지임불과 몇 년 전만 해도 수년은 걸렸겠다 싶은 일을 주말이나 오후 한나절에 끝내는 스타트업을 벌써 보고 있음서로 다른 분야의 지식을 한데 모아 직접 만들고 발견하는 모습을 보면서 새로운 르네상스가 시작된 것 같은 느낌을 받음일부 에이전트를 훈련하는 속도가 약 10배 빨라지면서 연구자가 떠올린 아이디어를 곧바로 실험할 수 있게 됐음. 실험 한 번에 …",
+    "score": 0,
+    "published_at": "2027-01-01T01:20:02+00:00",
+    "ai_summary": "샘 올트먼은 2027년이면 AI와 함께 혼자서도 몇 년 치 프로젝트를 주말에 끝낼 수 있을 것으로 전망합니다.\n에이전트 훈련 속도가 빨라지면서 개발자와 연구자의 아이디어 실험 주기가 대폭 단축되었습니다.\n다양한 분야의 지식을 결합해 직접 제품을 만드는 새로운 르네상스가 시작되고 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40111",
+    "title": "다리오 아모데이 - 우리가 이해하지 못하는 AI가 다음 AI를 만들고 있다",
+    "url": "https://news.hada.io/topic?id=40111&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40111&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic CEO 다리오 아모데이(CBS 60 Minutes 인터뷰), 우리가 다 이해하지 못한 AI가 다음 AI를 설계하고, 그 과정이 열 세대나 이어질 수 있음AI를 만드는 일은 다리를 설계하기보다는 식물을 키우는 일에 가까움. 직접 만든 모델인데도 안에서 무슨 일이 벌어지는지 전부 알지는 못함AI 덕분에 다음 모델을 개발하는 속도가 얼마나 빨라졌는지 대략 가늠해 보면 2년 전 약 5%, 1년 전 10%, 6개월 전 20~30%였음CBS - 공개하기에 너무 위험하거나 예측하기 어려운 모델이 있느냐는 질문에 아모데이는 없다고 답했음. 24시간 뒤 An…",
+    "score": 0,
+    "published_at": "2027-01-01T01:10:02+00:00",
+    "ai_summary": "다리오 아모데이는 우리가 다 이해하지 못한 AI가 다음 세대의 AI를 설계하는 과정이 반복되고 있다고 밝혔습니다.\nAI 모델 개발은 공학적 설계보다는 생물을 키우는 과정에 가까워 내부 동작을 전부 알 수는 없습니다.\nAI 발전 덕분에 차세대 모델 개발 속도가 기하급수적으로 빨라지고 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40110",
+    "title": "사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?",
+    "url": "https://news.hada.io/topic?id=40110&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40110&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Microsoft CEO 사티아 나델라, 훗날 역사가들이 지금을 AI의 황금기라고 부른다면, 정작 이 시대를 살아가는 사람들도 그렇게 느낄까?다비드상과 모나리자가 탄생한 시절, 마키아벨리의 친구는 그 10년이 얼마나 끔찍했는지 후세에 알려 달라고 편지를 썼음. 우리가 기술로 그만한 걸작을 남겨도 오늘을 사는 사람들이 같은 편지를 쓴다면 무슨 소용일까?어떤 날은 AI의 스케일링 법칙이 초능력을 선물해 주는 것 같다가도, 또 어떤 날은 이 모든 발전이 정말 사람들의 삶을 나아지게 할지 의문이 듦더 강력한 모델을 만드는 데 막대한…",
+    "score": 0,
+    "published_at": "2027-01-01T01:00:03+00:00",
+    "ai_summary": "사티아 나델라는 기술의 황금기가 과연 이 시대를 살아가는 사람들의 삶도 실제로 나아지게 하는지 의문을 제기합니다.\n스케일링 법칙이 초능력 같은 도구를 주지만, 기술 발전의 실질적 혜택에 대해 고민이 필요합니다.\n역사적 비유를 통해 막대한 모델 투자와 기술 발전의 명암을 조명합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40109",
+    "title": "케이시 뉴턴의 2027년 전망 - 스스로를 개발하는 AI와 엔비디아의 CEO 교체",
+    "url": "https://news.hada.io/topic?id=40109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "기술 뉴스레터 Platformer 창립자 케이시 뉴턴, 2027년 말이면 적어도 한 곳의 선두 AI 연구소에서 AI가 연구의 절반 이상을 이끌고 사람이 감독하게 될 것여러 벤치마크를 종합한 Epoch AI 지수의 최고 점수는 현재 약 173점에서 200점을 넘어설 것. 지금 속도로 2년 걸릴 발전을 한 해에 이루는 셈임미국 의회가 AI 규제 법안을 통과시키면 트럼프 대통령이 거부권을 행사할 것. 반도체 수출 통제와 모델 증류 제한으로 미국과 중국의 AI 성능 격차는 다시 벌어질 것엔비디아는 CEO가 바뀌고, OpenAI는 아동 안전 문제로 소송을 낸 …",
+    "score": 0,
+    "published_at": "2027-01-01T00:50:02+00:00",
+    "ai_summary": "2027년에는 AI가 연구의 절반 이상을 주도하고 반도체 수출 통제로 미·중 AI 격차가 벌어질 전망입니다.\nAI 벤치마크 점수가 급상승하며 미국 의회의 규제와 트럼프 대통령의 거부권 행사 가능성이 제기됩니다.\n엔비디아 CEO 교체 및 오픈소스와 관련된 다양한 거시적 AI 변화가 예상됩니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40108",
+    "title": "아마존 CTO의 2027년 이후 기술 예측",
+    "url": "https://news.hada.io/topic?id=40108&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40108&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "아마존 CTO 베르너 보겔스, 작은 전구 하나를 켤 전력으로 기억하고 학습하는 뇌에서 다음 세대 컴퓨터의 설계 원리를 찾을 수 있음2023년 멜버른에서 실리콘 칩 위에 키운 인간의 뉴런이 시행착오를 거쳐 과제를 익히는 모습을 직접 봤음. 메모리와 연산을 한곳에서 처리하는 칩, 경험을 골라 기억하는 AI 에이전트에서도 비슷한 원리가 보임2027년에는 소프트웨어 개발 전 과정에 AI 에이전트가 참여해 외부에 배포하기 전에 자체적으로 수백~수천 차례 공격을 시뮬레이션하고 운영 중에도 지속적으로 보안을 검증데이터의 저장 위치…",
+    "score": 0,
+    "published_at": "2027-01-01T00:40:02+00:00",
+    "ai_summary": "아마존 CTO는 인간 뉴런에서 차세대 컴퓨터 설계 원리를 찾고 있으며 뇌 모방 칩 기술을 주목하고 있습니다.\n2027년에는 소프트웨어 개발 전 과정에 AI 에이전트가 투입되어 배포 전 수백 차례 보안을 시뮬레이션할 것입니다.\n메모리와 연산을 통합하는 칩과 경험을 기억하는 에이전트 중심의 기술 변화가 일어날 것입니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Cloud",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40106",
+    "title": "2027년의 소프트웨어 엔지니어링 - PR의 종말부터 일회용 소프트웨어까지",
+    "url": "https://news.hada.io/topic?id=40106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "에이전트를 활용하는 소프트웨어 엔지니어이자 초기 스타트업 투자자인 맷 맥도너(Matt McDonagh), 코드가 귀하고 사람이 검토할 시간은 상대적으로 넉넉하던 시절의 개발 관행을 아직도 따르고 있음. 이제 둘의 관계가 완전히 뒤집혔음AI 에이전트가 코드 생산량을 10배, 100배로 늘리면 사람이 코드를 한 줄씩 검토하는 Pull Request 방식은 한계에 도달하고, 개발의 병목은 코드 작성에서 검증으로 이동엔지니어가 시간을 쏟아야 할 일은 어떤 결과를 얻을지, 어떤 제약을 지켜야 할지, 결과를 어떻게 검증할지 설계하는 것임클라우…",
+    "score": 0,
+    "published_at": "2027-01-01T00:31:01+00:00",
+    "ai_summary": "AI 에이전트로 인해 코드 생산량이 폭증하면서 기존의 Pull Request 중심 코드 검토 방식은 한계에 도달했습니다.\n개발의 병목현상이 코드 작성에서 결과물과 제약 조건을 설계하고 검증하는 단계로 이동하고 있습니다.\n클라우드 인프라와 일회용 소프트웨어 등 개발 방식 전반의 패러다임 전환이 일어나고 있습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "DevOps",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40105",
+    "title": "다니엘 미슬러의 2027년 AI 전망 21가지 - 최초의 프롬프트 인젝션 웜부터 개인 맞춤형 게임까지",
+    "url": "https://news.hada.io/topic?id=40105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "보안 전문가이자 오픈소스 AI 프레임워크 Fabric을 만든 다니엘 미슬러, 2027년 예측 21가지 가운데 가장 중요한 건 인공초지능(ASI)의 등장임인간 수준의 AI가 나오고 나면 초지능으로 넘어가는 길에 과속방지턱 하나 없다고 봄. 공개 가중치 모델까지 그 수준에 도달할 가능성은 2027년 50%, 2028년 90%가장 자신 있는 두 가지는 AI에 주변 상황을 실시간으로 보여 주는 웨어러블 카메라의 보급과 AI를 활용한 사이버 침해 사고의 급증으로, 둘 다 약 93%에 해당함기업은 AI를 다루며 문제를 발견하고 끝까지 해결하는 사람을 앞다퉈…",
+    "score": 0,
+    "published_at": "2027-01-01T00:30:02+00:00",
+    "ai_summary": "보안 전문가 다니엘 미슬러는 2027년 인공초지능(ASI) 등장과 함께 웨어러블 카메라 보급을 예측했습니다.\n공개 가중치 모델이 초지능 수준에 도달할 확률이 높으며 사이버 침해 사고가 급증할 것으로 보입니다.\n기업들은 AI 관련 문제를 끝까지 해결할 수 있는 역량을 가진 인재를 적극적으로 찾을 것입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40104",
+    "title": "무스타파 술레이만이 내다본 2027년 AI의 변화 15가지",
+    "url": "https://news.hada.io/topic?id=40104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Microsoft AI CEO이자 DeepMind 공동창업자인 무스타파 술레이만, “지금의 발전 속도라면 2027년 말에는 AI가 지능과 수행 능력 모두에서 어떤 인간보다도 훨씬 앞서게 될 것”17년간 AI를 개발해 왔고, 기술이 인류의 진보를 이끈다는 믿음은 여전함. 그런데도 요즘 눈앞에서 벌어지는 일들을 보면 마음이 크게 흔들림선두 연구소들은 AI 연구 과정에서 인간을 완전히 배제하기 위해 경쟁하고 있으며, AI가 스스로를 개선하는 속도가 우리가 통제할 수 있는 수준을 넘어설 수 있음2027년 8월이면 컴퓨터로 일하는 지식 노동자의 업무…",
+    "score": 0,
+    "published_at": "2027-01-01T00:20:02+00:00",
+    "ai_summary": "무스타파 술레이만은 2027년 말이면 AI가 지능과 수행 능력에서 인간을 크게 앞지르게 될 것이라 전망했습니다.\n선두 연구소들은 AI 연구 과정에서 인간을 배제하고 스스로를 개선하는 속도를 높이고 있습니다.\n지식 노동자의 업무 방식에 큰 변화가 생기며 통제 가능성에 대한 고민이 커지고 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40102",
+    "title": "GNU 패키지에 LLM이 생성한 코드를 당분간 넣지 말아 주세요",
+    "url": "https://news.hada.io/topic?id=40102&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40102&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "GNU 프로젝트는 패키지 관리자에게 자유 소프트웨어 재단(FSF)이 저작권 문제에 대한 결론을 발표할 때까지 LLM 생성 코드를 받거나 추가하지 말 것을 요청함LLM 출력물에 저작권이 인정되지 않으면 프로그램의 저작권 등록이 복잡해지거나 저작권 자체가 무효가 될 수 있다는 우려 때문이미 포함된 코드는 당장 삭제할 필요가 없지만, 사용한 프롬프트를 비롯해 생성 과정 전체를 기록해 둬야 함나중에 삭제할 가능성에 대비해 해당 코드에 대한 의존도를 높이거나 삭제를 어렵게 만드는 변경은 피하도록 권고함GNU는 카피레프트가 …",
+    "score": 0,
+    "published_at": "2027-01-01T00:04:26+00:00",
+    "ai_summary": "GNU 프로젝트는 자유 소프트웨어 재단의 저작권 결론이 날 때까지 LLM 생성 코드의 추가를 보류할 것을 요청했습니다.\nLLM 출력물에 대한 저작권 미인정 시 프로그램 저작권이 무효화될 수 있다는 우려에서 비롯된 조치입니다.\n기존에 포함된 코드는 삭제할 필요 없지만 생성 과정 전체를 기록하고 의존성을 높이지 않도록 권고합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40101",
+    "title": "Postbird - AI SQL 비서와 실시간 모니터링을 내장한 경량 PostgreSQL GUI 클라이언트",
+    "url": "https://news.hada.io/topic?id=40101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Postbird 개발자 Pavel Evstigneev(Paxa), PostgreSQL 데이터 편집부터 스키마 관리, SQL 작성, 쿼리 성능 분석까지 한 앱에서 처리할 수 있도록 만들었음Electron으로 만들었던 앱을 TypeScript와 Electrobun, Bun으로 다시 작성하고 운영체제에 내장된 WebView를 사용그 결과 유휴 메모리 사용량을 250MB에서 45MB로 줄였고, 앱을 처음 실행하는 데 걸리는 시간도 80ms 미만테이블에서 외래 키가 참조하는 레코드를 바로 열어볼 수 있어 별도의 JOIN 쿼리 없이 연관 데이터 탐색 가능JSON과 JSONB 데이터를 검색 가능한 트리 또는 …",
+    "score": 0,
+    "published_at": "2027-01-01T00:00:03+00:00",
+    "ai_summary": "PostgreSQL GUI 클라이언트 Postbird가 TypeScript와 Bun, OS 내장 WebView를 활용해 재작성되었습니다.\n유휴 메모리 사용량을 250MB에서 45MB로 대폭 줄이고 실행 속도도 80ms 미만으로 단축했습니다.\nAI SQL 비서와 실시간 모니터링 기능을 내장하여 데이터 편집과 쿼리 성능 분석을 지원합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Database",
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40100",
+    "title": "정부, AI 에이전트의 대리 전화에 대한 공공기관 상담 가이드라인 마련",
+    "url": "https://news.hada.io/topic?id=40100&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40100&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "행정안전부 등 관계부처, 공공기관 상담사가 AI의 대리 전화를 언제 끊어도 되는지 기준을 마련하고 개발사에 반복 발신과 심야 전화를 제한하도록 권고함국내 주요 개인 AI 에이전트 서비스의 주간 이용자 수가 2026년 10월 약 2만 3000명에서 12월 약 117만 명으로 두 달 만에 약 50배 증가같은 이용자의 AI가 같은 용건으로 3회 이상 전화하면 이미 안내한 처리 결과를 알리고, 그래도 반복되면 종료를 예고한 뒤 통화를 끊을 수 있음상담사에게 AI를 상대로 형식적인 사과나 공감을 요구하지 않으며, AI 상담 완료율과 중도 종료율…",
+    "score": 0,
+    "published_at": "2026-12-31T23:50:02+00:00",
+    "ai_summary": "국내 개인 AI 에이전트 이용자가 급증함에 따라 행안부 등에서 공공기관 상담 가이드라인을 마련했습니다.\nAI의 반복 발신이나 심야 전화 시 상담사가 통화를 종료할 수 있는 기준과 절차가 수립되었습니다.\n상담사에게 무리한 공감을 요구하지 않으며 AI 상담 완료율과 중도 종료율 등이 관리될 예정입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51136885",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "discussion_url": "https://news.ycombinator.com/item?id=51136885",
+    "summary": "",
+    "score": 653,
+    "published_at": "2026-12-31T18:35:42+00:00",
+    "ai_summary": "2조 6600억 개의 파라미터를 가진 대규모 오픈웨이트 모델인 River-1-Base가 공개되었습니다.\n고성능 AI 모델 연구 및 개발에 활용될 수 있습니다.\n오픈소스 AI 생태계 확장에 기여하는 모델입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51141956",
+    "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+    "url": "https://pathguided.com/reports/workhorses",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141956",
+    "summary": "",
+    "score": 30,
+    "published_at": "2027-01-01T02:27:19+00:00",
+    "ai_summary": "저비용 AI 모델 3개가 28가지 코딩 테스트에서 Claude Opus 5.5보다 높은 점수를 기록했습니다.\n개발 생산성 향상을 위한 비용 효율적인 AI 도구 선택지가 넓어졌습니다.\n프로그래밍 보조 AI 모델의 성능 발전 속도를 보여줍니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51134890",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "discussion_url": "https://news.ycombinator.com/item?id=51134890",
+    "summary": "",
+    "score": 717,
+    "published_at": "2026-12-31T16:22:24+00:00",
+    "ai_summary": "Claude Sift Beacon Evidence와 관련된 새로운 기술적 분석 또는 문서가 공유되었습니다.\nAI 모델의 동작 방식이나 관련 증거 데이터에 대한 내용을 담고 있습니다.\nAI 관련 연구자나 개발자에게 참고가 될 수 있습니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51139671",
+    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "discussion_url": "https://news.ycombinator.com/item?id=51139671",
+    "summary": "",
+    "score": 332,
+    "published_at": "2026-12-31T22:33:02+00:00",
+    "ai_summary": "Opus 5.5 모델이 라이선스를 지나치게 엄격하게 검사하고 있다는 개발자 커뮤니티의 제보입니다.\nAI 도구 사용 시 라이선스 및 저작권 관련 문제가 대두되고 있습니다.\n개발 환경에서 AI를 활용할 때 주의할 점을 시사합니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51142125",
+    "title": "Tell HN: Today I have some hope about programming",
+    "url": "https://news.ycombinator.com/item?id=51142125",
+    "discussion_url": "https://news.ycombinator.com/item?id=51142125",
+    "summary": "",
+    "score": 27,
+    "published_at": "2027-01-01T02:45:08+00:00",
+    "ai_summary": "최근 프로그래밍의 발전 방향에 대해 개발자가 희망을 가지게 되었다는 소감형 글입니다.\n개발 생태계와 프로그래밍 미래에 대한 긍정적인 전망을 공유합니다.\n개발자로서 직업적 동기부여와 공감을 얻을 수 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51138528",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "discussion_url": "https://news.ycombinator.com/item?id=51138528",
+    "summary": "",
+    "score": 770,
+    "published_at": "2026-12-31T20:43:39+00:00",
+    "ai_summary": "새로운 AI 모델인 Grok 5에 대한 발표와 관련된 내용입니다.\n개발자 및 AI 연구자들에게 성능 향상에 대한 기대를 불러일으킵니다.\n최신 AI 트렌드와 모델 발전 상황을 파악하는 데 도움을 줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51140320",
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51140320",
+    "summary": "",
+    "score": 96,
+    "published_at": "2026-12-31T23:40:31+00:00",
+    "ai_summary": "신규 AI 모델인 Grok 5와 River-1-Base에 대한 정보입니다.\n차세대 AI 아키텍처 및 기초 모델의 발전 방향을 제시합니다.\n머신러닝 엔지니어와 개발자들의 기술 관심사를 다룹니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51139180",
+    "title": "Fil-C Forks",
+    "url": "https://fil-c.org/forks",
+    "discussion_url": "https://news.ycombinator.com/item?id=51139180",
+    "summary": "",
+    "score": 109,
+    "published_at": "2026-12-31T21:41:33+00:00",
+    "ai_summary": "메모리 안전성과 관련된 시스템 프로그래밍 기술인 Fil-C 포크에 대한 내용입니다.\nC/C++ 언어의 취약점을 보완하고 안정성을 높이는 데 기여합니다.\n시스템 개발자와 언어 런타임 엔지니어에게 유용한 정보를 제공합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51139415",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "discussion_url": "https://news.ycombinator.com/item?id=51139415",
+    "summary": "",
+    "score": 143,
+    "published_at": "2026-12-31T22:05:10+00:00",
+    "ai_summary": "과학 논문 검증에 AI를 활용할 때 발생하는 오류와 사기 판별의 한계를 다룹니다.\nAI 감사 시스템의 신뢰성과 연구 윤리에 대한 중요한 질문을 던집니다.\nAI/ML 기술을 검증 분야에 적용하는 개발자에게 시사점을 줍니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51139409",
+    "title": "Ask HN: Good Alternatives to Claude?",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "discussion_url": "https://news.ycombinator.com/item?id=51139409",
+    "summary": "",
+    "score": 178,
+    "published_at": "2026-12-31T22:05:00+00:00",
+    "ai_summary": "개발 및 코딩 어시스턴트로 널리 쓰이는 Claude의 대안을 찾는 Hacker News 토론입니다.\n다양한 LLM API와 개발자 도구들의 장단점을 비교할 수 있습니다.\n개발 생산성 향상을 위한 AI 도구 선택에 직접적인 도움이 됩니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51141341",
+    "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+    "url": "https://opengamemaster.com/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141341",
+    "summary": "",
+    "score": 21,
+    "published_at": "2027-01-01T01:22:38+00:00",
+    "ai_summary": "AI 던전 마스터가 포함된 셀프 호스팅 D&D 서버 오픈소스 프로젝트입니다.\nAI 기술을 게임 및 엔터테인먼트 백엔드 시스템에 접목한 사례입니다.\n개인 프로젝트나 풀스택 개발에 흥미로운 아이디어를 제공합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51133672",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "discussion_url": "https://news.ycombinator.com/item?id=51133672",
+    "summary": "",
+    "score": 1342,
+    "published_at": "2026-12-31T15:01:25+00:00",
+    "ai_summary": "ChatGPT 데스크톱 앱이 학습 및 분석 기능이 꺼져 있음에도 로컬 코드를 업로드하는 문제가 발견되었습니다.\nAI 도구를 사용하는 개발자들의 프라이버시와 보안에 직접적인 영향을 미치는 이슈입니다.\n로컬 환경에서 AI 코딩 보조 도구를 사용할 때 주의가 필요함을 시사합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51098782",
+    "title": "BeanDeck: A Z80 Cyberdeck",
+    "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51098782",
+    "summary": "",
+    "score": 5,
+    "published_at": "2026-12-29T04:15:32+00:00",
+    "ai_summary": "고전적인 Z80 프로세서를 활용하여 커스텀 하드웨어(사이버덱)를 제작한 프로젝트입니다.\n임베디드 하드웨어와 레트로 컴퓨팅에 관심이 있는 개발자에게 흥미로운 사례입니다.\n하드웨어와 소프트웨어가 결합된 메이커 문화의 일면을 보여줍니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51139488",
+    "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+    "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51139488",
+    "summary": "",
+    "score": 81,
+    "published_at": "2026-12-31T22:13:04+00:00",
+    "ai_summary": "비트코인 초기 역사와 PS3 하드웨어, 그리고 17년 동안 방치된 메모리 누수 버그를 분석합니다.\n오래된 시스템에서 발생한 버그를 추적하고 해결하는 과정을 다룹니다.\n디버깅과 시스템 프로그래밍 측면에서 개발자에게 기술적 통찰을 줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51140232",
+    "title": "Plaud – Cybersecurity Incident",
+    "url": "https://security.plaud.ai/notice",
+    "discussion_url": "https://news.ycombinator.com/item?id=51140232",
+    "summary": "",
+    "score": 37,
+    "published_at": "2026-12-31T23:32:05+00:00",
+    "ai_summary": "Plaud 서비스와 관련된 최근의 사이버 보안 사고(인시던트) 발생 소식입니다.\n보안 취약점이나 데이터 유출 등 개발 및 운영 중인 서비스의 보안 중요성을 상기시킵니다.\n보안 엔지니어 및 관련 서비스를 사용하는 개발자에게 주의를 요합니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Security",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51104960",
+    "title": "\"Decompiling\" a defunct browser game through cracks in Math.random[video]",
+    "url": "https://media.ccc.de/v/40c3-3133-deriving-the-stars-decompiling-a-defunct-browser-game-through-cracks-in-math-random",
+    "discussion_url": "https://news.ycombinator.com/item?id=51104960",
+    "summary": "",
+    "score": 9,
+    "published_at": "2026-12-29T15:22:19+00:00",
+    "ai_summary": "Math.random 함수의 특성과 취약점을 이용해 서비스가 종료된 웹 게임을 역설계(디컴파일)하는 과정을 다룹니다.\n난수 생성기의 동작 원리와 웹 보안, 리버스 엔지니어링 기법을 보여줍니다.\n웹 프론트엔드 및 보안 분야 개발자에게 기술적으로 흥미로운 분석을 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Security"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51141363",
+    "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "discussion_url": "https://news.ycombinator.com/item?id=51141363",
+    "summary": "",
+    "score": 12,
+    "published_at": "2027-01-01T01:24:45+00:00",
+    "ai_summary": "vLLM-Router에 에이전트 인식 스케줄링 기능을 도입하여 LLM 요청 처리 효율성을 개선합니다.\n요청을 단순 처리하는 것을 넘어 프로그램 수준으로 확장하는 아키텍처를 다룹니다.\nLLM 서빙 및 분산 시스템 인프라를 다루는 백엔드 및 AI 개발자에게 유용합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Backend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51132881",
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51132881",
+    "summary": "",
+    "score": 254,
+    "published_at": "2026-12-31T14:04:36+00:00",
+    "ai_summary": "맥(Mac) 환경에서 실용적인 수준의 로컬 LLM 추론 성능을 달성하는 방법을 다룹니다.\n하드웨어 제약 속에서 '충분히 좋은' 결과를 내기 위한 최적화 팁을 제공합니다.\n로컬 AI 모델 구동에 관심이 있는 개발자에게 실용적인 인사이트를 줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51131787",
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=51131787",
+    "summary": "",
+    "score": 325,
+    "published_at": "2026-12-31T12:15:39+00:00",
+    "ai_summary": "LLM의 성능을 극대화하기 위한 프롬프트 엔지니어링 기법을 분석합니다.\n효과적인 프롬프트 작성법을 통해 모델의 응답 품질과 속도를 개선하는 방법을 다룹니다.\nAI 모델을 활용하는 개발자와 프롬프트 엔지니어에게 직접적인 도움을 줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51140099",
+    "title": "Firecracker for macOS",
+    "url": "https://github.com/exoharness/firecracker-macos",
+    "discussion_url": "https://news.ycombinator.com/item?id=51140099",
+    "summary": "",
+    "score": 30,
+    "published_at": "2026-12-31T23:20:07+00:00",
+    "ai_summary": "가벼운 가상화 기술인 Firecracker를 macOS 환경에서 사용할 수 있도록 포팅한 내용을 다룹니다.\n컨테이너 및 서버리스 인프라 구축에 사용되는 기술을 로컬 OS로 확장합니다.\nDevOps 및 시스템 인프라 엔지니어에게 흥미로운 주제입니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "DevOps",
+      "Cloud",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51140488",
+    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+    "url": "https://news.ycombinator.com/item?id=51140488",
+    "discussion_url": "https://news.ycombinator.com/item?id=51140488",
+    "summary": "",
+    "score": 92,
+    "published_at": "2026-12-31T23:58:38+00:00",
+    "ai_summary": "최근 앤트로픽(Anthropic)의 일련의 인기 없는 결정들에 대해 개발자 커뮤니티가 토론합니다.\nAI API 정책, 가격, 기업 방향성 등에 대한 개발자들의 불만과 원인을 분석합니다.\nAI 업계 동향과 기업 정책에 관심이 있는 개발자에게 참고가 됩니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Career"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://threadreaderapp.com/thread/2138440381725319215.html",
+    "title": "Grok 5 (1 minute read)",
+    "url": "https://threadreaderapp.com/thread/2138440381725319215.html",
+    "discussion_url": "https://threadreaderapp.com/thread/2138440381725319215.html",
+    "summary": "Grok 5 exceeds all publicly released frontier models on some real-world Tesla/SpaceX benchmarks, and it keeps getting better. The Grok 5 beta is now open to select users for feedback.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "Grok 5가 실제 테슬라 및 스페이스X 벤치마크에서 공개된 최첨단 모델들을 능가함",
+      "현재 일부 사용자를 대상으로 Grok 5 베타 테스트가 진행 중임"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://threadreaderapp.com/thread/2138418069097906601.html",
+    "title": "Anthropic is making security its top priority in the new year (1 minute read)",
+    "url": "https://threadreaderapp.com/thread/2138418069097906601.html",
+    "discussion_url": "https://threadreaderapp.com/thread/2138418069097906601.html",
+    "summary": "Anthropic has reallocated some of its best capabilities staff to security over the last few months. The team has made a lot of progress already, and the prioritization will increase even further in January. The industry needs to greatly ramp up its investment in security, even if it slows down model development. Anthropic is broadly in support of legislation that ties the amount of available AI R&D compute to clear security milestones or standards.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "Anthropic이 새해 최우선 과제로 보안을 선정하고 관련 인력을 대거 재배치함",
+      "모델 개발 속도가 느려지더라도 보안 투자를 대폭 늘려야 한다는 입장임"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.qwencloud.com/models/qwen-image-3.5",
+    "title": "Qwen-Image-3.5 Takes 10 Reference Images (2 minute read)",
+    "url": "https://www.qwencloud.com/models/qwen-image-3.5",
+    "discussion_url": "https://www.qwencloud.com/models/qwen-image-3.5",
+    "summary": "Alibaba's new image model can combine people, products, backgrounds, and styles from up to 10 images in one request. Alibaba says users can edit an image more than 100 times while keeping untouched areas consistent.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "알리바바의 Qwen-Image-3.5는 최대 10개의 참조 이미지를 결합 가능",
+      "변경하지 않은 영역을 유지하면서 100회 이상 이미지 편집 수행 가능"
+    ],
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://itcanthink.substack.com/p/is-robot-learning-over",
+    "title": "What's Left for Robot Learning? (18 minute read)",
+    "url": "https://itcanthink.substack.com/p/is-robot-learning-over",
+    "discussion_url": "https://itcanthink.substack.com/p/is-robot-learning-over",
+    "summary": "As general AI models get better at spatial reasoning, robotics teams can gain an edge by collecting and testing data from real deployments. One robot folded 850 napkins in a day with 99.4% success and no human intervention. It still worked at about 60% of human speed.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "일반 AI의 공간 추론 능력 향상으로 로보틱스 팀들이 실제 배포 데이터 수집에서 우위를 확보함",
+      "로봇이 하루 만에 850개의 냅킨을 99.4% 성공률로 자율 폴딩함"
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.wangxisen.com/blogs/hl-for-llm-eval",
+    "title": "Heuristic Learning as LLM Evaluation (6 minute read)",
+    "url": "https://www.wangxisen.com/blogs/hl-for-llm-eval",
+    "discussion_url": "https://www.wangxisen.com/blogs/hl-for-llm-eval",
+    "summary": "Heuristic learning is a loop where a model writes a program, runs it, reads the result, and revises it. This post turns the loop into an evaluation. The tasks, loop, and budget are fixed, and only the model is changed. Each metric in the eval ranks models by the programs they wrote.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "휴리스틱 러닝을 활용해 모델이 프로그램을 작성하고 실행하며 수정하는 루프를 평가에 적용함",
+      "태스크, 루프, 예산이 고정된 상태에서 모델 변경을 통해 작성된 프로그램으로 성능을 순위화함"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+    "title": "Xiaomi's Robots Fold 3,294 Boxes (2 minute read)",
+    "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+    "discussion_url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+    "summary": "Xiaomi reports that robots running its XR-2 model folded 3,294 boxes autonomously in a 20-hour factory run. The same model followed natural language instructions for more than 200 tasks in unfamiliar settings without additional training.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "샤오미의 XR-2 모델을 탑재한 로봇이 20시간 동안 3,294개의 상자를 자율적으로 접음",
+      "추가 학습 없이 낯선 환경에서 200개 이상의 자연어 지시 사항을 수행함"
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "title": "Ant's LLaDA Drafts Tokens in Parallel (6 minute read)",
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "discussion_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "summary": "LLaDA3.0-Air-Preview drafts several tokens at once and checks them in a single pass without a separate draft model. Ant Group reports that the open vision-language model ran 3.27 times as fast on general tasks as it did generating one token at a time.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "앤트그룹의 LLaDA3.0-Air-Preview는 별도의 드래프트 모델 없이 여러 토큰을 병렬로 생성 및 검증함",
+      "일반 태스크에서 기존 방식 대비 3.27배 빠른 속도를 기록함"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.qwencloud.com/models/qwen-audio-4-live",
+    "title": "Qwen-Audio-4-Live Listens While It Speaks (3 minute read)",
+    "url": "https://www.qwencloud.com/models/qwen-audio-4-live",
+    "discussion_url": "https://www.qwencloud.com/models/qwen-audio-4-live",
+    "summary": "Alibaba's new voice model lets users interrupt a reply to change a request or add instructions. It uses pauses, intonation, and conversational context to distinguish an interruption from a hesitation or a quick acknowledgment.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "알리바바의 Qwen-Audio-4-Live는 사용자가 답변 중에 말을 끊고 요청을 변경할 수 있음",
+      "일시정지와 억양 등을 파악해 단순 망설임과 실제 끼어들기를 구분함"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935",
+    "title": "Ten Coding Agents, One Repo (4 minute read)",
+    "url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935",
+    "discussion_url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935",
+    "summary": "A team running coding agents in parallel found that 132 Git worktrees consumed 82 GB, leaving just 115 MB free.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "병렬 코딩 에이전트 실행 시 디스크 리소스 소비 문제",
+      "Git worktree 활용 환경에서 대용량 스토리지 필요성"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "DevOps"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+    "title": "Musk Disputes Report on Grok's Use of Claude (6 minute read)",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+    "discussion_url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+    "summary": "SpaceX engineers used Claude to improve Grok for more than a year.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "일론 머스크의 Grok 관련 보도 반박",
+      "스페이스X 엔지니어들의 클로드(Claude) 활용 논란"
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://flaviocopes.com/research-visuals",
+    "title": "Google's Chart Skill Gets a Test Run (10 minute read)",
+    "url": "https://flaviocopes.com/research-visuals",
+    "discussion_url": "https://flaviocopes.com/research-visuals",
+    "summary": "Flavio Copes used submarine cables to test three ways Google's research-visuals skill draws diagrams, from coded charts to AI-generated maps.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "구글의 차트 스킬 성능 테스트",
+      "코드 기반 차트와 AI 생성 맵의 다이어그램 시각화 비교"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://threadreaderapp.com/thread/2138440325429616781.html",
+    "title": "Almost every model on the Intelligence vs Time per Task frontier was released in the last month (1 minute read)",
+    "url": "https://threadreaderapp.com/thread/2138440325429616781.html",
+    "discussion_url": "https://threadreaderapp.com/thread/2138440325429616781.html",
+    "summary": "Anthropic, OpenAI, and Google are on the Pareto frontier, with GPT-6 Luna being the fastest.",
+    "score": 0,
+    "published_at": "2027-01-01T03:33:02+00:00",
+    "ai_summary": [
+      "최근 한 달간 출시된 최신 AI 모델들의 성능 향상",
+      "Anthropic, OpenAI, Google 모델들의 지능 대 작업 시간 파레토 프론티어"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  }
+]
