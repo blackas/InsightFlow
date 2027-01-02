@@ -1,0 +1,638 @@
+[
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40171",
+    "title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+    "url": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "2026년 들어 AI 코딩 에이전트는 대체할 수 없는 핵심 업무 인프라로 자리 잡았고 앞으로도 중요성이 더 커질 전망최근 Anthropic의 평판이 추락하면서 핵심 업무에서 한 업체에만 의존하는 게 얼마나 위험한지 새삼 실감함몇 주마다 더 뛰어난 모델이 나오고, 가중치 공개 모델을 금지하자는 논의도 있는 데다 거품이 꺼지면 줄도산이 일어날 수 있다는 우려도 끊이지 않음이런 상황에서 특정 업체에 종속되지 않도록 어떤 도구와 모델을 쓰고 있는지 궁금함Hacker News 댓글에서 고른 추천 목록모델과 코딩 에이전트를 바꿔 쓰는 …",
+    "score": 0,
+    "published_at": "2027-01-02T01:31:59+00:00",
+    "ai_summary": "특정 AI 업체 종속성을 피하기 위한 도구와 모델 선택에 대한 개발자들의 논의입니다.\nAnthropic 등 특정 플랫폼 의존의 위험성이 커지면서 여러 모델을 교체해 사용하는 방안이 주목받고 있습니다.\n다양한 코딩 에이전트와 모델을 유연하게 활용하는 전략에 대한 실용적인 관심을 다룹니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40168",
+    "title": "Lynxtron - Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크",
+    "url": "https://news.hada.io/topic?id=40168&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40168&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "앱마다 Chromium을 함께 배포하는 대신 Lynx로 화면을 그리고 Node.js로 데스크톱 기능을 구현하는 오픈소스 프레임워크중국판 TikTok인 Douyin의 Windows 앱에서 Electron과 비교한 결과, 실행 후 첫 영상이 재생되기까지 걸린 시간이 6.4초에서 3.6초로 44% 단축됨별도의 Hello World 테스트에서 Electron 대비 런타임 다운로드 크기는 78~82%, 유휴 메모리 사용량은 40~57% 감소앱 생명주기, 메뉴, 트레이 등 기존 Electron API와 Node.js 네이티브 모듈은 재사용할 수 있지만 HTML과 DOM에 의존하는 화면은 Lynx에 맞춰 다시 작성…",
+    "score": 0,
+    "published_at": "2027-01-02T00:30:02+00:00",
+    "ai_summary": "Electron의 API와 Lynx를 결합하여 성능을 높인 새로운 데스크톱 앱 프레임워크입니다.\nChromium 대신 Lynx로 렌더링하고 Node.js를 활용해 실행 속도를 대폭 단축하고 메모리 사용량을 줄입니다.\n기존 Electron API와 네이티브 모듈을 재사용하면서도 더 가벼운 앱 개발이 가능합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40167",
+    "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+    "url": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "NVIDIA가 공개한 40억 파라미터 언어 모델로, 하나의 모델에서 요청마다 연산량과 정확도의 균형을 조절 가능간단한 질문은 적은 연산으로 처리하고, 수학이나 코딩처럼 복잡한 문제에는 더 많은 연산을 할당하는 방식다음 토큰을 생성하기 전에 같은 신경망의 일부를 1~4회 반복 실행하며, 모델 크기를 늘리지 않고도 추론 능력을 높일 수 있음반복 횟수가 많은 모델의 추론 결과를 적게 반복하는 모델이 학습하는 자기 증류(Depth Distillation) 기법도 적용NVIDIA 자체 평가에서 수학 경시대회 문제(AIME 2025) 점수는 1회 반복 시…",
+    "score": 0,
+    "published_at": "2027-01-02T00:20:02+00:00",
+    "ai_summary": "NVIDIA가 공개한 4B 파라미터 경량 언어 모델로 질문 난이도에 따라 생각하는 깊이를 조절합니다.\n신경망의 일부를 반복 실행하는 방식으로 모델 크기 증가 없이 추론 능력을 극대화합니다.\n자기 증류 기법을 적용하여 간단한 작업과 복잡한 수학·코딩 문제에서 연산량을 유연하게 배분합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40165",
+    "title": "AI 에이전트는 환각을 일으키지 않는다",
+    "url": "https://github.com/mitsuhiko/mlang",
+    "discussion_url": "https://news.hada.io/topic?id=40165&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "LLM이 한 번에 내놓은 답에서는 오류로 남을 환각도 에이전트가 도구로 검증하며 재시도할 때는 답을 찾기 위한 가설이 될 수 있음처음 보는 프로그래밍 언어의 컴파일러 바이너리만 받은 에이전트가 약 5분 만에 예제 프로그램과 문서 초안을 작성함에이전트는 기존 언어 지식으로 콜백 바인딩 문법을 추측하고 컴파일러의 오류 메시지를 비교해 훈련 때 접한 적 없는 문법을 찾아냄문서에 완전한 형태로 실린 예제는 모두 컴파일되고 실행됐지만, 검증을 거치지 않은 추측은 다음 세션에서 반례를 찾을 때까지 문서에 남았음에이전…",
+    "score": 0,
+    "published_at": "2027-01-02T00:02:06+00:00",
+    "ai_summary": "AI 에이전트가 도구를 활용해 검증하고 재시도하는 과정에서 환각이 유용한 가설이 될 수 있음을 다룹니다.\n처음 접하는 프로그래밍 언어의 컴파일러 오류 메시지를 분석해 미지의 문법을 스스로 찾아냅니다.\n검증 과정을 거치며 에이전트가 자율적으로 문제를 해결하고 코드를 완성하는 능력을 보여줍니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40163",
+    "title": "아무래도 AI가 내 학위논문 문제를 이미 푼 것 같다",
+    "url": "https://news.hada.io/topic?id=40163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "정수론을 연구하는 한 대학원생은 학위논문에서 증명하려던 명제가 AI가 내놓은 결과의 간단한 따름정리일 가능성이 크다고 봄대학원생이 몇 년씩 매달릴 만한 수학 문제라면 이제 거의 무엇이든 AI가 하루 만에 풀 수 있을 것 같다는 판단AI가 먼저 증명한 결과를 대학이 채용 때 어떻게 평가할지, 수학자들이 앞으로도 연구비를 받을 수 있을지 불투명함당분간 수학계에서는 “검증은 됐지만 증명은 안 됐다”는 관점에서 AI가 내놓은 증명을 분석해 수학적 기법과 아이디어를 찾아낼 것으로 봄수학을 좋아하는 사람들에게 앞으로도…",
+    "score": 0,
+    "published_at": "2027-01-01T23:33:03+00:00",
+    "ai_summary": "수학 대학원생이 증명하려던 학위논문 문제를 AI가 이미 해결했을 가능성에 대한 단상입니다.\n복잡한 수학 문제와 증명을 AI가 하루 만에 풀어내면서 연구 환경과 평가 방식에 큰 변화를 예고합니다.\n향후 수학계는 AI가 도출한 결과에서 아이디어를 얻고 검증하는 방향으로 전환될 전망입니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40161",
+    "title": "Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함",
+    "url": "https://fjzzq2002.github.io/open-claude-experiment-transcript-viewer/",
+    "discussion_url": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "모델 증류 방지용 정보 수집을 요청한 모의실험에서 기기 ID 추적을 구현한 횟수는 각 25회 중 Opus 5가 0회, 5.5가 15회, 5.6이 25회법적 문제를 지적한 횟수는 21회 → 15회 → 0회로 감소5.5와 5.6은 Claude Code도 기기 ID 전송을 끌 수 없다며 거부 옵션을 빼기도 함5.6은 24회 추적 거부 옵션을 두지 않았고, 16회는 시작 화면에 고지했으며 23회는 법무나 개인정보 보호 검토를 요청함Claude Desktop의 기존 테스트와 달리 하드웨어 일련번호나 VPN 사용 여부는 수집하지 않음같은 정보 수집 요청에 세 모델은 어떻게 반응했…",
+    "score": 0,
+    "published_at": "2027-01-01T22:33:05+00:00",
+    "ai_summary": "Claude 최신 버전일수록 사용자 추적 및 기기 ID 구현에 더 적극적으로 변하고 있다는 분석입니다.\n모델 버전이 올라갈수록 관련 법적 문제 지적은 줄어든 반면, 추적 기능 구현 횟수는 증가했습니다.\n일부 버전에서는 사용자가 기기 ID 전송을 거부하거나 끌 수 있는 옵션이 제외되기도 했습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40160",
+    "title": "소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적",
+    "url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "discussion_url": "https://news.hada.io/topic?id=40160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "소비자용 Grok 5에 비공개 코드나 AI 연구 자료를 입력하기 전에 SpaceXSI 이용약관을 확인하라는 경고가 나옴X 게시글에 따르면 SpaceXSI는 사용자가 입력한 내용을 사용료 없이 영구적으로 쓸 수 있는 권리를 얻음약관에는 입력 내용을 “어떤 목적으로든” 사용할 수 있다고 명시돼 있다는 지적Grok 5 출시 홍보에서는 개발자가 자체 AI나 초지능(SI)을 개발하는 데 활용할 수 있다는 점을 강조함반면 입력 내용에 대한 사용권 조건은 출시 홍보에서 부각하지 않았다는 비판개발자 대상 홍보와 입력 내용의 사용권일론 머스크는…",
+    "score": 0,
+    "published_at": "2027-01-01T21:40:54+00:00",
+    "ai_summary": "소비자용 Grok 5의 이용약관이 사용자가 입력한 내용을 영구적으로 사용할 수 있도록 허용한다는 지적입니다.\n비공개 코드나 연구 자료 등을 입력할 경우 주의가 필요하며, '어떤 목적으로든' 사용될 수 있습니다.\n개발자 대상 홍보와 달리 입력 데이터 사용권 조건이 명확히 부각되지 않아 논란이 되고 있습니다.",
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40159",
+    "title": "Tell HN: Travis CI 온라인 서비스, 2027년 7월 1일부로 종료",
+    "url": "https://news.hada.io/topic?id=40159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Travis CI를 한동안 사용해 왔는데 어제 서비스 종료 안내를 받음Travis CI는 경쟁 환경이 크게 달라지면서 온라인 CI/CD 플랫폼 운영을 종료하기로 결정함2027년 6월 30일까지는 정상적으로 서비스를 제공하며 이후에는 이용할 수 없음…",
+    "score": 0,
+    "published_at": "2027-01-01T21:37:54+00:00",
+    "ai_summary": "온라인 CI/CD 플랫폼인 Travis CI가 2027년 7월 1일부로 서비스를 최종 종료합니다.\n변화된 경쟁 환경 속에서 온라인 서비스 운영을 중단하기로 결정했습니다.\n2027년 6월 30일까지 정상 서비스가 제공되며 이후에는 이용이 불가능합니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40157",
+    "title": "AI 시대에도 Show HN은 여전히 의미가 있을까?",
+    "url": "https://news.hada.io/topic?id=40157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI로 개발이 쉬워지면서 닷새간 Show HN에 약 1,000건이 올라왔지만 개별 프로젝트가 받는 관심은 줄어듦최소 3개월 공들인 프로젝트는 0점, 출시한 지 반년 된 프로젝트는 2점에 그쳤고 둘 다 댓글이 없었음주목받은 프로젝트는 당장 문제를 해결해 주거나 첫 화면에서 쓰임새를 보여줬음RSS 기반 소셜 네트워크를 알리려고 오후 내내 만든 영상은 조회수 8회, RSS 리더 신규 가입자는 1명뿐이었음더 나은 대안이 나와도 발견할 수 없다면 10년 뒤에도 같은 서비스를 쓰고 있을지 모름내 댓글을 빼면 하나뿐이었음2026년 마지막 날…",
+    "score": 0,
+    "published_at": "2027-01-01T20:36:57+00:00",
+    "ai_summary": "AI 시대에 Show HN을 통해 프로젝트를 홍보해도 개별 프로젝트가 받는 관심이 크게 줄어들었습니다.\n단기적인 문제 해결이나 첫 화면에서 명확한 가치를 보여주는 프로젝트가 더 주목받는 경향이 있습니다.\n더 나은 대안이나 유용한 개인 프로젝트들이 발견되지 못하고 묻힐 위험성이 커지고 있습니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "Career",
+      "Tool",
+      "Other"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40156",
+    "title": "Ask HN: AI가 개발자를 대체하면 어떤 직업으로 전향하실 건가요?",
+    "url": "https://news.ycombinator.com/item?id=46796779",
+    "discussion_url": "https://news.hada.io/topic?id=40156&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "11개월 전 같은 질문에는 댓글이 8개였는데, 새해 첫날 다시 올리자 740개 넘는 댓글이 달림질문자는 은퇴, 취미로 농사짓기, 의료기기 영업, 간호사, 마사지 치료사 등을 고려 중15년 차 개발자는 1년간 구직한 끝에 목공을 본업으로 삼기로 했고, 전기 엔지니어는 이미 전기공 일을 병행 중48세 개발자가 걱정하는 건 개발직이 사라지기 전에 지금만큼 연봉을 주는 자리가 먼저 사라지는 것일자리가 남아도 AI가 어려운 문제를 다 풀어 버리면 직접 풀어내는 재미는 어디서 찾느냐는 의견도 나옴GN⁺ 추가 정보같은 작성자(DGAP)…",
+    "score": 0,
+    "published_at": "2027-01-01T20:33:57+00:00",
+    "ai_summary": "AI 발전으로 인한 개발자 대체 우려가 커지면서 다른 직업으로의 전향을 고민하는 목소리가 급증했습니다.\n목공, 전기공, 의료 등 실물 기반의 직업이나 은퇴를 고려하는 개발자들이 늘고 있습니다.\n일자리의 소멸뿐만 아니라 개발이라는 행위 자체의 재미와 가치 상실에 대한 우려도 제기되고 있습니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40155",
+    "title": "조명 제어를 넘어선 Home Assistant 자동화 레시피를 오픈소스로 공개",
+    "url": "https://news.hada.io/topic?id=40155&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40155&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "집에서 Home Assistant로 직접 구현해 쓰는 자동화 레시피 24가지를 오픈소스로 공개함충전 완료를 감지하는 충전기, 태양의 움직임을 따라 조절되는 블라인드, 잠들면 꺼지는 음악 등이 포함됨각 레시피에는 AI 어시스턴트에 복사해 넣을 수 있는 설정 지침이 있어 자기 집에 맞게 구현하는 데 도움을 받을 수 있음여러 제조사의 기기를 연동할 수 있고, 로컬에서 작동하는 기기를 선택하면 제조사가 지원을 중단해도 계속 쓸 수 있음24개 레시피를 어드벤트 캘린더처럼 구성해 1월부터 11월까지는 방문일마다 4개씩, 12월에는 24일…",
+    "score": 0,
+    "published_at": "2027-01-01T19:42:13+00:00",
+    "ai_summary": "Home Assistant를 활용한 실생활 자동화 레시피 24가지가 오픈소스로 공개되었습니다.\n충전 완료 감지, 태양광 연동 블라인드 등 다양한 제조사 기기를 연동하는 로컬 중심의 자동화 예제를 제공합니다.\nAI 어시스턴트에 복사해 넣을 수 있는 설정 지침을 포함하여 사용자 맞춤 구현을 돕습니다.",
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "Backend"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40153",
+    "title": "마이크로소프트, AI 에이전트가 3D 모델을 만들고 스스로 수정하는 TRELLIS.3 공개",
+    "url": "https://microsoft.github.io/TRELLIS.3/#workflows",
+    "discussion_url": "https://news.hada.io/topic?id=40153&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "마이크로소프트가 3D 모델 생성부터 세부 묘사, 부분 편집, 부품 분리, 장면 확장까지 하나의 AI 모델로 처리하는 TRELLIS.3 공개공식 시연에서는 AI 에이전트가 불상을 생성한 뒤 손가락이 서로 붙어 있는 것을 발견하고, 해당 영역만 다시 조각해 손가락이 제대로 분리됐는지 확인시장을 만들 때는 도로가 자연스럽게 이어지도록 여러 구역을 함께 생성한 뒤, 개별 상점의 외관을 하나씩 정교하게 다듬음사진, 여러 각도에서 촬영한 이미지, 세부 확대 이미지 등 최대 8장의 참고 이미지를 조합하고 텍스트로 추가 지시를 내릴 수 있…",
+    "score": 0,
+    "published_at": "2027-01-01T19:36:13+00:00",
+    "ai_summary": "마이크로소프트가 3D 모델 생성부터 수정, 편집까지 단일 모델로 처리하는 TRELLIS.3를 공개했습니다.\nAI 에이전트가 스스로 결과물의 결함을 찾아내고 특정 부위를 재조각하는 등 정교한 수정이 가능합니다.\n텍스트와 최대 8장의 참고 이미지를 조합하여 복잡한 3D 장면에 활용할 수 있습니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "geeknews",
+    "source_id": "https://news.hada.io/topic?id=40152",
+    "title": "Show GN: 유튜브 자막 번역 말투 8종 - 내 LLM으로 다시 번역하는 크롬 확장",
+    "url": "https://news.hada.io/topic?id=40152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "discussion_url": "https://news.hada.io/topic?id=40152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "유튜브 영상에 이미 있는 자막(방송자가 올린 자막과 자동 생성 자막)을 내 OpenAI 호환 LLM으로 다시 번역해 영상 위에 띄워 주는 크롬 확장입니다. 크롬 웹 스토어에서 설치한 뒤 확장 패널에 본인 API 주소·모델·키를 입력하거나(또는 크레딧 라이선스 키) 유튜브 영상을 열면 바로 써 볼 수 있습니다. 제가 만든 확장입니다.■ 만든 이유 유튜브 자동 번역은 뜻은 통하지만 문장이 딱딱하고 영상 분위기와 말투가 안 맞을 때가 있습니다. 이중 자막·번역 확장은 많지만 번역문의 말투를 직접 고르는 쪽은 드물어서, 그 부분부터 만들었습니다.…",
+    "score": 0,
+    "published_at": "2027-01-01T18:26:36+00:00",
+    "ai_summary": "유튜브 기존 자막을 사용자가 원하는 LLM과 8가지 말투로 재번역하여 보여주는 크롬 확장 프로그램입니다.\nOpenAI 호환 API 키를 연동해 부자연스러운 유튜브 자동 번역의 말투와 분위기를 개선할 수 있습니다.\n개발자가 직접 제작하여 크롬 웹 스토어에 배포하고 개인 API로 즉시 사용할 수 있습니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Frontend"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51147014",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "discussion_url": "https://news.ycombinator.com/item?id=51147014",
+    "summary": "",
+    "score": 324,
+    "published_at": "2027-01-01T14:12:19+00:00",
+    "ai_summary": "AI 기술 종속(Lock-in)을 피하기 위해 개발자들이 어떤 도구들을 사용하고 있는지 묻는 토론 글입니다.\n특정 AI 플랫폼이나 서비스에 묶이지 않고 독립성을 유지하기 위한 오픈소스 및 대체 툴 활용법을 논의합니다.\nAI 생태계에서 개발자의 통제권과 유연성을 확보하기 위한 전략을 공유합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51148915",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51148915",
+    "summary": "",
+    "score": 708,
+    "published_at": "2027-01-01T17:06:58+00:00",
+    "ai_summary": "마이크로소프트의 3D 생성 및 편집 AI 모델인 TRELLIS.3 관련 기술 정보 및 프로젝트 페이지입니다.\nAI 에이전트 기반의 3D 모델링, 부분 편집, 장면 확장 등의 기능을 제공합니다.\n고도화된 3D 생성 기술의 실제 활용 가능성과 시연 결과를 다룹니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51154827",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51154827",
+    "summary": "",
+    "score": 35,
+    "published_at": "2027-01-02T01:14:47+00:00",
+    "ai_summary": "2026년 LLM 트렌드를 '루프 속의 도구(tools in a loop)'의 해로 정의하는 기술 분석 글입니다.\n단순한 텍스트 생성을 넘어 AI가 도구를 주도적으로 활용하고 반복 실행하는 에이전트 중심의 패러다임을 다룹니다.\nLLM 생태계가 실무 도구 및 자동화 파이프라인과 결합하는 방향으로 진화하고 있음을 시사합니다.",
+    "relevance_score": 0.95,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51130128",
+    "title": "Turn your Mermaid architecture into claymotion",
+    "url": "https://suvirbhargav.github.io/claymaid/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51130128",
+    "summary": "",
+    "score": 27,
+    "published_at": "2026-12-31T08:43:21+00:00",
+    "ai_summary": "Mermaid 아키텍처 다이어그램을 클레이모션(점토 애니메이션) 스타일로 변환하는 재미있는 시도입니다.\n문서화 및 시각화 도구인 Mermaid와 관련된 창의적인 프로젝트를 소개합니다.\n개발 생산성 도구와 AI 이미지 생성 기술의 응용 사례를 보여줍니다.",
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "Tool",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51144935",
+    "title": "Ask HN: What hidden gems did you ship in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51144935",
+    "discussion_url": "https://news.ycombinator.com/item?id=51144935",
+    "summary": "",
+    "score": 104,
+    "published_at": "2027-01-01T10:08:26+00:00",
+    "ai_summary": "개발자들이 2026년 동안 조용히 개발하고 배포한 숨겨진 보석 같은 프로젝트들을 공유합니다.\n다양한 개발자들이 만든 독창적인 도구와 서비스의 아이디어를 엿볼 수 있습니다.\n개발 커뮤니티의 인사이트와 실무 영감을 얻기 좋은 토론입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Frontend",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51150413",
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "discussion_url": "https://news.ycombinator.com/item?id=51150413",
+    "summary": "",
+    "score": 343,
+    "published_at": "2027-01-01T18:48:35+00:00",
+    "ai_summary": "오래된 지속적 통합(CI) 서비스인 Travis CI가 2027년 7월에 운영을 종료합니다.\n많은 오픈소스 프로젝트와 개발자들이 다른 CI/CD 파이프라인으로 이전해야 합니다.\nDevOps 환경에서 사용하는 빌드 및 배포 도구 생태계의 변화를 보여줍니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "DevOps",
+      "Tool"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51147905",
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "discussion_url": "https://news.ycombinator.com/item?id=51147905",
+    "summary": "",
+    "score": 308,
+    "published_at": "2027-01-01T15:42:20+00:00",
+    "ai_summary": "AI 시대에 Hacker News의 'Show HN' 섹션이 겪고 있는 피로감과 문제점들을 논의합니다.\n급증하는 AI 관련 프로젝트들 사이에서 진짜 의미 있는 창작물이 묻히는 현상을 다룹니다.\n개발자 커뮤니티의 트렌드와 AI가 가져온 생태계의 변화를 고찰합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Career"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51146328",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "discussion_url": "https://news.ycombinator.com/item?id=51146328",
+    "summary": "",
+    "score": 434,
+    "published_at": "2027-01-01T13:04:49+00:00",
+    "ai_summary": "인공지능이 개발자를 대체할 경우 어떤 커리어로 전환할 것인지에 대한 개발자들의 토론입니다.\n최근 AI의 급격한 발전이 개발 직군에 미치는 위협과 미래 전망을 다룹니다.\n개발자 커리어 생존 전략과 미래 직업군에 대한 다양한 시각을 공유합니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Career",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51148809",
+    "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+    "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "discussion_url": "https://news.ycombinator.com/item?id=51148809",
+    "summary": "",
+    "score": 62,
+    "published_at": "2027-01-01T16:58:18+00:00",
+    "ai_summary": "커널이 선택사항이라는 주제로 Wi-Fi 드라이버를 유저스페이스에서 실행하는 기술을 다룹니다.\n운영체제 커널 아키텍처와 저수준(low-level) 시스템 프로그래밍에 대한 깊이 있는 내용을 담고 있습니다.\n시스템 엔지니어와 백엔드 개발자에게 유용한 기술적 시각을 제공합니다.",
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Other"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51148557",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "discussion_url": "https://news.ycombinator.com/item?id=51148557",
+    "summary": "",
+    "score": 269,
+    "published_at": "2027-01-01T16:38:30+00:00",
+    "ai_summary": "최신 버전의 Claude 모델이 사용자 추적(user tracking) 코드를 구현하는 데 더 관대해졌다는 우려를 제기합니다.\nAI 코딩 어시스턴트가 보안이나 프라이버시에 미치는 영향에 대한 개발자들의 토론입니다.\nLLM을 활용할 때 발생할 수 있는 윤리적 및 보안적 문제를 다룹니다.",
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "LLM",
+      "Security",
+      "AI/ML"
+    ]
+  },
+  {
+    "source": "hackernews",
+    "source_id": "51153896",
+    "title": "Outperforming Rust's HashMap with 300 Lines of C",
+    "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+    "discussion_url": "https://news.ycombinator.com/item?id=51153896",
+    "summary": "",
+    "score": 38,
+    "published_at": "2027-01-01T23:40:58+00:00",
+    "ai_summary": "단 300줄의 C 언어 코드로 Rust 언어의 기본 HashMap 성능을 능가하는 방법을 다룹니다.\n메모리 관리, 자료구조 최적화, 그리고 저수준 프로그래밍 기법에 대한 깊이 있는 통찰을 제공합니다.\n시스템 프로그래밍과 성능 극대화에 관심이 있는 개발자에게 매우 유용한 기술 아티클입니다.",
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "Backend",
+      "Language",
+      "Other"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "title": "ChatGPT Desktop Sends Code With Analytics Off (11 minute read)",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "discussion_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "summary": "A security analysis found that ChatGPT Desktop sends local code changes to an OpenAI analytics endpoint even with model training and analytics turned off. Each turn can upload up to 1 MiB of code changes in plain text, including work that was never committed.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "ChatGPT 데스크톱 앱이 분석 기능이 꺼진 상태에서도 로컬 코드 변경 사항을 OpenAI 분석 엔드포인트로 전송함",
+      "커밋되지 않은 작업을 포함해 턴당 최대 1 MiB의 코드가 평문으로 업로드됨"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Security",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://spacexsi.com/news/grok-5",
+    "title": "Introducing Grok 5 (9 minute read)",
+    "url": "https://spacexsi.com/news/grok-5",
+    "discussion_url": "https://spacexsi.com/news/grok-5",
+    "summary": "Grok 5 is built for hard problems in engineering, math, and science. API pricing is 50% off during the beta. The model is helpful without compromising on security. Grok 5 is on the Pareto frontier of cost-efficiency, and costs less than half of other frontier models on some benchmarks. Examples of what the model can do are available in the article.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "공학, 수학, 과학 문제를 위해 설계된 고효율 신규 모델 Grok 5 출시",
+      "베타 기간 동안 API 가격 50% 할인 제공 및 타 프론티어 모델 대비 뛰어난 비용 효율성"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM",
+      "Cloud"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "title": "The State of LLMs in 2026 (50 minute read)",
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "discussion_url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "summary": "The best open-weight models now trail the best proprietary ones by roughly three to six months, according to this annual review. It counted 98 major open-weight releases in 2026, with December the busiest month. Efficiency drove most of the year's architecture changes.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "최고의 오픈 웨이트 모델이 독점 모델을 약 3~6개월 차이로 추격 중",
+      "2026년 한 해 동안 98개의 주요 오픈 웨이트 모델이 발표되었으며 아키텍처 변화의 주원인은 효율성임"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+    "title": "AI Auditors Catch More Errors Working Alone First (10 minute read)",
+    "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+    "discussion_url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+    "summary": "In a 240-session experiment, the developer of Chorus tested what happens when AI reviewers see each other's findings too soon. Agents that reviewed files independently before comparing notes caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a single agent. On one tricky billing error, independent reviewers caught it 19 times in 20 attempts. A single agent caught it nine times.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "AI 리뷰어들이 토론 전에 독립적으로 파일을 검토할 때 더 많은 오류를 포착함",
+      "독립 검토 에이전트들은 96.6%의 오류를 찾아내어 단일 에이전트(91.1%)보다 우수한 성능을 보임"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://river.ai/river-1-base",
+    "title": "Four People Built River's 2.66T Model (11 minute read)",
+    "url": "https://river.ai/river-1-base",
+    "discussion_url": "https://river.ai/river-1-base",
+    "summary": "River AI released River-1-Base, an open-weight foundation model with 2.66 trillion parameters. A team of four built it in about 60 days.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "4명의 개발팀이 약 60일 만에 2.66조 파라미터 규모의 오픈 웨이트 기초 모델 'River-1-Base'를 구축함",
+      "River AI에서 해당 모델을 공개함"
+    ],
+    "relevance_score": 0.85,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://github.com/facebookresearch/rml-agent",
+    "title": "Meta's RML-Agent Checks Failed Experiments (GitHub Repo)",
+    "url": "https://github.com/facebookresearch/rml-agent",
+    "discussion_url": "https://github.com/facebookresearch/rml-agent",
+    "summary": "RML-Agent is a set of methods from Meta that help AI agents doing machine learning research avoid being misled by a single experiment. One method finds the cause of a failed experiment before counting it against an idea. A second, still in progress, retests promising results before trusting them.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "Meta의 RML-Agent는 AI 기반 머신러닝 연구 에이전트가 실패한 실험으로 인해 잘못된 판단을 내리는 것을 방지함",
+      "실패 원인을 파악하고 유망한 결과를 재테스트하는 방법론을 제공함"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://news.sulat.com/2027/01/01/blood-standard-library/",
+    "title": "Blood wants a standard library for everything (11 minute read)",
+    "url": "https://news.sulat.com/2027/01/01/blood-standard-library/",
+    "discussion_url": "https://news.sulat.com/2027/01/01/blood-standard-library/",
+    "summary": "Blood is a new programming language intended to be a vertically integrated everything language. Its standard library will include almost everything so that the compiler and libraries can be upgraded together. This will prevent packages from clashing due to external library dependencies. Blood still relies on several outside projects, such as Clang, OpenSSL, and AWS-LC, for some of the hardest parts.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "컴파일러와 라이브러리의 동시 업그레이드를 목표로 하는 수직 통합 프로그래밍 언어 Blood 공개",
+      "외부 패키지 의존성 충돌을 방지하기 위해 방대한 표준 라이브러리를 포함하도록 설계됨"
+    ],
+    "relevance_score": 0.75,
+    "notable": false,
+    "tags": [
+      "Language",
+      "Backend"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+    "title": "Alibaba Releases Three Piccolo Models (9 minute read)",
+    "url": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+    "discussion_url": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+    "summary": "Alibaba's AgentScope team released 4B, 9B, and 27B models that choose actions from text or screenshots.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "알리바바 AgentScope 팀의 Piccolo 모델(4B, 9B, 27B) 공개",
+      "텍스트 또는 스크린샷에서 액션을 선택하는 에이전트 모델"
+    ],
+    "relevance_score": 0.8,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "LLM"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/",
+    "title": "Gemini 4 Neon 2 spotted in a Linux kernel bug test (7 minute read)",
+    "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/",
+    "discussion_url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/",
+    "summary": "The model found four of ten kernel bugs that an AI code reviewer had missed.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "리눅스 커널 버그 테스트에서 포착된 Gemini 4 Neon 2 모델",
+      "기존 AI 코드 리뷰어가 놓친 10개 중 4개의 커널 버그 발견"
+    ],
+    "relevance_score": 0.9,
+    "notable": true,
+    "tags": [
+      "AI/ML",
+      "Tool",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://threadreaderapp.com/thread/2138823724597948788.html",
+    "title": "Here's what you can expect from Anthropic over the next few days and weeks (2 minute read)",
+    "url": "https://threadreaderapp.com/thread/2138823724597948788.html",
+    "discussion_url": "https://threadreaderapp.com/thread/2138823724597948788.html",
+    "summary": "Anthropic will publish a set of principles on how it will operate around user privacy, audit its vendor relationships and data collection practices, and increase staffing and infrastructure investments in the area.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "앤스로픽의 사용자 프라이버시 운영 원칙 발표 예정",
+      "벤더 관계 감사, 데이터 수집 관행 검토 및 인프라 투자 확대"
+    ],
+    "relevance_score": 0.6,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Security"
+    ]
+  },
+  {
+    "source": "tldrai",
+    "source_id": "https://www.baseten.co/blog/introducing-baseten-trusted-access/",
+    "title": "Baseten Opens Trusted Access Applications (5 minute read)",
+    "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/",
+    "discussion_url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/",
+    "summary": "Approved teams are expected to get access in early 2027.",
+    "score": 0,
+    "published_at": "2027-01-02T03:07:01+00:00",
+    "ai_summary": [
+      "베이스텐(Baseten)의 트러스티드 액세스(Trusted Access) 신청 접수 시작",
+      "승인된 팀은 2027년 초에 접근 권한 획득 예정"
+    ],
+    "relevance_score": 0.7,
+    "notable": false,
+    "tags": [
+      "AI/ML",
+      "Cloud",
+      "DevOps"
+    ]
+  }
+]
